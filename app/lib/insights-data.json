@@ -1796,5 +1796,620 @@
         }
       ]
     }
+  },
+{
+    "id": "agence-seo-maroc",
+    "locales": ["fr"],
+    "title": {
+      "fr": "Agence SEO au Maroc : comment choisir un prestataire référencement"
+    },
+    "excerpt": {
+      "fr": "Choisir une agence SEO au Maroc : critères, méthodes, livrables et questions à poser avant de confier votre référencement naturel."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "SEO"
+    },
+    "readTime": {
+      "fr": "9 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "Que fait réellement une agence SEO ?",
+          "paragraphs": [
+            "Une agence SEO n’obtient pas des positions en les achetant. Elle agit sur ce qui déclenche ou empêche la visibilité : l’exploration des pages, leur indexation, leur contenu, leur structure, leur vitesse et la manière dont elles répondent à l’intention de recherche. Le référencement naturel est un travail de fond, pas une opération ponctuelle.",
+            "Une agence intervient sur trois familles de leviers : technique (crawl, indexation, canonicals, données structurées, performance), éditorial (intention des pages, contenus, maillage interne) et données (Search Console, analytics, priorisation). La bonne agence rend ces leviers visibles, hiérarchisés et exploitables."
+          ]
+        },
+        {
+          "heading": "Pourquoi faire appel à une agence SEO au Maroc ?",
+          "paragraphs": [
+            "Le marché marocain est devenu compétitif sur les requêtes B2B et e-commerce. Apparaître sur ces requêtes demande un contenu aligné avec l’intention locale et une structure technique propre, ce qui sort rarement des compétences d’une équipe interne qui gère déjà son activité au quotidien.",
+            "L’agence apporte aussi la régularité : un site non entretenu voit ses positions glisser dès que les concurrents publient et que Google réévalue. L’accompagnement régulier est donc une stratégie, pas un luxe, tant que le périmètre et la cadence sont clairement définis."
+          ],
+          "list": [
+            "Diagnostic technique exploitable, pas seulement un rapport",
+            "Contenus alignés sur les intentions de recherche marocaines",
+            "Suivi Search Console et lecture des données",
+            "Feuille de route priorisée selon impact et effort"
+          ]
+        },
+        {
+          "heading": "Agence, freelance ou référenceur en interne : que choisir ?",
+          "paragraphs": [
+            "Un freelance convient à un périmètre court et bien défini. Une équipe interne peut gérer le SEO si elle a le temps, les outils et la méthode. Une agence devient pertinente quand le site compte de nombreuses pages, plusieurs langues, un catalogue e-commerce ou des enjeux commerciaux directs.",
+            "Le critère décisif n’est pas la taille du prestataire mais la clarté de son périmètre : qui analyse, qui rédige, qui intègre, qui mesure. Une offre qui ne sépare pas ces rôles vous laisse deviner ce que vous achetez."
+          ],
+          "table": {
+            "headers": ["Profil", "Pertinent quand", "Limite à vérifier"],
+            "rows": [
+              ["Freelance SEO", "Périmètre court et priorités claires", "Continuité si l’intervenant disparaît"],
+              ["Agence SEO", "Site multi-pages, e-commerce, multilingue", "Méthode réellement déployée et mesurée"],
+              ["SEO en interne", "Ressources, outils et cadence disponibles", "Priorité face aux urgences commerciales"]
+            ]
+          }
+        },
+        {
+          "heading": "Les méthodes qui produisent de la visibilité",
+          "paragraphs": [
+            "La visibilité durable vient d’une boucle : analyser les données, prioriser les actions, exécuter, mesurer, recommencer. Une agence qui ne montre que des positions sans expliquer les actions derrière n’est pas tenable.",
+            "Le travail commence par les pages commerciales : services, produits, zones desservies. Les articles viennent ensuite couvrir les questions informationnelles distinctes et renvoyer vers ces pages. L’inverse (beaucoup d’articles, peu de pages commerciales) fait du trafic qui ne convertit pas."
+          ]
+        },
+        {
+          "heading": "Ce qu’une agence SEO sérieuse ne promet pas",
+          "paragraphs": [
+            "Aucune agence ne contrôle l’algorithme, les concurrents ou le calendrier de Google. Une garantie de première position, un volume de trafic promis ou une liste de livrables vague sont des signaux d’alerte.",
+            "Une proposition honnête décrit un périmètre, une méthode, des indicateurs suivis et les limites du travail. Elle distingue les actions de leur effet possible, et ne confond pas impressions, clics et conversions."
+          ],
+          "sources": [
+            {
+              "label": "Google Search Central — Avez-vous besoin d’un référenceur ?",
+              "href": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=fr"
+            },
+            {
+              "label": "Google Search Central — Crawling et indexation",
+              "href": "https://developers.google.com/search/docs/crawling-indexing/indexing?hl=fr"
+            }
+          ]
+        },
+        {
+          "heading": "Combien coûte une agence SEO au Maroc ?",
+          "paragraphs": [
+            "Le budget dépend du nombre de pages, de l’état technique, de la concurrence, des langues et du volume de contenu à produire. Un audit ponctuel n’a pas le même prix qu’un accompagnement régulier qui inclut rédaction, intégration et suivi.",
+            "Ce guide ne publie pas de moyenne de marché non vérifiée. Pour comprendre les postes qui composent un devis SEO, comparez audit, mission ponctuelle et accompagnement régulier."
+          ]
+        },
+        {
+          "heading": "Questions à poser avant de signer",
+          "list": [
+            "Quelles pages seront réellement travaillées ?",
+            "Qui rédige, qui intègre et qui valide les contenus ?",
+            "Comment les actions sont-elles priorisées ?",
+            "Quels indicateurs sont suivis et à quelle cadence ?",
+            "Que se passe-t-il à la fin de la mission ?"
+          ]
+        },
+        {
+          "heading": "Agence SEO à Casablanca : le critère local",
+          "paragraphs": [
+            "Être situé à Casablanca ne suffit pas à faire une bonne agence SEO, mais la proximité peut aider pour les ateliers, la compréhension du marché et la coordination avec une équipe locale. Nemsi Media intervient depuis Casablanca pour des entreprises de tout le Maroc.",
+            "Le critère local reste les preuves : projets réalisés, méthode, transparence et capacité à expliquer les choix. C’est ce qui distingue un partenaire d’un fournisseur."
+          ],
+          "links": [
+            {
+              "service": "seo-maroc",
+              "label": "Voir notre accompagnement SEO à Casablanca et au Maroc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+{
+    "id": "agence-web-premium-maroc",
+    "locales": ["fr"],
+    "title": {
+      "fr": "Agence web premium au Maroc : ce qui distingue un site haut de gamme"
+    },
+    "excerpt": {
+      "fr": "Agence web premium au Maroc : ce qui justifie un site haut de gamme, ce que le budget doit financer et comment comparer les agences premium."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "Web Design"
+    },
+    "readTime": {
+      "fr": "9 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "Qu’est-ce qu’une agence web premium ?",
+          "paragraphs": [
+            "Le terme premium désigne un niveau de travail, pas un style visuel. Une agence web premium démarre par le besoin : comprendre l’activité, organiser les contenus, concevoir les parcours, puis seulement habiller l’interface. Une agence qui commence par un thème et le remplit de votre contenu n’est pas premium, même à prix élevé.",
+            "La différence se voit sur trois livrables : un cadrage écrit (objectifs, audiences, contenus, actions attendues), une architecture de pages justifiée par ces objectifs, et un développement dont la performance, l’accessibilité et le SEO technique sont vérifiés avant mise en ligne."
+          ]
+        },
+        {
+          "heading": "Quand un site premium est-il justifié ?",
+          "paragraphs": [
+            "L’investissement est pertinent quand l’offre est complexe, que plusieurs audiences ont des parcours différents, que la confiance est centrale dans la décision ou que le site doit se connecter à vos outils. Pour une offre simple et un calendrier court, un site vitrine bien fait reste le meilleur choix.",
+            "Le critère n’est pas la taille de l’entreprise mais le coût d’un site qui ne performe pas : un parcours confus, des pages lentes ou une recherche introuvable font perdre des demandes chaque semaine."
+          ],
+          "table": {
+            "headers": ["Contexte", "Niveau justifié", "Signal"],
+            "rows": [
+              ["Offre simple, calendrier court", "Site vitrine soigné", "Une seule audience, une action"],
+              ["Multi-services ou multi-audiences", "Site corporate structuré", "Chaque offre a sa page et son intention"],
+              ["Vente d’un catalogue", "E-commerce complet", "Commande testée de bout en bout"],
+              ["Image, différenciation, intégrations", "Site premium sur mesure", "Cadrage écrit et parcours validés"]
+            ]
+          }
+        },
+        {
+          "heading": "Ce que le budget d’un site premium doit financer",
+          "paragraphs": [
+            "Un devis premium lisible couvre le cadrage, l’architecture de l’information, la préparation des contenus, l’UX, la direction visuelle, le développement responsive, les intégrations, la performance, le SEO technique, les tests et la mise en ligne.",
+            "Les responsabilités doivent être explicites : qui fournit les textes, les photos et les preuves ? Qui valide ? Qui gère les accès et la maintenance après le lancement ? Une proposition qui reste sur les effets visuels cache la moitié du travail."
+          ],
+          "list": [
+            "Cadrage, objectifs et audiences documentés",
+            "Arborescence et architecture de l’information",
+            "Design responsive et système visuel cohérent",
+            "Développement performant et accessible",
+            "SEO technique et données structurées au lancement",
+            "Tests, mise en ligne et prise en main de l’équipe"
+          ]
+        },
+        {
+          "heading": "Comment comparer deux agences web premium",
+          "paragraphs": [
+            "Remettez d’abord les deux propositions au même périmètre : nombre de pages, contenus à rédiger, intégrations, révisions, tests et niveau de maintenance. Comparez ensuite la méthode : l’une décrit un processus, l’autre un thème.",
+            "Une agence premium accepte de montrer son travail antérieur, d’expliquer ses choix techniques et de définir des critères de validation. Elle ne se contente pas d’un portfolio d’images : elle détaille le problème résolu et le résultat observable."
+          ]
+        },
+        {
+          "heading": "Premium n’est pas cher : ce qu’il faut vérifier",
+          "paragraphs": [
+            "Le prix élevé n’est pas une preuve de qualité. Vérifiez qui réalise le travail, avec quelles ressources, sur quelle stack, et comment les performances sont contrôlées. Un site à 80 % identique à un thème n’est pas premium.",
+            "Demandez aussi les coûts récurrents : hébergement, maintenance, évolutions, licences. Un site premium est conçu pour évoluer, donc sa structure doit le permettre sans reconstruction."
+          ],
+          "sources": [
+            {
+              "label": "Google Search Central — Core Web Vitals",
+              "href": "https://developers.google.com/search/docs/appearance/core-web-vitals?hl=fr"
+            },
+            {
+              "label": "Google Search Central — Expérience sur la page",
+              "href": "https://developers.google.com/search/docs/appearance/page-experience?hl=fr"
+            }
+          ]
+        },
+        {
+          "heading": "Agence web premium à Casablanca et au Maroc",
+          "paragraphs": [
+            "Nemsi Media est une agence web basée à Casablanca qui conçoit des sites sur mesure pour des entreprises au Maroc : cadrage, architecture, design, développement, performance et SEO au lancement.",
+            "La preuve d’une agence premium reste ses projets : des parcours conçus pour un besoin défini, des sites rapides et indexables, et un client qui sait gérer son site après la livraison."
+          ],
+          "links": [
+            {
+              "service": "creation-site-web-maroc",
+              "label": "Découvrir notre approche de création de sites web premium"
+            }
+          ]
+        }
+      ]
+    }
+  },
+{
+    "id": "site-web-commerce-local-maroc",
+    "locales": ["fr"],
+    "title": {
+      "fr": "Site web pour commerce local au Maroc : passer de la vitrine à la vente"
+    },
+    "excerpt": {
+      "fr": "Créer un site web pour un commerce local au Maroc : vitrine, catalogue, prise de commande et livraisons — le bon format selon votre boutique."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "E-commerce"
+    },
+    "readTime": {
+      "fr": "9 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "Pourquoi un commerce local a-t-il besoin d’un site web ?",
+          "paragraphs": [
+            "Vos clients vous cherchent en ligne avant de passer en boutique : horaires, adresse, produits, avis. Un commerce local sans site web perd ces recherches au profit d’annonces concurrentes ou de plateformes qui prennent une commission sur chaque vente.",
+            "Le site web de votre boutique n’est pas un catalogue de plus. C’est le seul canal où vous contrôlez le message, les prix, les données clients et la relation. Il complète les réseaux sociaux : Instagram et TikTok attirent, le site convertit et conserve."
+          ]
+        },
+        {
+          "heading": "Vitrine, catalogue ou e-commerce : quel format ?",
+          "paragraphs": [
+            "Trois formats répondent à trois étapes. La vitrine présente la boutique, ses horaires et ses services, puis reçoit les demandes. Le catalogue montre les produits et leurs caractéristiques sans vente en ligne. Le site e-commerce permet de sélectionner, commander et payer.",
+            "Le bon format dépend de votre capacité réelle à traiter les commandes : préparation, livraison, paiement, SAV. Beaucoup de boutiques pensent vouloir un e-commerce alors que leur premier besoin est une vitrine claire et un canal de commande simple."
+          ],
+          "table": {
+            "headers": ["Format", "Ce qu’il permet", "Prérequis"],
+            "rows": [
+              ["Site vitrine", "Présenter, être trouvé, recevoir des demandes", "Textes, photos, horaires"],
+              ["Catalogue en ligne", "Montrer produits, prix et dispo", "Catalogue à jour et photos nettes"],
+              ["E-commerce", "Commande, paiement, suivi", "Stock, livraison, gestion des commandes"]
+            ]
+          }
+        },
+        {
+          "heading": "Ce que vos clients veulent trouver d’abord",
+          "paragraphs": [
+            "Sur mobile et en mouvement, la recherche locale privilégie : adresse et horaires visibles dès la première ligne, numéro cliquable, photos récentes de la boutique et des produits, et un moyen direct de poser une question. Ce bloc d’information local doit être traité avant tout le reste.",
+            "Ajoutez les zones desservies si vous livrez, les modes de paiement acceptés et les avis clients. Ces informations sont aussi ce que Google utilise pour vous positionner sur une recherche géolocalisée."
+          ]
+        },
+        {
+          "heading": "Le catalogue : le vrai travail avant le site",
+          "paragraphs": [
+            "Un site de commerce local ne rattrape pas un catalogue imprécis. Avant le développement, préparez une liste de produits avec photo, nom, variantes (taille, couleur), prix et disponibilité. C’est ce travail qui rend votre site crédible.",
+            "Un catalogue limité mais complet vaut mieux qu’un catalogue large et mal renseigné : commencez par vos 10 à 30 meilleurs produits et élargissez une fois que la gestion est rodée."
+          ]
+        },
+        {
+          "heading": "Commande, paiement et livraison au Maroc",
+          "paragraphs": [
+            "La commande en ligne au Maroc repose souvent sur le paiement à la livraison, et de plus en plus sur le paiement en ligne (CMI, portefeuilles électroniques). Proposer les deux élargit votre audience.",
+            "La livraison reste la décision la plus importante : zones, tarifs, délais et partenaire. Définissez-la avant le lancement, sinon la première campagne créera des promesses que vous ne pourrez pas tenir."
+          ]
+        },
+        {
+          "heading": "Combien coûte le site d’un commerce local ?",
+          "paragraphs": [
+            "Le budget dépend du format et surtout de la préparation : un catalogue prêt, des photos nettes et des textes clairs réduisent fortement le devis. L’hébergement, le nom de domaine et la maintenance sont des coûts récurrents à prévoir.",
+            "Ce guide ne publie pas de moyenne de marché non vérifiée. Demandez un devis qui sépare design, intégration du catalogue, paiement, livraison et formation, plutôt qu’un forfait global."
+          ]
+        },
+        {
+          "heading": "Checklist avant de confier le projet",
+          "list": [
+            "Format choisi selon votre capacité à traiter les commandes",
+            "Liste des 10 à 30 produits prioritaires préparée",
+            "Photos, horaires, zones desservies et paiements identifiés",
+            "Responsable de la mise à jour du catalogue désigné",
+            "Objectif principal défini (demandes, commandes, réservations)"
+          ],
+          "links": [
+            {
+              "service": "ecommerce-maroc",
+              "label": "Voir notre approche pour les sites e-commerce au Maroc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+{
+    "id": "email-marketing-maroc-guide",
+    "locales": ["fr"],
+    "title": {
+      "fr": "Email marketing au Maroc : construire une stratégie qui convertit"
+    },
+    "excerpt": {
+      "fr": "Email marketing au Maroc : construire une liste, choisir une plateforme, écrire des emails ouverts et mesurer ce qui rapporte, sans spammers."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "Marketing"
+    },
+    "readTime": {
+      "fr": "8 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "L’email marketing a-t-il encore un sens au Maroc ?",
+          "paragraphs": [
+            "Oui, mais pas pour tout le monde. L’email reste le canal le plus économique pour fidéliser une audience existante : clients, abonnés, anciens prospects. Il devient faible pour prospecter à froid, surtout sur un marché où WhatsApp et Instagram dominent les usages quotidiens.",
+            "La valeur de l’email vient de la propriété : contrairement à une publication réseau social, personne ne vous fait payer l’accès à votre liste. C’est un actif qui grossit avec le temps, à condition de l’alimenter correctement."
+          ]
+        },
+        {
+          "heading": "Construire une liste saine, pas une liste grande",
+          "paragraphs": [
+            "Une liste de 2 000 contacts engagés vaut mieux que 20 000 adresses achetées. L’achat de données est en plus une pratique à risque au regard de la loi 09-08 sur la protection des données personnelles au Maroc.",
+            "Collectez l’opt-in explicitement : formulaire sur le site,QR code en boutique, lien dans la bio. Indiquez la fréquence et le type de contenu. Un désinscription facile est une condition, pas une option."
+          ],
+          "list": [
+            "Formulaire sur le site avec promesse claire",
+            "QR code en boutique physique",
+            "Checkout : invitation à la newsletter",
+            "Réseaux sociaux : lien vers le formulaire"
+          ]
+        },
+        {
+          "heading": "Newsletter ou emails transactionnels : ne pas confondre",
+          "paragraphs": [
+            "La newsletter est un message périodique à toute la liste. Les emails transactionnels accompagnent un acte précis : confirmation de commande, mot de passe oublié, rappel de panier abandonné. Les seconds sont souvent les plus rentables et les moins utilisés.",
+            "Une stratégie complète combine les deux : transactionnels pour la relation immédiate, newsletter pour la fidélisation, et emails segmentés (clients récents, inactifs, gros paniers) pour la réactivation."
+          ],
+          "table": {
+            "headers": ["Type", "Déclencheur", "Objectif"],
+            "rows": [
+              ["Email transactionnel", "Commande, inscription, panier", "Confirmer et accompagner"],
+              ["Newsletter", "Fréquence régulière", "Fidéliser et informer"],
+              ["Email segmenté", "Comportement client", "Réactiver et vendre"]
+            ]
+          }
+        },
+        {
+          "heading": "Choisir une plateforme d’emailing au Maroc",
+          "paragraphs": [
+            "Le choix dépend du volume, de la segmentation et des intégrations. Comparez la délivrabilité (qui aboutit en boîte, pas en spam), les automatismes, la segmentation, les modèles de design et le prix par contact, pas seulement la marque.",
+            "Vérifiez aussi la conformité : hébergement des données, preuve de consentement, lien de désinscription automatique. Une plateforme qui ne fournit pas ces fonctions vous expose, pas elle."
+          ]
+        },
+        {
+          "heading": "Écrire un email que l’on ouvre",
+          "paragraphs": [
+            "L’objet décide de l’ouverture. Il doit être court, précis et utile : une promesse, une information, une date. Les objets vagues ou les majuscules excessives déclenchent les filtres de spam et la méfiance.",
+            "Le corps doit tenir sur un écran : une idée principale, un message lisible, un appel à l’action unique. Multiplier les offres divise l’attention et le taux de clics."
+          ]
+        },
+        {
+          "heading": "Mesurer ce qui rapporte",
+          "paragraphs": [
+            "Les trois indicateurs à suivre : taux de délivrabilité (qui aboutit), taux d’ouverture (qui lit), taux de clics (qui agit). Un quatrième, souvent oublié : le taux de conversion, qui se mesure dans votre outil analytics, pas dans la plateforme d’emailing.",
+            "Les erreurs classiques : une liste achetée qui détruit la délivrabilité, une fréquence trop basse qui fait oublier, et un design image unique bloquée par les clients de messagerie. Testez, mesurez, ajustez."
+          ],
+          "sources": [
+            {
+              "label": "CNDP Maroc — Traitement des données personnelles au Maroc",
+              "href": "https://www.cndp.ma/traitement-des-donnees-personnelles-au-maroc/"
+            }
+          ]
+        },
+        {
+          "heading": "Checklist pour démarrer",
+          "list": [
+            "Objectif défini : fidéliser, vendre ou informer",
+            "Liste collectée en opt-in avec preuve de consentement",
+            "Plateforme choisie sur la délivrabilité et les segments",
+            "Premier scénario transactionnel configuré",
+            "Indicateurs branchés et première mesure après 3 envois"
+          ],
+          "links": [
+            {
+              "service": "email-marketing-maroc",
+              "label": "Voir notre accompagnement email marketing au Maroc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+{
+    "id": "guide-ecommerce-pme-maroc",
+    "locales": ["fr"],
+    "title": {
+      "fr": "Créer un site e-commerce pour une PME au Maroc : guide de A à Z"
+    },
+    "excerpt": {
+      "fr": "Guide complet pour créer un site e-commerce quand on est une petite entreprise au Maroc : catalogue, plateforme, paiement, livraison et premier mois de ventes."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "E-commerce"
+    },
+    "readTime": {
+      "fr": "11 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "Une PME au Maroc peut-elle réussir en e-commerce ?",
+          "paragraphs": [
+            "Oui, à deux conditions : un catalogue préparé et une logistique maîtrisée. La plupart des échecs ne viennent pas de la plateforme ou du design, mais de la livraison non tenue, du stock non synchronisé et d’un parcours de commande non testé sur mobile.",
+            "Le terrain est favorable : les paiements en ligne se sont démocratisés (CMI, portefeuilles électroniques), la livraison express couvre les grandes villes et les habitudes d’achat en ligne progressent chaque année."
+          ]
+        },
+        {
+          "heading": "Étape 1 : préparer le catalogue avant la plateforme",
+          "paragraphs": [
+            "Avant de choisir une plateforme, préparez vos produits. Chaque fiche a besoin : photo nette (format carré ou vertical selon la plateforme), nom, description, variantes, prix et poids. C’est ce contenu qui vend et qui rend le site crédible.",
+            "Définissez aussi vos règles : stock, retours, frais de port, délais. Un catalogue sans règles de gestion est ingérable dès la première commande."
+          ],
+          "list": [
+            "10 à 30 produits prioritaires sélectionnés",
+            "Photos nettes et cohérentes",
+            "Descriptions avec dimensions, matière et usage",
+            "Variantes (taille, couleur) et poids",
+            "Règles de stock, retours et frais de port"
+          ]
+        },
+        {
+          "heading": "Étape 2 : choisir la plateforme e-commerce",
+          "paragraphs": [
+            "Il existe trois familles : les solutions clé en main (Shopify, WooCommerce, solutions locales), les plateformes de marketplace (vous vendez chez un tiers), et le développement sur mesure. Chaque option a son coût, son autonomie et sa limite.",
+            "Pour une PME qui démarre, le critère n’est pas la puissance mais la simplicité de gestion au quotidien. Une plateforme que votre équipe ne maîtrise pas devient une contrainte, même techniquement parfaite."
+          ],
+          "table": {
+            "headers": ["Option", "Avantage", "Limite"],
+            "rows": [
+              [
+                "Clé en main (Shopify, WooCommerce)",
+                "Rapide à lancer, maintenance externalisée",
+                "Frais récurrents, personnalisation limitée"
+              ],
+              ["Marketplace", "Audience immédiate", "Commission, pas de propriété des clients"],
+              ["Sur mesure", "Contrôle total, intégrations", "Investissement initial et maintenance"]
+            ]
+          }
+        },
+        {
+          "heading": "Étape 3 : paiement, livraison et opérations",
+          "paragraphs": [
+            "Le paiement à la livraison reste majoritaire au Maroc. Proposez-le, mais ajoutez le paiement en ligne dès que possible : il réduit les annulations et les refus à la livraison, qui sont les principaux coûts cachés du e-commerce local.",
+            "La livraison se décide avant le lancement : zones, tarifs, délais et partenaire. Testez un cycle complet : commande, préparation, étiquette, expédition, suivi et retour. Ce test révèle les points de rupture avant vos clients."
+          ]
+        },
+        {
+          "heading": "Étape 4 : un site pensé pour le mobile",
+          "paragraphs": [
+            "La majorité des achats en ligne au Maroc se font sur smartphone. Votre site doit être pensé mobile d’abord : recherche rapide, fiche produit lisible, panier accessible en un geste et commande en moins de 4 étapes.",
+            "La vitesse est un facteur de conversion, pas un détail technique. Chaque seconde de chargement supplémentaire coûte des abandons, surtout sur les connexions mobiles."
+          ]
+        },
+        {
+          "heading": "Étape 5 : trouver les premiers clients",
+          "paragraphs": [
+            "Le lancement combine trois leviers : votre audience existante (email, WhatsApp, réseaux sociaux), la publicité ciblée (Instagram, TikTok, Facebook) et le SEO local (produit + ville, noms des produits en clair).",
+            "Mesurez le coût d’acquisition par canal dès la première campagne, puis réinvestissez sur ce qui marche. Évitez de disperser le budget : un canal maîtrisé vaut mieux que cinq canaux abandonnés."
+          ]
+        },
+        {
+          "heading": "Étape 6 : mesurer et corriger dès le premier mois",
+          "paragraphs": [
+            "Suivez les indicateurs qui décrivent le business, pas seulement le trafic : taux de conversion, panier moyen, taux d’abandon de panier, délai de livraison, taux de retour. Un outil analytics bien configuré dès le lancement est inestimable.",
+            "Corrigez en priorité les points de rupture que révèle le parcours : étape abandonnée, champ de formulaire bloquant, frais affichés trop tard. Chaque correction rapide protège les marges."
+          ],
+          "sources": [
+            {
+              "label": "Google Search Central — Données structurées produits",
+              "href": "https://developers.google.com/search/docs/appearance/structured-data/product?hl=fr"
+            }
+          ]
+        },
+        {
+          "heading": "Checklist de lancement e-commerce PME",
+          "list": [
+            "Catalogue prioritaire préparé et règles définies",
+            "Plateforme choisie et équipe formée à la gestion",
+            "Paiement à la livraison + paiement en ligne",
+            "Livraison testée sur un cycle complet",
+            "Commande testée sur mobile de bout en bout",
+            "Analytics configuré avant le lancement"
+          ],
+          "links": [
+            {
+              "service": "ecommerce-maroc",
+              "label": "Voir notre accompagnement e-commerce pour PME au Maroc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+{
+    "id": "seo-casablanca",
+    "locales": ["fr"],
+    "title": {
+      "fr": "SEO à Casablanca : être visible quand vos clients vous cherchent"
+    },
+    "excerpt": {
+      "fr": "SEO local à Casablanca : fiche Google, contenu géolocalisé, avis clients et référencement de proximité pour entreprises et commerces."
+    },
+    "author": "Nemsi Media",
+    "date": "2026-10-11",
+    "category": {
+      "fr": "SEO"
+    },
+    "readTime": {
+      "fr": "8 min"
+    },
+    "content": {
+      "fr": []
+    },
+    "sections": {
+      "fr": [
+        {
+          "heading": "Le SEO local à Casablanca n’est pas le SEO national",
+          "paragraphs": [
+            "Une recherche géolocalisée (« agence web Casablanca », « restaurant Maarif », « boutique en ligne Casablanca ») déclenche un jeu de résultats différent : Google Business Profile, carte, avis et trois entreprises mises en avant. Un site optimisé mais sans fiche locale n’apparaît pas dans ces résultats.",
+            "Le travail de référencement local vise donc deux cibles : votre site web (pages, contenu, structure) et votre fiche Google (informations, photos, avis, zones desservies). Les deux se renforcent."
+          ]
+        },
+        {
+          "heading": "La fiche Google Business Profile : priorité n°1",
+          "paragraphs": [
+            "C’est le levier le plus rapide et le moins coûteux. Une fiche complète et à jour apparaît sur la carte et dans le Local Pack, le bloc des trois entreprises affiché en haut des recherches locales.",
+            "Remplissez chaque champ : adresse, horaires, téléphone cliquable, site web, photos de la boutique et des produits, zones desservies et description. Publiez des actualités, répondez à chaque avis. Une fiche abandonnée perd son rang."
+          ],
+          "list": [
+            "Adresse et horaires exacts et à jour",
+            "Photos récentes : boutique, équipe, produits",
+            "Description avec vos services et votre zone",
+            "Réponses à tous les avis, positives et négatives",
+            "Actualités publiées régulièrement"
+          ]
+        },
+        {
+          "heading": "Le contenu géolocalisé sur votre site",
+          "paragraphs": [
+            "Google associe votre site à une zone quand le contenu le fait : adresse en footer, zone desservie nommée, contenu lié à votre quartier ou votre ville. Une page « contact » avec une adresse suffit à démarrer, mais ne suffit pas à se positionner.",
+            "Au-delà, ce sont les pages qui comptent : une page service qui nomme votre zone d’intervention, des contenus qui répondent aux questions locales, des horaires et itinéraires. Le mot-clé géographique doit être naturel, jamais répété mécaniquement."
+          ]
+        },
+        {
+          "heading": "Les avis clients : le signal local le plus puissant",
+          "paragraphs": [
+            "Les avis influencent à la fois le classement local et la décision du client. Une entreprise avec une note élevée et de nombreux avis précède une entreprise mieux référencée mais muette.",
+            "Demandez l’avis à chaque client satisfait au bon moment : après livraison, en boutique, dans l’email de confirmation. Répondez systématiquement, avec un message distinct pour chaque avis, jamais un copié-collé."
+          ]
+        },
+        {
+          "heading": "Les citations locales et la cohérence NAP",
+          "paragraphs": [
+            "Google vérifie que votre nom, adresse et téléphone (NAP) sont identiques partout : votre site, votre fiche Google, les annuaires locaux et les réseaux sociaux. Une incohérence affaiblit la confiance dans la localisation.",
+            "Vérifiez aussi les catégories de votre fiche : elles doivent décrire précisément votre activité, pas seulement votre secteur. La bonne catégorie peut seule déclencher votre apparition sur une recherche locale précise."
+          ]
+        },
+        {
+          "heading": "Mesurer le SEO local",
+          "paragraphs": [
+            "Les indicateurs du local ne se lisent pas dans les positions seules : recherches sur la carte, appels reçus depuis la fiche, demandes d’itinéraire, clics vers le site, photos vues. Search Console complète avec les requêtes géolocalisées qui amènent sur votre site.",
+            "Un indicateur de business comme les appels et itinéraires vaut mieux qu’une position sur un mot-clé : il traduit le référencement en visiteurs réels."
+          ]
+        },
+        {
+          "heading": "Checklist SEO local Casablanca",
+          "list": [
+            "Fiche Google Business Profile complète et à jour",
+            "Photos récentes et réponses aux avis",
+            "Adresse et zone desservie visibles sur le site",
+            "NAP identique sur site, annuaires et réseaux",
+            "Catégories de la fiche précises",
+            "Requêtes locales suivies dans Search Console"
+          ],
+          "links": [
+            {
+              "service": "seo-maroc",
+              "label": "Voir notre accompagnement SEO à Casablanca et au Maroc"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

@@ -60,6 +60,24 @@ const metaTitles = {
   "site-sur-mesure-ou-template": {
     fr: "Site sur mesure ou template au Maroc ?",
   },
+  "agence-seo-maroc": {
+    fr: "Agence SEO au Maroc : choisir son prestataire",
+  },
+  "agence-web-premium-maroc": {
+    fr: "Agence web premium au Maroc : haut de gamme",
+  },
+  "site-web-commerce-local-maroc": {
+    fr: "Site web pour commerce local au Maroc",
+  },
+  "email-marketing-maroc-guide": {
+    fr: "Email marketing au Maroc : stratégie qui convertit",
+  },
+  "guide-ecommerce-pme-maroc": {
+    fr: "Créer un site e-commerce PME au Maroc : guide",
+  },
+  "seo-casablanca": {
+    fr: "SEO à Casablanca : visibilité locale",
+  },
 }
 
 export function getInsightMetaTitle(article, lang) {

@@ -63,6 +63,30 @@ export const insightLinks = {
     service: "creation-site-web-maroc",
     related: ["prix-creation-site-web-maroc", "site-web-premium-maroc"],
   },
+  "agence-seo-maroc": {
+    service: "seo-maroc",
+    related: ["prix-seo-maroc", "seo-maroc-2026"],
+  },
+  "agence-web-premium-maroc": {
+    service: "creation-site-web-maroc",
+    related: ["site-web-premium-maroc", "site-sur-mesure-ou-template"],
+  },
+  "site-web-commerce-local-maroc": {
+    service: "ecommerce-maroc",
+    related: ["guide-ecommerce-pme-maroc", "preparer-catalogue-produit-ecommerce"],
+  },
+  "email-marketing-maroc-guide": {
+    service: "email-marketing-maroc",
+    related: ["newsletter-entreprise-audience-existante", "ecommerce-maroc"],
+  },
+  "guide-ecommerce-pme-maroc": {
+    service: "ecommerce-maroc",
+    related: ["ecommerce-maroc", "site-web-commerce-local-maroc"],
+  },
+  "seo-casablanca": {
+    service: "seo-maroc",
+    related: ["seo-local-maroc", "agence-seo-maroc"],
+  },
 }
 
 export function getInsightLinks(id) {
