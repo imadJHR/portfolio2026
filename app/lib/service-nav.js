@@ -5,7 +5,7 @@ import { serviceCatalog } from "./service-data"
 // Les libellés et les slugs viennent du serviceCatalog : aucune liste
 // de services n'est dupliquée ici.
 export const serviceClusters = [
-  { id: "web", fr: "Web & Développement", en: "Web & Development", slugs: ["creation-site-web-maroc", "landing-page-maroc", "ecommerce-maroc", "application-web-sur-mesure", "backend-api"] },
+  { id: "web", fr: "Web & Développement", en: "Web & Development", slugs: ["creation-site-web-maroc", "landing-page-maroc", "ecommerce-maroc", "application-web-sur-mesure", "creation-logiciel-windows-maroc", "backend-api"] },
   { id: "marketing", fr: "Marketing & Acquisition", en: "Marketing & Acquisition", slugs: ["seo-maroc", "publicite-payante-maroc", "social-media-maroc", "email-marketing-maroc", "marketing-influence-maroc"] },
   { id: "brand", fr: "Brand & Contenu", en: "Brand & Content", slugs: ["branding-identite-marque", "ui-ux-identite-visuelle", "design-graphique-maroc", "production-photo-video-maroc", "maintenance-site-web"] },
 ]

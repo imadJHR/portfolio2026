@@ -17,6 +17,7 @@ const serviceImages = [
 // Libellés compacts et différenciés pour la grille des services.
 // Chaque entrée reste alignée avec le name/title de la page de service correspondante.
 const gridLabels = {
+  "creation-logiciel-windows-maroc": { fr: ["Logiciels Windows", "Gestion, facturation et outils métier sur mesure"], en: ["Windows software", "Custom inventory, invoicing and business tools"] },
   "branding-identite-marque": { fr: ["Identité de marque", "Logo, système visuel et lignes directrices"], en: ["Brand identity", "Logo, visual system and guidelines"] },
   "creation-site-web-maroc": { fr: ["Sites corporate", "Interfaces précises, rapides et responsives"], en: ["Corporate websites", "Precise, fast and responsive interfaces"] },
   "ecommerce-maroc": { fr: ["E-commerce", "Boutiques claires et simples à administrer"], en: ["E-commerce", "Clear online stores that are easy to manage"] },
@@ -85,7 +86,7 @@ export function Services({ lang, variant = "home" }) {
           <div className="nm-section-heading">
             <span className="nm-index">01</span>
             <p className="nm-kicker">{lang === "en" ? "AREAS OF EXPERTISE" : "CHAMPS D’EXPERTISE"}</p>
-            <h2>{lang === "en" ? "Fifteen areas of expertise, one vision." : "Quinze expertises, une seule vision."}</h2>
+            <h2>{lang === "en" ? "Sixteen areas of expertise, one vision." : "Seize expertises, une seule vision."}</h2>
             <p>{lang === "en" ? "Our services cover the full digital brand journey: identity, website, application, marketing and maintenance." : "De l’identité au site, à l’application, au marketing et à la maintenance : tout le parcours digital."}</p>
           </div>
           {clusters.map((cluster) => (

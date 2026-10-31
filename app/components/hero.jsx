@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import { ArrowDown, ArrowUpRight } from "lucide-react"
-import { WHATSAPP_NUMBER } from "../lib/leads"
 
 const frenchHeroPhrases = [["rapide,", "précis"], ["beau,", "efficace"], ["clair,", "utile"], ["simple,", "puissant"], ["pensé pour", "convertir"]]
 const englishHeroPhrases = [["fast,", "precise"], ["beautiful,", "effective"], ["clear,", "useful"], ["simple,", "powerful"], ["built to", "convert"]]
@@ -49,9 +48,6 @@ function RotatingText({ phrases }) {
 export function Hero({ lang }) {
   const isEnglish = lang === "en"
 
-  const message = isEnglish ? "Hello, I’d like to discuss my digital project." : "Bonjour, je souhaite discuter de mon projet digital."
-  const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
-
   return (
     <section id="home" className="nm-hero">
       <div className="container nm-hero__grid">
@@ -79,7 +75,7 @@ export function Hero({ lang }) {
               </>}
             </p>
             <div className="nm-hero__actions">
-              <a className="nm-button nm-button--primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">{isEnglish ? "Start your project" : "Démarrer un projet"}<ArrowUpRight aria-hidden="true" /></a>
+              <Link className="nm-button nm-button--primary" href={`/${isEnglish ? "en" : "fr"}/devis`}>{isEnglish ? "Start your project" : "Démarrer un projet"}<ArrowUpRight aria-hidden="true" /></Link>
               <Link className="nm-button nm-button--text" href="#portfolio">{isEnglish ? "View projects" : "Voir les projets"}<span aria-hidden="true">↘</span></Link>
             </div>
             <ul className="nm-hero__scope" aria-label={isEnglish ? "Areas of expertise" : "Domaines d’intervention"}>

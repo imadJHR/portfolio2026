@@ -5,6 +5,7 @@ import { socialMedia } from "./services/social-media"
 import { marketingInfluence } from "./services/marketing-influence"
 import { publicitePayante } from "./services/publicite-payante"
 import { emailMarketing } from "./services/email-marketing"
+import { logicielsWindows } from "./services/logiciels-windows"
 
 export const serviceCatalog = [
   branding,
@@ -698,6 +699,7 @@ export const serviceCatalog = [
       ],
     },
   },
+  logicielsWindows,
 ]
 
 export const serviceSlugs = serviceCatalog.map((service) => service.slug)

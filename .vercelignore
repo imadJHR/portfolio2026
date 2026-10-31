@@ -1,0 +1,10 @@
+# Private local configuration is provided through Vercel environment variables.
+.env*
+.git
+
+# Separate media projects and render outputs are not part of this website.
+carousel/
+carousel-output/
+carousel-02/
+carousel-02-output/
+nemsi-reel-digital/

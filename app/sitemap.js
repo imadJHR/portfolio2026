@@ -38,7 +38,7 @@ export default function sitemap() {
   const servicePages = serviceCatalog.flatMap((service) =>
     ["fr", "en"].map((lang) => ({
       url: `${SITE_URL}/${lang}/services/${service.slug}`,
-      lastModified: updatedAt,
+      lastModified: service.updatedAt ? new Date(service.updatedAt) : updatedAt,
       changeFrequency: "weekly",
       priority: 0.9,
     })),
