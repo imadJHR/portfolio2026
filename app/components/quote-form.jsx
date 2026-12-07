@@ -1,17 +1,16 @@
 "use client"
 
-import { useRef, useState } from "react"
+import { useState } from "react"
 import Link from "next/link"
-import { Loader2, Send, Check } from "lucide-react"
-import { trackLead } from "../lib/leads"
+import { MessageCircle } from "lucide-react"
+import { WHATSAPP_NUMBER } from "../lib/leads"
 import { validateQuote } from "../lib/quote-request"
 import { services, englishServices, budgets, englishBudgets, windowsGroups } from "../lib/quote-options"
 
 export default function QuoteForm({ lang }) {
   const [error, setError] = useState("")
-  const [status, setStatus] = useState("idle")
-  const [reference, setReference] = useState("")
-  const submitting = useRef(false)
+  const [prepared, setPrepared] = useState(null)
+  const [copyStatus, setCopyStatus] = useState("")
   const isEnglish = lang === "en"
   const localizedServices = isEnglish ? services.map((service, index) => ({ ...service, label: englishServices[index] })) : services
   const localizedBudgets = isEnglish ? budgets.map((budget, index) => ({ ...budget, label: englishBudgets[index] })) : budgets
@@ -40,60 +39,96 @@ export default function QuoteForm({ lang }) {
     }))
   }
 
-  const handleSubmit = async (event) => {
+  const openPreparedQuote = (quote) => {
+    // Keep the form available in this tab if WhatsApp is unavailable.
+    // A WhatsApp handoff is not proof that the customer sent a message.
+    window.open(quote.url, "_blank", "noopener,noreferrer")
+  }
+
+  const handleSubmit = (event) => {
     event.preventDefault()
-    if (submitting.current) return
+    setError("")
+    if (form.website) {
+      setError(isEnglish ? "Unable to prepare this request." : "Impossible de préparer cette demande.")
+      return
+    }
     if (!form.services.length || (hasWindowsSoftware && !form.softwareTypes.length)) {
       setError(isEnglish ? "Select at least one service and, for Windows software, a software type." : "Sélectionnez au moins un service et, pour un logiciel Windows, un type de logiciel.")
       return
     }
-    if (!validateQuote({ ...form, language: lang })) {
+    const data = validateQuote({ ...form, language: lang })
+    if (!data) {
       setError(isEnglish ? "Check your name, email and phone number, and describe your project in at least 10 characters." : "Vérifiez votre nom, votre email et votre téléphone, puis décrivez votre projet en au moins 10 caractères.")
       return
     }
-    submitting.current = true
-    setStatus("sending")
-    setError("")
-    try {
-      const response = await fetch("/api/devis", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, language: lang }),
-        signal: AbortSignal.timeout(45000),
-      })
-      const result = await response.json()
-      if (!response.ok || !result.ok) {
-        setError(result.error === "too_many_requests"
-          ? (isEnglish ? "Too many attempts. Please try again in 15 minutes or contact us directly." : "Trop de tentatives. Réessayez dans 15 minutes ou contactez-nous directement.")
-          : (isEnglish ? "Your request could not be sent. Your information has been kept. Please try again or email contact@nemsimedia.ma." : "Votre demande n’a pas pu être envoyée. Vos informations sont conservées. Réessayez ou écrivez à contact@nemsimedia.ma."))
-        setStatus("idle")
-        return
+
+    const serviceLabels = data.services.map((value) => localizedServices.find((option) => option.value === value).label)
+    const lines = [
+      isEnglish ? "*NEW QUOTE REQUEST — NEMSI MEDIA*" : "*NOUVELLE DEMANDE DE DEVIS — NEMSI MEDIA*",
+      "",
+      `${isEnglish ? "Full name" : "Nom complet"} : ${data.name}`,
+      `${isEnglish ? "Phone" : "Téléphone"} : ${data.phone}`,
+      `Email : ${data.email}`,
+      "",
+      isEnglish ? "*Required services*" : "*Services souhaités*",
+      ...serviceLabels.map((label) => `- ${label}`),
+    ]
+    if (data.services.includes("logiciel-windows")) {
+      for (const group of windowsGroups) {
+        const labels = data[group.key].map((value) => group.options.find((option) => option.value === value)[isEnglish ? "en" : "fr"])
+        if (labels.length) lines.push("", `*${group[isEnglish ? "en" : "fr"]}*`, ...labels.map((label) => `- ${label}`))
       }
-      setReference(result.reference)
-      setStatus("sent")
-      try { trackLead("quote_form", { language: lang, services: form.services.join(","), method: "email" }) } catch { /* Analytics must not change the delivery result. */ }
+    }
+    const budgetLabel = data.budget
+      ? localizedBudgets.find((option) => option.value === data.budget).label
+      : (isEnglish ? "Not specified" : "Non précisé")
+    lines.push("", `${isEnglish ? "Estimated budget" : "Budget estimé"} : ${budgetLabel}`, "", isEnglish ? "*Project description*" : "*Description du projet*", data.need, "", `Source : nemsimedia.ma/${lang}/devis`)
+    const message = lines.join("\n")
+    const chatUrl = `https://wa.me/${WHATSAPP_NUMBER}`
+    // URLSearchParams safely encodes Unicode and prevents form data from changing the destination.
+    const url = new URL(chatUrl)
+    url.searchParams.set("text", message)
+    // Conservative app-side guard for long URLs: never truncate the customer's description.
+    const manualCopy = url.href.length > 8000
+    const quote = { message, url: manualCopy ? chatUrl : url.href, manualCopy }
+    setPrepared(quote)
+    setCopyStatus("")
+    if (!manualCopy) openPreparedQuote(quote)
+  }
+
+  const copyPreparedQuote = async () => {
+    try {
+      await navigator.clipboard.writeText(prepared.message)
+      setCopyStatus(isEnglish ? "Message copied." : "Message copié.")
     } catch {
-      setStatus("idle")
-      setError(isEnglish ? "The connection was interrupted. Your information has been kept. If in doubt, email contact@nemsimedia.ma before retrying." : "La connexion a été interrompue. Vos informations sont conservées. En cas de doute, écrivez à contact@nemsimedia.ma avant de réessayer.")
-    } finally {
-      submitting.current = false
+      setCopyStatus(isEnglish ? "Select and copy the text below manually." : "Sélectionnez et copiez manuellement le texte ci-dessous.")
     }
   }
 
-  if (status === "sent") return (
-    <div role="status" className="space-y-5 border border-[var(--border)] p-6 sm:p-10">
-      <Check aria-hidden="true" className="h-8 w-8 text-[var(--brand)]" />
-      <p className="nm-kicker">{isEnglish ? "REQUEST SENT" : "DEMANDE ENVOYÉE"}</p>
-      <h2 className="text-3xl font-semibold">{isEnglish ? "Let’s talk about your project." : "Parlons de votre projet."}</h2>
-      <p>{isEnglish ? "Thank you. Your quote request has been sent to our team. We will get back to you using the contact details provided." : "Merci. Votre demande de devis a été envoyée à notre équipe. Nous reviendrons vers vous aux coordonnées indiquées."}</p>
-      <p className="text-sm text-[var(--text-muted)]">{isEnglish ? "Reference" : "Référence"} : {reference}</p>
-      <a className="nm-button nm-button--text" href="mailto:contact@nemsimedia.ma">contact@nemsimedia.ma</a>
+  if (prepared) return (
+    <div className="space-y-5 border border-[var(--border)] p-6 sm:p-10">
+      <MessageCircle aria-hidden="true" className="h-8 w-8 text-[var(--brand)]" />
+      <p className="nm-kicker">{isEnglish ? "REQUEST PREPARED" : "DEMANDE PRÉPARÉE"}</p>
+      <h2 className="text-3xl font-semibold">{isEnglish ? "Send your request on WhatsApp." : "Envoyez votre demande sur WhatsApp."}</h2>
+      <p>{prepared.manualCopy
+        ? (isEnglish ? "Your request is too long for a reliable prefilled link. Copy the full message, open WhatsApp, paste it and press Send." : "Votre demande est trop longue pour un lien prérempli fiable. Copiez le message complet, ouvrez WhatsApp, collez-le et appuyez sur Envoyer.")
+        : (isEnglish ? "WhatsApp opens with your request prefilled. Check the message and press Send in WhatsApp to send it to our team." : "WhatsApp s’ouvre avec votre demande préremplie. Vérifiez le message puis appuyez sur Envoyer dans WhatsApp pour nous le transmettre.")}</p>
+      <button type="button" className="nm-button nm-button--primary" onClick={() => openPreparedQuote(prepared)}>
+        <MessageCircle aria-hidden="true" className="h-4 w-4" />{isEnglish ? "Open WhatsApp" : "Ouvrir WhatsApp"}
+      </button>
+      <div className="space-y-2">
+        <label htmlFor="quote-whatsapp-message" className="block text-sm font-semibold">{isEnglish ? "Your complete message" : "Votre message complet"}</label>
+        <textarea id="quote-whatsapp-message" readOnly rows={6} value={prepared.message} className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm" />
+        <button type="button" className="nm-button nm-button--text" onClick={copyPreparedQuote}>{isEnglish ? "Copy message" : "Copier le message"}</button>
+        <p role="status" className="text-sm">{copyStatus}</p>
+      </div>
+      <button type="button" className="nm-button nm-button--text" onClick={() => { setPrepared(null); setCopyStatus("") }}>{isEnglish ? "Edit my request" : "Modifier ma demande"}</button>
     </div>
   )
 
   return (
-    <form onSubmit={handleSubmit} aria-busy={status === "sending"}>
-      <fieldset disabled={status === "sending"} className="m-0 min-w-0 space-y-5 border-0 p-0">
+    <form onSubmit={handleSubmit}>
+      <fieldset className="m-0 min-w-0 space-y-5 border-0 p-0">
       <div className="sr-only" aria-hidden="true"><label htmlFor="quote-website">Website</label><input id="quote-website" name="website" tabIndex={-1} autoComplete="off" value={form.website} onChange={(event) => setForm((current) => ({ ...current, website: event.target.value }))} /></div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="space-y-1.5">
@@ -242,13 +277,14 @@ export default function QuoteForm({ lang }) {
         />
       </div>
 
+      <p className="text-xs text-[var(--text-muted)]">{isEnglish ? "Your details will be included in a WhatsApp message to our business number. You must confirm the message in WhatsApp to send your request." : "Vos informations seront intégrées à un message WhatsApp vers notre numéro professionnel. Vous devrez confirmer l’envoi dans WhatsApp pour transmettre votre demande."}</p>
       {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
       <button
         type="submit"
         className="flex w-full items-center justify-center gap-2 rounded-full bg-[var(--brand)] px-6 py-3.5 text-sm font-bold text-white transition hover:opacity-90 disabled:opacity-50"
       >
-        {status === "sending" ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : <Send className="h-4 w-4" aria-hidden="true" />}
-        {status === "sending" ? (isEnglish ? "Sending…" : "Envoi en cours…") : (isEnglish ? "Send my quote request" : "Envoyer ma demande de devis")}
+        <MessageCircle className="h-4 w-4" aria-hidden="true" />
+        {isEnglish ? "Send via WhatsApp" : "Envoyer via WhatsApp"}
       </button>
       </fieldset>
     </form>
