@@ -26,6 +26,18 @@ export default function sitemap() {
     priority: page.priority,
   }))
 
+  // Page tarifs (contenu chiffré, dates de sources publiques) : lastModified dédié.
+  const pricingUpdatedAt = new Date("2026-12-22")
+  const pricingPages = [
+    { path: "/fr/prix-creation-site-web-maroc", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/en/prix-creation-site-web-maroc", priority: 0.8, changeFrequency: "monthly" },
+  ].map((page) => ({
+    url: `${SITE_URL}${page.path}`,
+    lastModified: pricingUpdatedAt,
+    changeFrequency: page.changeFrequency,
+    priority: page.priority,
+  }))
+
   const articlePages = insightsData.flatMap((article) =>
     (article.locales || ["fr", "en"]).map((lang) => ({
       url: `${SITE_URL}/${lang}/insights/${article.id}`,
@@ -44,5 +56,5 @@ export default function sitemap() {
     })),
   )
 
-  return [...staticPages, ...servicePages, ...articlePages]
+  return [...staticPages, ...pricingPages, ...servicePages, ...articlePages]
 }

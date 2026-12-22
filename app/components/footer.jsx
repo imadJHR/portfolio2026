@@ -4,8 +4,8 @@ import { LogoMark } from "./logo/logo-mark"
 import { navServices } from "../lib/service-nav"
 
 const content = {
-  fr: { links: [["Studio", "/fr/a-propos"], ["Insights", "/fr/insights"], ["Contact", "/fr/contact"]], tagline: "Digital. Clair. Marocain.", location: "Casablanca, Maroc", top: "Retour en haut ↑", allServices: "Tous les services", servicesLabel: "Services" },
-  en: { links: [["Studio", "/en/a-propos"], ["Insights", "/en/insights"], ["Contact", "/en/contact"]], tagline: "Digital. Clear. Moroccan.", location: "Casablanca, Morocco", top: "Back to top ↑", allServices: "All services", servicesLabel: "Services" },
+  fr: { links: [["Studio", "/fr/a-propos"], ["Tarifs", "/fr/prix-creation-site-web-maroc"], ["Insights", "/fr/insights"], ["Contact", "/fr/contact"]], tagline: "Digital. Clair. Marocain.", location: "Casablanca, Maroc", top: "Retour en haut ↑", allServices: "Tous les services", servicesLabel: "Services" },
+  en: { links: [["Studio", "/en/a-propos"], ["Pricing", "/en/prix-creation-site-web-maroc"], ["Insights", "/en/insights"], ["Contact", "/en/contact"]], tagline: "Digital. Clear. Moroccan.", location: "Casablanca, Morocco", top: "Back to top ↑", allServices: "All services", servicesLabel: "Services" },
 }
 export default function Footer({ lang }) {
   const locale = lang === "en" ? "en" : "fr"

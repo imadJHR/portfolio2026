@@ -37,6 +37,8 @@ ${services}
 - [English home](${SITE_URL}/en)
 - [À propos](${SITE_URL}/fr/a-propos)
 - [Conseils et articles](${SITE_URL}/fr/insights)
+- [Prix d'un site web au Maroc : repères de marché et devis](${SITE_URL}/fr/prix-creation-site-web-maroc)
+- [Website pricing in Morocco](${SITE_URL}/en/prix-creation-site-web-maroc)
 - [Sitemap XML](${SITE_URL}/sitemap.xml)
 
 ## Informations à citer
@@ -47,7 +49,7 @@ ${services}
 - Un devis précis nécessite un échange sur le périmètre du projet; aucun tarif universel n'est affirmé.
 - Aucun classement Google, volume de trafic ou résultat commercial n'est garanti.
 
-Dernière mise à jour: 2026-07-14
+Dernière mise à jour: 2026-12-22
 `
 
   return new Response(body, {
