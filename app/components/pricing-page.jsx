@@ -116,6 +116,12 @@ export function PricingPage({ lang }) {
                 {sections.offers.notes.map((note) => <li key={note}>{note}</li>)}
               </ul>
             </div>
+            <div className="mt-6 max-w-3xl">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">{sections.offers.terms.label}</p>
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--text-secondary)]">
+                {sections.offers.terms.items.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+            </div>
           </div>
         </section>
 

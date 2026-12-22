@@ -9,7 +9,7 @@
 export const pricingContent = {
   fr: {
     metaTitle: "Prix d'un site web au Maroc : tarifs, budgets et devis",
-    metaDescription: "Prix d'un site web au Maroc : tarifs de départ Nemsi Media par format (vitrine, e-commerce, application web), ce qui est inclus, ce qui fait varier le budget et devis écrit sous 24 h.",
+    metaDescription: "Prix d'un site web au Maroc : tarifs de départ Nemsi Media HT par offre (vitrine, landing, e-commerce, application, SEO, maintenance), inclus, variables et devis écrit sous 24 h.",
     breadcrumb: "Tarifs",
     eyebrow: "PRIX & DEVIS · SITE WEB AU MAROC",
     h1: "Prix d'un site web au Maroc",
@@ -63,11 +63,24 @@ export const pricingContent = {
           ["Site vitrine", "à partir de 3 000 DH HT", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
           ["Site e-commerce", "à partir de 5 000 DH HT", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
           ["Application web, CRM ou réservation", "à partir de 8 000 DH HT", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation.", "Modules métier, nombre d'utilisateurs, intégrations et migration de données."],
+          ["Landing page", "à partir de 2 000 DH HT", "1 page, design responsive, formulaire et bouton WhatsApp, SEO de base, 1 série de retouches.", "Périmètre détaillé dans le devis."],
+          ["Audit SEO (mission ponctuelle)", "à partir de 1 500 DH HT", "Audit technique, mots-clés, plan d'action.", "Périmètre détaillé dans le devis."],
+          ["Accompagnement SEO (mensuel)", "à partir de 2 000 DH HT / mois", "Corrections, optimisation des pages, 2 contenus, rapport mensuel.", "Périmètre détaillé dans le devis."],
+          ["Maintenance web", "à partir de 400 DH HT / mois", "Mises à jour, sauvegardes, surveillance, jusqu'à 1 h de petites modifications.", "Nouvelles fonctionnalités : sur devis."],
         ],
         notes: [
           "Les tarifs de départ sont exprimés hors taxes (HT) et correspondent au périmètre décrit pour chaque format. Le devis final détaille page par page ce que vous fournissez, ce que nous produisons et les étapes de réalisation.",
           "Notre formulaire de devis utilise quatre tranches indicatives — moins de 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
+          "Aucune garantie de position sur Google n'est associée à ces prestations.",
         ],
+        terms: {
+          label: "Délais et paiement",
+          items: [
+            "Délais indicatifs : site vitrine 3 à 5 jours ; landing page 5 à 7 jours ; site e-commerce 1 à 2 semaines ; application web sur devis.",
+            "Paiement : 50 % à la commande, 50 % à la livraison.",
+            "Corrections de bugs gratuites pendant 30 jours après la mise en ligne.",
+          ],
+        },
       },
       types: {
         index: "04",
@@ -132,9 +145,12 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Questions fréquentes sur les prix",
         items: [
-          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Nos tarifs de départ, hors taxes : site vitrine à partir de 3 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web, CRM ou réservation à partir de 8 000 DH HT. Le montant exact est fixé après un cadrage gratuit et écrit dans un devis détaillé." },
+          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Nos tarifs de départ, hors taxes : site vitrine à partir de 3 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web, CRM ou réservation à partir de 8 000 DH HT, landing page à partir de 2 000 DH HT. Le montant exact est fixé après un cadrage gratuit et écrit dans un devis détaillé." },
           { q: "Pourquoi deux devis pour le même site sont-ils si différents ?", a: "Parce que le périmètre réel diffère : contenus fournis ou rédigés, design sur mesure ou thème adapté, performance et SEO technique, propriété du code, formation, maintenance incluse ou non. Un devis moins cher se compare toujours ligne par ligne avant de comparer le total." },
           { q: "Combien coûte un site e-commerce au Maroc ?", a: "À partir de 5 000 DH HT. Le devis dépend ensuite du nombre de produits et de variantes, du design, des contenus à préparer et des intégrations de paiement, de livraison ou de gestion. Une boutique simple n'a pas le même coût qu'un catalogue multi-variantes connecté à un outil de gestion : nous chiffrons après avoir listé produits, variantes et opérations." },
+          { q: "Combien coûte une landing page au Maroc ?", a: "À partir de 2 000 DH HT. Elle comprend une page, un design responsive, un formulaire et un bouton WhatsApp, un SEO de base et une série de retouches. Le délai indicatif est de 5 à 7 jours." },
+          { q: "Combien coûte le SEO au Maroc ?", a: "Deux formules : un audit ponctuel à partir de 1 500 DH HT (audit technique, mots-clés, plan d'action) et un accompagnement mensuel à partir de 2 000 DH HT par mois (corrections, optimisation des pages, 2 contenus, rapport mensuel). Aucune garantie de position sur Google n'est associée à ces prestations." },
+          { q: "Combien coûte la maintenance d'un site web ?", a: "À partir de 400 DH HT par mois : mises à jour, sauvegardes, surveillance et jusqu'à 1 heure de petites modifications. Les nouvelles fonctionnalités font l'objet d'un devis séparé." },
           { q: "Le référencement (SEO) est-il inclus dans le prix ?", a: "Les fondations techniques sont incluses dans nos sites : structure sémantique, métadonnées, sitemap, vitesse et mobile. Une stratégie SEO continue (audit, contenus, suivi) est un accompagnement distinct, chiffré séparément." },
           { q: "Combien coûte la refonte d'un site existant ?", a: "Cela dépend de ce que l'on conserve et de ce que l'on prépare : URLs, redirections, contenus, architecture. Une refonte est chiffrée comme un projet avec un volet migration et contrôle SEO, jamais comme un simple changement de design." },
           { q: "Puis-je fournir les contenus pour réduire le budget ?", a: "Oui. Si vos textes, pages et images sont prêts et validés, une partie de la production disparaît du devis. Nous indiquons toujours ce que vous fournissez et ce que nous produisons." },
@@ -159,7 +175,7 @@ export const pricingContent = {
 
   en: {
     metaTitle: "Website pricing in Morocco | Clear quote in 24 hours",
-    metaDescription: "Website pricing in Morocco: Nemsi Media starting prices by format (business website, e-commerce, web application), what is included, what drives the budget and a clear written quote within 24 hours.",
+    metaDescription: "Website pricing in Morocco: Nemsi Media starting prices excl. VAT by offer (business website, landing, e-commerce, application, SEO, maintenance), inclusions, variables and a clear written quote within 24 hours.",
     breadcrumb: "Pricing",
     eyebrow: "PRICING & QUOTES · WEBSITES IN MOROCCO",
     h1: "Website pricing in Morocco",
@@ -213,11 +229,24 @@ export const pricingContent = {
           ["Business website", "from 3,000 MAD excl. VAT", "Scoping and page structure, wireframes and visual direction, responsive design, Next.js development, launch technical SEO, forms and measurement.", "Number of pages, custom design, content to produce, languages and integrations."],
           ["E-commerce website", "from 5,000 MAD excl. VAT", "Catalogue and categories, product pages, cart and checkout, suitable payment, order management, e-commerce analytics.", "Number of products and variants, design, content, payment, delivery, areas served and management integrations."],
           ["Web application, CRM or booking", "from 8,000 MAD excl. VAT", "Functional scoping, application UX, authentication and roles, dashboard, documentation.", "Business modules, number of users, integrations and data migration."],
+          ["Landing page", "from 2,000 MAD excl. VAT", "One page, responsive design, form and WhatsApp button, basic SEO, one round of revisions.", "Scope detailed in the quote."],
+          ["SEO audit (one-off assignment)", "from 1,500 MAD excl. VAT", "Technical audit, keywords, action plan.", "Scope detailed in the quote."],
+          ["SEO support (monthly)", "from 2,000 MAD excl. VAT / month", "Fixes, page optimisation, 2 content pieces, monthly report.", "Scope detailed in the quote."],
+          ["Website maintenance", "from 400 MAD excl. VAT / month", "Updates, backups, monitoring, up to 1 hour of small changes.", "New features: on quote."],
         ],
         notes: [
           "Starting prices are excluding VAT and match the scope described for each format. The final quote details, page by page, what you provide, what we produce and the delivery stages.",
           "Our quote form uses four indicative budget brackets — under 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
+          "No guarantee of Google rankings is attached to these services.",
         ],
+        terms: {
+          label: "Timelines and payment",
+          items: [
+            "Indicative timelines: business website 3 to 5 days; landing page 5 to 7 days; e-commerce website 1 to 2 weeks; web application on quote.",
+            "Payment: 50% on order, 50% on delivery.",
+            "Free bug fixes for 30 days after launch.",
+          ],
+        },
       },
       types: {
         index: "04",
@@ -282,9 +311,12 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Frequently asked questions about pricing",
         items: [
-          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Our starting prices, excluding VAT: business website from 3,000 MAD excl. VAT, e-commerce website from 5,000 MAD excl. VAT, web application, CRM or booking from 8,000 MAD excl. VAT. The exact amount is set after free scoping and written into a detailed quote." },
+          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Our starting prices, excluding VAT: business website from 3,000 MAD excl. VAT, e-commerce website from 5,000 MAD excl. VAT, web application, CRM or booking from 8,000 MAD excl. VAT, landing page from 2,000 MAD excl. VAT. The exact amount is set after free scoping and written into a detailed quote." },
           { q: "Why are two quotes for the same website so different?", a: "Because the real scope differs: content provided or written, custom design or adapted theme, performance and technical SEO, code ownership, training, maintenance included or not. Always compare the line-by-line detail before comparing totals." },
           { q: "How much does an e-commerce website cost in Morocco?", a: "From 5,000 MAD excl. VAT. The quote then depends on the number of products and variants, the design, the content to prepare and the payment, delivery or management integrations. A simple store does not cost the same as a multi-variant catalogue connected to a management tool: we price after listing products, variants and operations." },
+          { q: "How much does a landing page cost in Morocco?", a: "From 2,000 MAD excl. VAT. It includes one page, a responsive design, a form and a WhatsApp button, basic SEO and one round of revisions. The indicative timeline is 5 to 7 days." },
+          { q: "How much does SEO cost in Morocco?", a: "Two formulas: a one-off audit from 1,500 MAD excl. VAT (technical audit, keywords, action plan) and monthly support from 2,000 MAD excl. VAT per month (fixes, page optimisation, 2 content pieces, monthly report). No guarantee of Google rankings is attached to these services." },
+          { q: "How much does website maintenance cost?", a: "From 400 MAD excl. VAT per month: updates, backups, monitoring and up to 1 hour of small changes. New features are quoted separately." },
           { q: "Is SEO included in the price?", a: "Technical foundations are included in our websites: semantic structure, metadata, sitemap, speed and mobile. An ongoing SEO strategy (audit, content, tracking) is a separate engagement, priced separately." },
           { q: "How much does redesigning an existing website cost?", a: "It depends on what is kept and what is prepared: URLs, redirects, content, architecture. A redesign is priced as a project with a migration and SEO-check workstream, never as a simple design change." },
           { q: "Can I provide the content to reduce the budget?", a: "Yes. If your copy, pages and images are ready and approved, part of the production leaves the quote. We always state what you provide and what we produce." },

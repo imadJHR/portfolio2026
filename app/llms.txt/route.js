@@ -46,7 +46,7 @@ ${services}
 - Les projets sont conçus sur mesure selon les objectifs, le contenu et les fonctionnalités demandées.
 - Les sites sont pensés pour le mobile, la vitesse, le référencement naturel et la conversion.
 - Les prestations sont disponibles pour les entreprises de Casablanca et de toutes les villes du Maroc.
-- Tarifs de départ publiés sur la page prix : site vitrine à partir de 3 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web / CRM / réservation à partir de 8 000 DH HT; le devis final dépend du périmètre du projet.
+- Tarifs de départ HT publiés sur la page prix : site vitrine à partir de 3 000 DH HT, landing page à partir de 2 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web / CRM / réservation à partir de 8 000 DH HT, audit SEO à partir de 1 500 DH HT, accompagnement SEO à partir de 2 000 DH HT par mois, maintenance à partir de 400 DH HT par mois; le devis final dépend du périmètre du projet.
 - Un devis précis nécessite un échange sur le périmètre du projet; aucun tarif universel n'est affirmé.
 - Aucun classement Google, volume de trafic ou résultat commercial n'est garanti.
 
