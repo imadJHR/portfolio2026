@@ -62,7 +62,7 @@ export const pricingContent = {
         rows: [
           ["Site vitrine", "à partir de 3 000 DH HT", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure, 2 séries de retouches.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
           ["Site e-commerce", "à partir de 5 000 DH HT", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce, 2 séries de retouches.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
-          ["Application web, CRM ou réservation", "à partir de 8 000 DH HT", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation, développement, tests et mise en ligne.", "Périmètre de base : jusqu'à 2 modules métier et 2 rôles utilisateurs ; au-delà, intégrations et migration de données sur devis."],
+          ["Application web, CRM ou réservation", "à partir de 8 000 DH HT", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation, développement, tests et mise en ligne.", "Périmètre de base : jusqu'à 2 modules métier et 2 rôles utilisateurs. Modules ou rôles supplémentaires, intégrations et migration de données : sur devis."],
           ["Landing page", "à partir de 2 000 DH HT", "1 page, design responsive, formulaire et bouton WhatsApp, SEO de base, 1 série de retouches.", "Périmètre détaillé dans le devis."],
           ["Audit SEO (mission ponctuelle)", "à partir de 1 500 DH HT", "Audit technique, mots-clés, plan d'action.", "Périmètre détaillé dans le devis."],
           ["Accompagnement SEO (mensuel)", "à partir de 2 000 DH HT / mois", "Corrections, optimisation des pages, 2 contenus, rapport mensuel.", "Périmètre détaillé dans le devis."],
@@ -71,7 +71,7 @@ export const pricingContent = {
         notes: [
           "Les tarifs de départ sont exprimés hors taxes (HT) et correspondent au périmètre décrit pour chaque format. Le devis final détaille page par page ce que vous fournissez, ce que nous produisons et les étapes de réalisation.",
           "Le nom de domaine et l'hébergement ne sont pas inclus dans les tarifs de développement : ils sont facturés séparément.",
-          "Notre formulaire de devis utilise quatre tranches indicatives — moins de 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
+          "Notre formulaire de devis utilise cinq tranches indicatives — moins de 5 000, 5 000 à 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
           "Aucune garantie de position sur Google n'est associée à ces prestations.",
         ],
         terms: {
@@ -230,7 +230,7 @@ export const pricingContent = {
         rows: [
           ["Business website", "from 3,000 MAD excl. VAT", "Scoping and page structure, wireframes and visual direction, responsive design, Next.js development, launch technical SEO, forms and measurement, 2 rounds of revisions.", "Number of pages, custom design, content to produce, languages and integrations."],
           ["E-commerce website", "from 5,000 MAD excl. VAT", "Catalogue and categories, product pages, cart and checkout, suitable payment, order management, e-commerce analytics, 2 rounds of revisions.", "Number of products and variants, design, content, payment, delivery, areas served and management integrations."],
-          ["Web application, CRM or booking", "from 8,000 MAD excl. VAT", "Functional scoping, application UX, authentication and roles, dashboard, documentation, development, testing and launch.", "Base scope: up to 2 business modules and 2 user roles; beyond that, integrations and data migration on quote."],
+          ["Web application, CRM or booking", "from 8,000 MAD excl. VAT", "Functional scoping, application UX, authentication and roles, dashboard, documentation, development, testing and launch.", "Base scope: up to 2 business modules and 2 user roles. Additional modules or roles, integrations and data migration: on quote."],
           ["Landing page", "from 2,000 MAD excl. VAT", "One page, responsive design, form and WhatsApp button, basic SEO, one round of revisions.", "Scope detailed in the quote."],
           ["SEO audit (one-off assignment)", "from 1,500 MAD excl. VAT", "Technical audit, keywords, action plan.", "Scope detailed in the quote."],
           ["SEO support (monthly)", "from 2,000 MAD excl. VAT / month", "Fixes, page optimisation, 2 content pieces, monthly report.", "Scope detailed in the quote."],
@@ -239,7 +239,7 @@ export const pricingContent = {
         notes: [
           "Starting prices are excluding VAT and match the scope described for each format. The final quote details, page by page, what you provide, what we produce and the delivery stages.",
           "Domain name and hosting are not included in the development prices: they are billed separately.",
-          "Our quote form uses four indicative budget brackets — under 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
+          "Our quote form uses five indicative budget brackets — under 5,000, 5,000 to 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
           "No guarantee of Google rankings is attached to these services.",
         ],
         terms: {
