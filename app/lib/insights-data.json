@@ -228,7 +228,7 @@
   {
     "id": "branding-identite-maroc",
     "title": {
-      "fr": "Branding au Maroc : comment construire une marque mémorable",
+      "fr": "Identité visuelle et branding au Maroc : construire une marque",
       "en": "Branding in Morocco: how to build a memorable brand"
     },
     "excerpt": {
@@ -237,6 +237,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-02-20",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Branding",
       "en": "Branding"
@@ -584,7 +585,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-06-22",
-    "updatedAt": "2026-10-04",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Automatisation",
       "en": "Automation"
@@ -932,7 +933,10 @@
             "Liens et page de destination vérifiés",
             "Éléments visuels et contenus approuvés disponibles",
             "Données de campagne consultables lorsque la configuration le permet"
-          ]
+          ],
+          "links": [
+            { "insight": "email-marketing-maroc-guide", "label": "Guide email marketing au Maroc : stratégie et plateforme" }
+            ]
         },
         {
           "heading": "Planifier une newsletter à partir de votre contexte réel",
@@ -1029,6 +1033,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-09-29",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "E-commerce",
       "en": "E-commerce"
@@ -1424,6 +1429,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-04",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "SEO"
     },
@@ -1538,7 +1544,8 @@
             "Avant le devis, préparez vos services prioritaires, vos zones réellement couvertes, vos contenus, vos accès et la personne qui validera les changements. Cette préparation permet de chiffrer un travail concret plutôt qu’une promesse abstraite de visibilité."
           ],
           "links": [
-            { "service": "seo-maroc", "label": "Découvrir notre accompagnement SEO à Casablanca et au Maroc" }
+            { "service": "seo-maroc", "label": "Découvrir notre accompagnement SEO à Casablanca et au Maroc" },
+            { "insight": "agence-seo-maroc", "label": "Comment choisir une agence SEO au Maroc" }
           ]
         }
       ]
@@ -1548,13 +1555,14 @@
     "id": "prix-creation-site-web-maroc",
     "locales": ["fr"],
     "title": {
-      "fr": "Combien coûte la création d’un site web au Maroc ?"
+      "fr": "Budget d’un site web au Maroc : comment estimer le coût"
     },
     "excerpt": {
       "fr": "Site vitrine, sur mesure ou e-commerce : comprenez les postes d’un devis web, les coûts récurrents et les décisions qui font varier le budget."
     },
     "author": "Nemsi Media",
     "date": "2026-10-04",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Stratégie web"
     },
@@ -1571,6 +1579,9 @@
           "paragraphs": [
             "Le prix de création d’un site web au Maroc dépend d’abord de ce que le site doit permettre de comprendre ou de faire. Une landing page pour une campagne, un site vitrine de plusieurs services, une boutique et une application métier n’ont ni le même périmètre ni les mêmes responsabilités.",
             "Un montant sans détail ne permet donc pas de comparer deux offres. Ce guide n’utilise pas de moyenne tarifaire non vérifiée : il aide à identifier les postes du devis, les coûts futurs et les décisions à prendre avant de demander un chiffrage."
+          ],
+          "links": [
+            { "page": "prix-creation-site-web-maroc", "label": "Consulter les prix d’un site web au Maroc : repères et devis" }
           ]
         },
         {
@@ -1626,7 +1637,8 @@
             "Le choix ne doit pas reposer sur le prestige. Il faut comparer le coût initial, les limites de licence, l’autonomie, la maintenance et les évolutions probables."
           ],
           "links": [
-            { "service": "creation-site-web-maroc", "label": "Découvrir notre approche de création de sites web" }
+            { "service": "creation-site-web-maroc", "label": "Découvrir notre approche de création de sites web" },
+            { "insight": "site-sur-mesure-ou-template", "label": "Comparer template et site sur mesure" }
           ]
         },
         {
@@ -1684,6 +1696,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-04",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Stratégie web"
     },
@@ -1791,7 +1804,8 @@
             "Réversibilité et export des données confirmés"
           ],
           "links": [
-            { "service": "creation-site-web-maroc", "label": "Choisir une approche adaptée avec notre agence web à Casablanca" }
+            { "service": "creation-site-web-maroc", "label": "Choisir une approche adaptée avec notre agence web à Casablanca" },
+            { "page": "prix-creation-site-web-maroc", "label": "Consulter les prix d’un site web au Maroc" }
           ]
         }
       ]
@@ -1801,13 +1815,14 @@
     "id": "agence-seo-maroc",
     "locales": ["fr"],
     "title": {
-      "fr": "Agence SEO au Maroc : comment choisir un prestataire référencement"
+      "fr": "Comment choisir une agence SEO au Maroc : 7 critères"
     },
     "excerpt": {
-      "fr": "Choisir une agence SEO au Maroc : critères, méthodes, livrables et questions à poser avant de confier votre référencement naturel."
+      "fr": "Critères, méthodes, livrables et questions à poser avant de confier votre référencement naturel : le guide pour choisir une agence SEO au Maroc."
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "SEO"
     },
@@ -1883,6 +1898,9 @@
           "paragraphs": [
             "Le budget dépend du nombre de pages, de l’état technique, de la concurrence, des langues et du volume de contenu à produire. Un audit ponctuel n’a pas le même prix qu’un accompagnement régulier qui inclut rédaction, intégration et suivi.",
             "Ce guide ne publie pas de moyenne de marché non vérifiée. Pour comprendre les postes qui composent un devis SEO, comparez audit, mission ponctuelle et accompagnement régulier."
+          ],
+          "links": [
+            { "insight": "prix-seo-maroc", "label": "Voir le détail des prix et budgets SEO au Maroc" }
           ]
         },
         {
@@ -1922,6 +1940,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Web Design"
     },
@@ -2005,7 +2024,9 @@
             {
               "service": "creation-site-web-maroc",
               "label": "Découvrir notre approche de création de sites web premium"
-            }
+            },
+            { "page": "prix-creation-site-web-maroc", "label": "Voir les prix d’un site web au Maroc : repères et devis" },
+            { "insight": "site-sur-mesure-ou-template", "label": "Comparer template et site sur mesure" }
           ]
         }
       ]
@@ -2022,6 +2043,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "E-commerce"
     },
@@ -2096,7 +2118,9 @@
             {
               "service": "ecommerce-maroc",
               "label": "Voir notre approche pour les sites e-commerce au Maroc"
-            }
+            },
+            { "insight": "guide-ecommerce-pme-maroc", "label": "Guide e-commerce pour PME au Maroc" },
+            { "insight": "preparer-catalogue-produit-ecommerce", "label": "Préparer un catalogue produit avant le site" }
           ]
         }
       ]
@@ -2113,6 +2137,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "Marketing"
     },
@@ -2199,7 +2224,8 @@
             {
               "service": "email-marketing-maroc",
               "label": "Voir notre accompagnement email marketing au Maroc"
-            }
+            },
+            { "insight": "newsletter-entreprise-audience-existante", "label": "Planifier une newsletter pour une audience existante" }
           ]
         }
       ]
@@ -2216,6 +2242,7 @@
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "E-commerce"
     },
@@ -2315,7 +2342,9 @@
             {
               "service": "ecommerce-maroc",
               "label": "Voir notre accompagnement e-commerce pour PME au Maroc"
-            }
+            },
+            { "insight": "preparer-catalogue-produit-ecommerce", "label": "Préparer un catalogue produit avant le site" },
+            { "insight": "site-web-commerce-local-maroc", "label": "Site web pour commerce local au Maroc" }
           ]
         }
       ]
@@ -2325,13 +2354,14 @@
     "id": "seo-casablanca",
     "locales": ["fr"],
     "title": {
-      "fr": "SEO à Casablanca : être visible quand vos clients vous cherchent"
+      "fr": "SEO local à Casablanca : être visible quand vos clients vous cherchent"
     },
     "excerpt": {
       "fr": "SEO local à Casablanca : fiche Google, contenu géolocalisé, avis clients et référencement de proximité pour entreprises et commerces."
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
+    "updatedAt": "2026-12-22",
     "category": {
       "fr": "SEO"
     },
@@ -2406,7 +2436,8 @@
             {
               "service": "seo-maroc",
               "label": "Voir notre accompagnement SEO à Casablanca et au Maroc"
-            }
+            },
+            { "insight": "seo-local-maroc", "label": "Approfondir le SEO local au Maroc : méthode et visibilité" }
           ]
         }
       ]

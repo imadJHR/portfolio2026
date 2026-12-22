@@ -57,7 +57,7 @@ export const insightLinks = {
   },
   "prix-creation-site-web-maroc": {
     service: "creation-site-web-maroc",
-    related: ["site-web-premium-maroc", "landing-page-ou-site-vitrine"],
+    related: ["site-sur-mesure-ou-template", "site-web-premium-maroc"],
   },
   "site-sur-mesure-ou-template": {
     service: "creation-site-web-maroc",
@@ -65,7 +65,7 @@ export const insightLinks = {
   },
   "agence-seo-maroc": {
     service: "seo-maroc",
-    related: ["prix-seo-maroc", "seo-maroc-2026"],
+    related: ["prix-seo-maroc", "seo-casablanca"],
   },
   "agence-web-premium-maroc": {
     service: "creation-site-web-maroc",

@@ -60,6 +60,12 @@ export async function generateMetadata({ params }) {
   }
 }
 
+function articleLinkHref(locale, link) {
+  if (link.page) return `/${locale}/${link.page}`
+  if (link.insight) return `/${locale}/insights/${link.insight}`
+  return `/${locale}/services/${link.service}`
+}
+
 function ArticleBody({ article, locale }) {
   const sections = article.sections?.[locale]
 
@@ -74,7 +80,7 @@ function ArticleBody({ article, locale }) {
       <h2 className="mb-4 text-2xl font-bold sm:text-3xl">{section.heading}</h2>
       {section.paragraphs?.map((paragraph, index) => <p key={index} className="mb-5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">{paragraph}</p>)}
       {section.list?.length ? <ul className="mb-5 list-disc space-y-2 pl-5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">{section.list.map((item) => <li key={item}>{item}</li>)}</ul> : null}
-      {section.links?.length ? <p className="text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">{section.links.map((link, index) => <span key={link.service}>{index > 0 ? " · " : ""}<Link className="font-semibold text-[var(--brand)] hover:underline" href={`/${locale}/services/${link.service}`}>{link.label}</Link></span>)}</p> : null}
+      {section.links?.length ? <p className="text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">{section.links.map((link, index) => <span key={`${link.label}-${index}`}>{index > 0 ? " · " : ""}<Link className="font-semibold text-[var(--brand)] hover:underline" href={articleLinkHref(locale, link)}>{link.label}</Link></span>)}</p> : null}
       {section.sources?.length ? <div className="mb-5 rounded-xl border border-[var(--border)] p-4"><p className="mb-2 font-semibold">{locale === "en" ? "Sources" : "Sources"}</p><ul className="list-disc space-y-2 pl-5 text-sm text-[var(--text-secondary)]">{section.sources.map((source) => <li key={source.href}><a className="hover:text-[var(--brand)] hover:underline" href={source.href} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></div> : null}
       {section.table ? <div className="overflow-x-auto rounded-xl border border-[var(--border)]"><table className="min-w-[640px] w-full text-left text-sm"><thead className="bg-[var(--bg-surface)]"><tr>{section.table.headers.map((header) => <th key={header} className="px-4 py-3 font-semibold">{header}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="border-t border-[var(--border)]">{row.map((cell, cellIndex) => <td key={cellIndex} className="px-4 py-3 align-top text-[var(--text-secondary)]">{cell}</td>)}</tr>)}</tbody></table></div> : null}
     </section>
