@@ -41,7 +41,7 @@ export const emailMarketing = {
   },
   en: {
     name: "Email marketing",
-    metaTitle: "Email Marketing Agency in Casablanca | Campaigns & Newsletters",
+    metaTitle: "Email marketing agency in Casablanca, Morocco",
     metaTitleAbsolute: true,
     metaDescription: "Email marketing agency in Casablanca: strategy, content and campaign coordination for email campaigns and newsletters across Morocco.",
     eyebrow: "Email marketing · Casablanca & Morocco",

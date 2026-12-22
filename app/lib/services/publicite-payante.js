@@ -38,7 +38,7 @@ export const publicitePayante = {
   },
   en: {
     name: "Paid advertising",
-    metaTitle: "Paid Advertising Agency in Casablanca | Google & Meta Ads",
+    metaTitle: "Google Ads & Meta Ads agency in Morocco | Casablanca",
     metaTitleAbsolute: true,
     metaDescription: "Paid advertising agency in Casablanca: Google Ads, Meta Ads and TikTok Ads campaign management, measurement and reporting for businesses across Morocco.",
     eyebrow: "Paid advertising · Casablanca & Morocco",

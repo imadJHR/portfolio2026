@@ -17,7 +17,7 @@ const metaTitles = {
   },
   "branding-identite-maroc": {
     en: "Branding in Morocco: building a strong brand",
-    fr: "Branding au Maroc : bâtir une marque forte",
+    fr: "Identité visuelle au Maroc : logo et charte graphique",
   },
   "performance-web-mobile-maroc": {
     en: "Web performance: speed and conversion",
@@ -33,7 +33,7 @@ const metaTitles = {
   },
   "twilio-whatsapp-automation": {
     en: "WhatsApp automation for your customers",
-    fr: "Automatisation WhatsApp avec Twilio : méthode",
+    fr: "Automatisation WhatsApp au Maroc : méthode Twilio",
   },
   "landing-page-ou-site-vitrine": {
     en: "Landing Page vs Business Website: Which to Choose?",
@@ -44,7 +44,7 @@ const metaTitles = {
     fr: "Newsletter d’entreprise : planifier pour son audience",
   },
   "preparer-catalogue-produit-ecommerce": {
-    en: "How to Prepare a Product Catalogue for an E-commerce Website",
+    en: "How to prepare a product catalogue for e-commerce",
     fr: "Préparer un catalogue produit avant un site e-commerce",
   },
   "seo-avant-refonte-site": {
@@ -52,16 +52,16 @@ const metaTitles = {
     fr: "SEO avant une refonte de site : les points à préparer",
   },
   "prix-seo-maroc": {
-    fr: "Prix SEO au Maroc : tarifs, budgets et devis",
+    fr: "Prix SEO au Maroc : combien coûte le référencement",
   },
   "prix-creation-site-web-maroc": {
-    fr: "Prix site web au Maroc : budget et devis",
+    fr: "Comment estimer le budget d'un site web au Maroc",
   },
   "site-sur-mesure-ou-template": {
     fr: "Site sur mesure ou template au Maroc ?",
   },
   "agence-seo-maroc": {
-    fr: "Agence SEO au Maroc : choisir son prestataire",
+    fr: "Comment choisir une agence SEO au Maroc",
   },
   "agence-web-premium-maroc": {
     fr: "Agence web premium au Maroc : haut de gamme",
@@ -70,13 +70,13 @@ const metaTitles = {
     fr: "Site web pour commerce local au Maroc",
   },
   "email-marketing-maroc-guide": {
-    fr: "Email marketing au Maroc : stratégie qui convertit",
+    fr: "Email marketing et emailing au Maroc : guide 2026",
   },
   "guide-ecommerce-pme-maroc": {
     fr: "Créer un site e-commerce PME au Maroc : guide",
   },
   "seo-casablanca": {
-    fr: "SEO à Casablanca : visibilité locale",
+    fr: "SEO local à Casablanca et au Maroc : méthode",
   },
 }
 
