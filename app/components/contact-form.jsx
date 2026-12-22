@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { SpecularButton } from "./react-bits/specular-button"
 import { MessageCircle } from "lucide-react"
-import { openWhatsApp } from "../lib/leads"
+import { trackEvent, whatsappUrl } from "../lib/leads"
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" })
@@ -12,7 +12,9 @@ export default function ContactForm() {
   const handleSubmit = (e) => {
     e.preventDefault()
     const text = `Bonjour Nemsi Media, je souhaite discuter de mon projet.\n\nNom: ${form.name}\nEmail: ${form.email}\nTéléphone: ${form.phone}\nMessage: ${form.message}`
-    openWhatsApp(text, "contact_page", { language: "fr" })
+    // A submitted contact form is the measurable lead; the WhatsApp handoff follows.
+    trackEvent("generate_lead", "contact_page", { language: "fr", method: "whatsapp" })
+    window.open(whatsappUrl(text), "_blank", "noopener,noreferrer")
     setSent(true)
   }
 

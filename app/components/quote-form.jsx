@@ -1,9 +1,9 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import { MessageCircle } from "lucide-react"
-import { WHATSAPP_NUMBER } from "../lib/leads"
+import { WHATSAPP_NUMBER, trackEvent } from "../lib/leads"
 import { validateQuote } from "../lib/quote-request"
 import { services, englishServices, budgets, englishBudgets, windowsGroups } from "../lib/quote-options"
 
@@ -11,6 +11,13 @@ export default function QuoteForm({ lang }) {
   const [error, setError] = useState("")
   const [prepared, setPrepared] = useState(null)
   const [copyStatus, setCopyStatus] = useState("")
+  const viewTracked = useRef(false)
+  useEffect(() => {
+    if (!viewTracked.current) {
+      viewTracked.current = true
+      trackEvent("devis_view", "quote_form", { language: lang })
+    }
+  }, [lang])
   const isEnglish = lang === "en"
   const localizedServices = isEnglish ? services.map((service, index) => ({ ...service, label: englishServices[index] })) : services
   const localizedBudgets = isEnglish ? budgets.map((budget, index) => ({ ...budget, label: englishBudgets[index] })) : budgets
@@ -61,6 +68,9 @@ export default function QuoteForm({ lang }) {
       setError(isEnglish ? "Check your name, email and phone number, and describe your project in at least 10 characters." : "Vérifiez votre nom, votre email et votre téléphone, puis décrivez votre projet en au moins 10 caractères.")
       return
     }
+    // The WhatsApp handoff is the delivery path: a submitted form is the measurable lead.
+    trackEvent("devis_form_submit", "quote_form", { language: lang, method: "whatsapp" })
+    trackEvent("generate_lead", "quote_form", { language: lang, method: "whatsapp" })
 
     const serviceLabels = data.services.map((value) => localizedServices.find((option) => option.value === value).label)
     const lines = [
@@ -113,7 +123,7 @@ export default function QuoteForm({ lang }) {
       <p>{prepared.manualCopy
         ? (isEnglish ? "Your request is too long for a reliable prefilled link. Copy the full message, open WhatsApp, paste it and press Send." : "Votre demande est trop longue pour un lien prérempli fiable. Copiez le message complet, ouvrez WhatsApp, collez-le et appuyez sur Envoyer.")
         : (isEnglish ? "WhatsApp opens with your request prefilled. Check the message and press Send in WhatsApp to send it to our team." : "WhatsApp s’ouvre avec votre demande préremplie. Vérifiez le message puis appuyez sur Envoyer dans WhatsApp pour nous le transmettre.")}</p>
-      <button type="button" className="nm-button nm-button--primary" onClick={() => openPreparedQuote(prepared)}>
+      <button type="button" className="nm-button nm-button--primary" onClick={() => { trackEvent("whatsapp_click", "quote_form", { language: lang, method: "whatsapp" }); openPreparedQuote(prepared) }}>
         <MessageCircle aria-hidden="true" className="h-4 w-4" />{isEnglish ? "Open WhatsApp" : "Ouvrir WhatsApp"}
       </button>
       <div className="space-y-2">

@@ -2,7 +2,7 @@ import Link from "next/link"
 import { ArrowUpRight, Check, ChevronDown } from "lucide-react"
 import Navbar from "./navbar"
 import Footer from "./footer"
-import { WHATSAPP_NUMBER } from "../lib/leads"
+import { WhatsAppCta } from "./whatsapp-cta"
 import { pricingContent } from "../lib/pricing-data"
 
 function relatedHref(lang, item) {
@@ -12,7 +12,6 @@ function relatedHref(lang, item) {
 export function PricingPage({ lang }) {
   const copy = pricingContent[lang]
   const sections = copy.sections
-  const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(copy.ctaWhatsappMessage)}`
 
   return (
     <div>
@@ -33,10 +32,10 @@ export function PricingPage({ lang }) {
               <div>
                 <strong>{copy.highlight}</strong>
                 <p>{copy.description}</p>
-                <a className="nm-button nm-button--primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+                <WhatsAppCta className="nm-button nm-button--primary" message={copy.ctaWhatsappMessage} source="pricing_page" language={lang}>
                   {copy.ctaWhatsapp}
                   <ArrowUpRight aria-hidden="true" />
-                </a>
+                </WhatsAppCta>
               </div>
             </div>
           </div>
@@ -242,10 +241,10 @@ export function PricingPage({ lang }) {
               <p>{sections.cta.text}</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <a className="nm-button nm-button--primary" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+              <WhatsAppCta className="nm-button nm-button--primary" message={copy.ctaWhatsappMessage} source="pricing_page" language={lang}>
                 {copy.ctaWhatsapp}
                 <ArrowUpRight aria-hidden="true" />
-              </a>
+              </WhatsAppCta>
               <Link className="nm-button nm-button--primary" href={`/${lang}/devis`}>
                 {copy.ctaQuote}
                 <ArrowUpRight aria-hidden="true" />
