@@ -1446,6 +1446,9 @@
           "paragraphs": [
             "Il n’existe pas de tarif SEO universel au Maroc. Deux sites peuvent viser les mêmes requêtes tout en demandant un travail très différent selon leur état technique, leur nombre de pages, la concurrence, les contenus disponibles et la capacité de l’équipe à appliquer les recommandations.",
             "Un prix n’est donc comparable que si le périmètre l’est aussi. Avant de demander un montant, précisez si le besoin concerne un diagnostic, des corrections techniques, l’amélioration de pages existantes, la création de contenus, le SEO local, un catalogue e-commerce ou un suivi régulier. Aucune moyenne de marché non vérifiée n’est utilisée dans ce guide."
+          ],
+          "links": [
+            { "page": "prix-creation-site-web-maroc", "label": "Nos tarifs de départ : audit SEO, accompagnement mensuel, site web et maintenance" }
           ]
         },
         {
@@ -1581,7 +1584,7 @@
             "Un montant sans détail ne permet donc pas de comparer deux offres. Ce guide n’utilise pas de moyenne tarifaire non vérifiée : il aide à identifier les postes du devis, les coûts futurs et les décisions à prendre avant de demander un chiffrage."
           ],
           "links": [
-            { "page": "prix-creation-site-web-maroc", "label": "Consulter les prix d’un site web au Maroc : repères et devis" }
+            { "page": "prix-creation-site-web-maroc", "label": "Nos tarifs de départ pour un site web au Maroc" }
           ]
         },
         {
