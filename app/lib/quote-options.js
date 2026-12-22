@@ -1,4 +1,4 @@
-export const englishServices = ["Branding & identity", "Graphic design", "Photo & video", "Social media", "Influencer marketing", "Paid advertising", "Email marketing", "Premium website", "E-commerce", "SEO & visibility", "Web application", "Windows software development", "Other"]
+export const englishServices = ["Branding & identity", "Graphic design", "Photo & video", "Social media", "Influencer marketing", "Paid advertising", "Email marketing", "Premium website", "Landing page", "E-commerce", "SEO & visibility", "Web application", "Windows software development", "Other"]
 
 export const services = [
   { value: "branding", label: "Branding & identité" },
@@ -9,6 +9,7 @@ export const services = [
   { value: "publicite-payante", label: "Publicité payante" },
   { value: "email-marketing", label: "Email marketing" },
   { value: "site-web", label: "Site web premium" },
+  { value: "landing", label: "Landing page" },
   { value: "ecommerce", label: "E-commerce" },
   { value: "seo", label: "SEO & visibilité" },
   { value: "app", label: "Application web" },
@@ -45,11 +46,12 @@ export const windowsGroups = [
   ] },
 ]
 
-export const englishBudgets = ["Estimated budget", "< 10,000 MAD", "10,000 - 30,000 MAD", "30,000 - 60,000 MAD", "> 60,000 MAD"]
+export const englishBudgets = ["Estimated budget", "< 5,000 MAD", "5,000 - 10,000 MAD", "10,000 - 30,000 MAD", "30,000 - 60,000 MAD", "> 60,000 MAD"]
 
 export const budgets = [
   { value: "", label: "Budget estimé" },
-  { value: "moins-10k", label: "< 10 000 MAD" },
+  { value: "moins-5k", label: "< 5 000 MAD" },
+  { value: "moins-10k", label: "5 000 - 10 000 MAD" },
   { value: "10k-30k", label: "10 000 - 30 000 MAD" },
   { value: "30k-60k", label: "30 000 - 60 000 MAD" },
   { value: "60k-plus", label: "> 60 000 MAD" },

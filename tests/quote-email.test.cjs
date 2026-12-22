@@ -104,6 +104,22 @@ test("API rejects invalid input, cross-origin requests, spam and oversized bodie
   assert.equal(modules.sent.length, 0)
 })
 
+test("new landing page service and under-5k budget flow through validation and email", () => {
+  const modules = loadModules()
+  const { validateQuote } = modules.load("app/lib/quote-request.js")
+  const data = validateQuote({ ...payload(), services: ["landing"], softwareTypes: [], softwareFeatures: [], budget: "moins-5k", need: "Une landing page pour ma prochaine campagne." })
+  assert.ok(data)
+  assert.equal(data.services.length, 1)
+  assert.equal(data.services[0], "landing")
+  assert.equal(data.budget, "moins-5k")
+  assert.equal(data.softwareTypes.length, 0)
+  const email = modules.load("app/lib/quote-email.js").buildQuoteEmail(data, { reference: "NM-NEW", date: new Date("2026-10-31T10:00:00Z") })
+  assert.ok(email.html.includes("Landing page"), "html service label")
+  assert.ok(email.html.includes("&lt; 5 000 MAD"), "html budget label")
+  assert.ok(email.text.includes("Landing page"), "text service label")
+  assert.ok(email.text.includes("< 5 000 MAD"), "text budget label")
+})
+
 test("API limits repeated submissions in one process", async () => {
   const modules = loadModules()
   const { POST } = modules.load("app/api/devis/route.js")
