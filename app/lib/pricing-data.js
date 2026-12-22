@@ -30,7 +30,7 @@ export const pricingContent = {
         title: "Il n'existe pas un prix unique pour un site web au Maroc",
         paragraphs: [
           "Deux sites avec le même nombre de pages peuvent demander un travail très différent : contenus à rédiger ou déjà prêts, design sur mesure ou adaptation d'un thème, formulaire simple ou connexion à un outil métier, une langue ou deux, site neuf ou refonte à préparer sans perdre ce qui fonctionne déjà.",
-          "Chez Nemsi Media, chaque format a un tarif de départ : site vitrine à partir de 3 000 DH, site e-commerce à partir de 5 000 DH, application web, CRM ou réservation à partir de 8 000 DH. Le montant final dépend du périmètre réel du projet, détaillé dans un devis écrit transmis sous 24 h après l'échange de cadrage.",
+          "Chez Nemsi Media, chaque format a un tarif de départ : site vitrine à partir de 3 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web, CRM ou réservation à partir de 8 000 DH HT. Le montant final dépend du périmètre réel du projet, détaillé dans un devis écrit transmis sous 24 h après l'échange de cadrage.",
         ],
         checklistTitle: "Dans notre devis",
         checklist: [
@@ -60,12 +60,12 @@ export const pricingContent = {
         intro: "Un tarif de départ clair pour chaque format. Le devis final suit le périmètre réel de votre projet et détaille page par page ce qui est inclus.",
         columns: ["Offre", "Tarif de départ", "Ce qui est inclus", "Ce qui fait varier le prix"],
         rows: [
-          ["Site vitrine", "à partir de 3 000 DH", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
-          ["Site e-commerce", "à partir de 5 000 DH", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
-          ["Application web, CRM ou réservation", "à partir de 8 000 DH", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation.", "Modules métier, nombre d'utilisateurs, intégrations et migration de données."],
+          ["Site vitrine", "à partir de 3 000 DH HT", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
+          ["Site e-commerce", "à partir de 5 000 DH HT", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
+          ["Application web, CRM ou réservation", "à partir de 8 000 DH HT", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation.", "Modules métier, nombre d'utilisateurs, intégrations et migration de données."],
         ],
         notes: [
-          "Les tarifs de départ correspondent au périmètre décrit pour chaque format. Le devis final détaille page par page ce que vous fournissez, ce que nous produisons et les étapes de réalisation.",
+          "Les tarifs de départ sont exprimés hors taxes (HT) et correspondent au périmètre décrit pour chaque format. Le devis final détaille page par page ce que vous fournissez, ce que nous produisons et les étapes de réalisation.",
           "Notre formulaire de devis utilise quatre tranches indicatives — moins de 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
         ],
       },
@@ -132,9 +132,9 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Questions fréquentes sur les prix",
         items: [
-          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Nos tarifs de départ : site vitrine à partir de 3 000 DH, site e-commerce à partir de 5 000 DH, application web, CRM ou réservation à partir de 8 000 DH. Le montant exact est fixé après un cadrage gratuit et écrit dans un devis détaillé." },
+          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Nos tarifs de départ, hors taxes : site vitrine à partir de 3 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web, CRM ou réservation à partir de 8 000 DH HT. Le montant exact est fixé après un cadrage gratuit et écrit dans un devis détaillé." },
           { q: "Pourquoi deux devis pour le même site sont-ils si différents ?", a: "Parce que le périmètre réel diffère : contenus fournis ou rédigés, design sur mesure ou thème adapté, performance et SEO technique, propriété du code, formation, maintenance incluse ou non. Un devis moins cher se compare toujours ligne par ligne avant de comparer le total." },
-          { q: "Combien coûte un site e-commerce au Maroc ?", a: "À partir de 5 000 DH. Le devis dépend ensuite du nombre de produits et de variantes, du design, des contenus à préparer et des intégrations de paiement, de livraison ou de gestion. Une boutique simple n'a pas le même coût qu'un catalogue multi-variantes connecté à un outil de gestion : nous chiffrons après avoir listé produits, variantes et opérations." },
+          { q: "Combien coûte un site e-commerce au Maroc ?", a: "À partir de 5 000 DH HT. Le devis dépend ensuite du nombre de produits et de variantes, du design, des contenus à préparer et des intégrations de paiement, de livraison ou de gestion. Une boutique simple n'a pas le même coût qu'un catalogue multi-variantes connecté à un outil de gestion : nous chiffrons après avoir listé produits, variantes et opérations." },
           { q: "Le référencement (SEO) est-il inclus dans le prix ?", a: "Les fondations techniques sont incluses dans nos sites : structure sémantique, métadonnées, sitemap, vitesse et mobile. Une stratégie SEO continue (audit, contenus, suivi) est un accompagnement distinct, chiffré séparément." },
           { q: "Combien coûte la refonte d'un site existant ?", a: "Cela dépend de ce que l'on conserve et de ce que l'on prépare : URLs, redirections, contenus, architecture. Une refonte est chiffrée comme un projet avec un volet migration et contrôle SEO, jamais comme un simple changement de design." },
           { q: "Puis-je fournir les contenus pour réduire le budget ?", a: "Oui. Si vos textes, pages et images sont prêts et validés, une partie de la production disparaît du devis. Nous indiquons toujours ce que vous fournissez et ce que nous produisons." },
@@ -180,7 +180,7 @@ export const pricingContent = {
         title: "There is no single price for a website in Morocco",
         paragraphs: [
           "Two websites with the same number of pages can require very different work: content to write or already prepared, custom design or an adapted theme, a simple form or a connection to a business tool, one language or two, a new site or a redesign that keeps what already works.",
-          "At Nemsi Media, every format has a starting price: business website from 3,000 MAD, e-commerce website from 5,000 MAD, web application, CRM or booking from 8,000 MAD. The final amount depends on the real scope of the project, detailed in a written quote sent within 24 hours after the scoping call.",
+          "At Nemsi Media, every format has a starting price: business website from 3,000 MAD excl. VAT, e-commerce website from 5,000 MAD excl. VAT, web application, CRM or booking from 8,000 MAD excl. VAT. The final amount depends on the real scope of the project, detailed in a written quote sent within 24 hours after the scoping call.",
         ],
         checklistTitle: "In our quote",
         checklist: [
@@ -210,12 +210,12 @@ export const pricingContent = {
         intro: "A clear starting price for each format. The final quote follows the real scope of your project and details, page by page, what is included.",
         columns: ["Offer", "Starting price", "What is included", "What makes the price vary"],
         rows: [
-          ["Business website", "from 3,000 MAD", "Scoping and page structure, wireframes and visual direction, responsive design, Next.js development, launch technical SEO, forms and measurement.", "Number of pages, custom design, content to produce, languages and integrations."],
-          ["E-commerce website", "from 5,000 MAD", "Catalogue and categories, product pages, cart and checkout, suitable payment, order management, e-commerce analytics.", "Number of products and variants, design, content, payment, delivery, areas served and management integrations."],
-          ["Web application, CRM or booking", "from 8,000 MAD", "Functional scoping, application UX, authentication and roles, dashboard, documentation.", "Business modules, number of users, integrations and data migration."],
+          ["Business website", "from 3,000 MAD excl. VAT", "Scoping and page structure, wireframes and visual direction, responsive design, Next.js development, launch technical SEO, forms and measurement.", "Number of pages, custom design, content to produce, languages and integrations."],
+          ["E-commerce website", "from 5,000 MAD excl. VAT", "Catalogue and categories, product pages, cart and checkout, suitable payment, order management, e-commerce analytics.", "Number of products and variants, design, content, payment, delivery, areas served and management integrations."],
+          ["Web application, CRM or booking", "from 8,000 MAD excl. VAT", "Functional scoping, application UX, authentication and roles, dashboard, documentation.", "Business modules, number of users, integrations and data migration."],
         ],
         notes: [
-          "Starting prices match the scope described for each format. The final quote details, page by page, what you provide, what we produce and the delivery stages.",
+          "Starting prices are excluding VAT and match the scope described for each format. The final quote details, page by page, what you provide, what we produce and the delivery stages.",
           "Our quote form uses four indicative budget brackets — under 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
         ],
       },
@@ -282,9 +282,9 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Frequently asked questions about pricing",
         items: [
-          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Our starting prices: business website from 3,000 MAD, e-commerce website from 5,000 MAD, web application, CRM or booking from 8,000 MAD. The exact amount is set after free scoping and written into a detailed quote." },
+          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Our starting prices, excluding VAT: business website from 3,000 MAD excl. VAT, e-commerce website from 5,000 MAD excl. VAT, web application, CRM or booking from 8,000 MAD excl. VAT. The exact amount is set after free scoping and written into a detailed quote." },
           { q: "Why are two quotes for the same website so different?", a: "Because the real scope differs: content provided or written, custom design or adapted theme, performance and technical SEO, code ownership, training, maintenance included or not. Always compare the line-by-line detail before comparing totals." },
-          { q: "How much does an e-commerce website cost in Morocco?", a: "From 5,000 MAD. The quote then depends on the number of products and variants, the design, the content to prepare and the payment, delivery or management integrations. A simple store does not cost the same as a multi-variant catalogue connected to a management tool: we price after listing products, variants and operations." },
+          { q: "How much does an e-commerce website cost in Morocco?", a: "From 5,000 MAD excl. VAT. The quote then depends on the number of products and variants, the design, the content to prepare and the payment, delivery or management integrations. A simple store does not cost the same as a multi-variant catalogue connected to a management tool: we price after listing products, variants and operations." },
           { q: "Is SEO included in the price?", a: "Technical foundations are included in our websites: semantic structure, metadata, sitemap, speed and mobile. An ongoing SEO strategy (audit, content, tracking) is a separate engagement, priced separately." },
           { q: "How much does redesigning an existing website cost?", a: "It depends on what is kept and what is prepared: URLs, redirects, content, architecture. A redesign is priced as a project with a migration and SEO-check workstream, never as a simple design change." },
           { q: "Can I provide the content to reduce the budget?", a: "Yes. If your copy, pages and images are ready and approved, part of the production leaves the quote. We always state what you provide and what we produce." },
