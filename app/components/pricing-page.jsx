@@ -83,24 +83,26 @@ export function PricingPage({ lang }) {
         <section className="nm-service-showcase section">
           <div className="container">
             <div className="nm-section-heading">
-              <span className="nm-index">{sections.market.index}</span>
-              <p className="nm-kicker">{sections.market.kicker}</p>
-              <h2>{sections.market.title}</h2>
-              <p>{sections.market.intro}</p>
+              <span className="nm-index">{sections.offers.index}</span>
+              <p className="nm-kicker">{sections.offers.kicker}</p>
+              <h2>{sections.offers.title}</h2>
+              <p>{sections.offers.intro}</p>
             </div>
             <div className="overflow-x-auto rounded-xl border border-[var(--border)]">
-              <table className="w-full min-w-[720px] text-left text-sm">
+              <table className="w-full min-w-[860px] text-left text-sm">
                 <thead className="bg-[var(--bg-surface)]">
                   <tr>
-                    {sections.market.columns.map((column) => <th key={column} className="px-4 py-3 font-semibold">{column}</th>)}
+                    {sections.offers.columns.map((column) => <th key={column} className="px-4 py-3 font-semibold">{column}</th>)}
                   </tr>
                 </thead>
                 <tbody>
-                  {sections.market.rows.map((row) => (
+                  {sections.offers.rows.map((row) => (
                     <tr key={row[0]} className="border-t border-[var(--border)]">
                       {row.map((cell, cellIndex) => (
                         <td key={`${row[0]}-${cellIndex}`} className="px-4 py-3 align-top text-[var(--text-secondary)]">
-                          {cellIndex === 0 ? <strong className="font-semibold text-[var(--text)]">{cell}</strong> : cell}
+                          {cellIndex === 0 ? <strong className="font-semibold text-[var(--text)]">{cell}</strong> : null}
+                          {cellIndex === 1 ? <strong className="font-semibold text-[var(--brand)]">{cell}</strong> : null}
+                          {cellIndex > 1 ? cell : null}
                         </td>
                       ))}
                     </tr>
@@ -108,26 +110,11 @@ export function PricingPage({ lang }) {
                 </tbody>
               </table>
             </div>
-            <div className="mt-6 grid gap-6 md:grid-cols-2">
-              <div>
-                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">{copy.labels.notes}</p>
-                <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  {sections.market.notes.map((note) => <li key={note}>{note}</li>)}
-                </ul>
-              </div>
-              <div>
-                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">{copy.labels.sources}</p>
-                <ul className="space-y-2 text-sm">
-                  {sections.market.sources.map((source) => (
-                    <li key={source.href}>
-                      <a className="text-[var(--brand)] underline underline-offset-4 hover:no-underline" href={source.href} target="_blank" rel="noopener noreferrer nofollow">
-                        {source.label}
-                        <span className="sr-only"> ({copy.labels.external})</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            <div className="mt-6 max-w-3xl">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--text-muted)]">{copy.labels.notes}</p>
+              <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--text-secondary)]">
+                {sections.offers.notes.map((note) => <li key={note}>{note}</li>)}
+              </ul>
             </div>
           </div>
         </section>

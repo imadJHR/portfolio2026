@@ -9,21 +9,19 @@
 export const pricingContent = {
   fr: {
     metaTitle: "Prix d'un site web au Maroc : tarifs, budgets et devis",
-    metaDescription: "Prix d'un site web au Maroc : ce qui fait varier le budget, repères de marché publics par type de projet, coûts récurrents et devis écrit sous 24 h.",
+    metaDescription: "Prix d'un site web au Maroc : tarifs de départ Nemsi Media par format (vitrine, e-commerce, application web), ce qui est inclus, ce qui fait varier le budget et devis écrit sous 24 h.",
     breadcrumb: "Tarifs",
     eyebrow: "PRIX & DEVIS · SITE WEB AU MAROC",
     h1: "Prix d'un site web au Maroc",
-    highlight: "Des repères clairs, un périmètre écrit et un devis sous 24 h.",
-    description: "Le budget d'un site web dépend du nombre de pages, du design, des contenus et des fonctionnalités. Voici ce qui fait varier le prix, des repères de marché publics pour situer votre budget et notre méthode pour obtenir un devis précis.",
+    highlight: "Des tarifs de départ clairs, un périmètre écrit et un devis sous 24 h.",
+    description: "Le budget d'un site web dépend du nombre de pages, du design, des contenus et des fonctionnalités. Voici nos tarifs de départ par type de projet, ce qui est inclus, ce qui fait varier le prix et notre méthode pour un devis précis.",
     ctaWhatsapp: "Demander un devis sur WhatsApp",
     ctaWhatsappMessage: "Bonjour, je souhaite un devis pour un site web.",
     ctaQuote: "Préparer ma demande de devis",
     home: "Accueil",
     labels: {
-      sources: "Sources consultées le 22 décembre 2026",
       notes: "À savoir",
       check: "Inclus",
-      external: "ouvre un nouvel onglet",
     },
     sections: {
       short: {
@@ -32,7 +30,7 @@ export const pricingContent = {
         title: "Il n'existe pas un prix unique pour un site web au Maroc",
         paragraphs: [
           "Deux sites avec le même nombre de pages peuvent demander un travail très différent : contenus à rédiger ou déjà prêts, design sur mesure ou adaptation d'un thème, formulaire simple ou connexion à un outil métier, une langue ou deux, site neuf ou refonte à préparer sans perdre ce qui fonctionne déjà.",
-          "Chez Nemsi Media, chaque projet est chiffré après un cadrage gratuit et sans engagement. Nous ne publions pas de grille unique : le devis détaille le périmètre, les livrables et les étapes, puis il est transmis sous 24 h après l'échange de cadrage.",
+          "Chez Nemsi Media, chaque format a un tarif de départ : site vitrine à partir de 3 000 DH, site e-commerce à partir de 5 000 DH, application web, CRM ou réservation à partir de 8 000 DH. Le montant final dépend du périmètre réel du projet, détaillé dans un devis écrit transmis sous 24 h après l'échange de cadrage.",
         ],
         checklistTitle: "Dans notre devis",
         checklist: [
@@ -55,29 +53,20 @@ export const pricingContent = {
           { title: "Refonte et migration", text: "Reprendre un site existant implique de relever les pages, URLs et contenus, de préparer les redirections et de vérifier l'indexation après la mise en ligne." },
         ],
       },
-      market: {
+      offers: {
         index: "03",
-        kicker: "REPÈRES DE MARCHÉ",
-        title: "Combien facturent les agences au Maroc ?",
-        intro: "Pour situer un budget, voici des fourchettes publiées par d'autres agences marocaines, relevées le 22 décembre 2026 sur leurs pages publiques. Ce sont des repères de marché, pas nos tarifs : chaque agence applique son propre périmètre.",
-        columns: ["Type de projet", "Repères publiés", "Sources"],
+        kicker: "NOS TARIFS",
+        title: "Nos tarifs de départ, par format de projet",
+        intro: "Un tarif de départ clair pour chaque format. Le devis final suit le périmètre réel de votre projet et détaille page par page ce qui est inclus.",
+        columns: ["Offre", "Tarif de départ", "Ce qui est inclus", "Ce qui fait varier le prix"],
         rows: [
-          ["Site vitrine (une page)", "« à partir de 1 500 DH » ; formules à 1 800, 2 500 et 4 500 DH HT", "Dotma · ConnectMe"],
-          ["Site vitrine (5 à 6 pages)", "« à partir de 5 000 DH » ; site professionnel structuré de 5 000 à 15 000 DH", "Dotma · Touch Target"],
-          ["Site vitrine (bas de fourchette)", "4 000 à 6 000 DH HT", "ITLabs Pro"],
-          ["Site e-commerce", "8 000 à 15 000 DH (simple) ; 8 000 à 50 000 DH ou plus ; à partir de 15 000 DH HT", "Dotma · Touch Target · ITLabs Pro"],
-          ["Application ou logiciel sur mesure", "« à partir de 30 000 DH HT » pour un module ou une intégration", "ITLabs Pro"],
-          ["Logiciel Windows sur mesure", "Aucun repère public chiffré relevé dans cette revue", "—"],
+          ["Site vitrine", "à partir de 3 000 DH", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
+          ["Site e-commerce", "à partir de 5 000 DH", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
+          ["Application web, CRM ou réservation", "à partir de 8 000 DH", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation.", "Modules métier, nombre d'utilisateurs, intégrations et migration de données."],
         ],
         notes: [
-          "Chiffres tels que publiés par leurs auteurs (HT lorsque précisé). Ils ne constituent pas les tarifs de Nemsi Media et ne couvrent pas forcément le même périmètre : contenus, SEO, maintenance et licences varient d'une offre à l'autre.",
-          "Côté Nemsi Media, le devis est établi après un cadrage gratuit. Notre formulaire de devis utilise quatre tranches indicatives — moins de 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
-        ],
-        sources: [
-          { label: "Dotma — Prix création site web Maroc", href: "https://www.dotma.ma/prix-creation-site-web-maroc" },
-          { label: "ConnectMe — Création d'un site web à Casablanca", href: "https://www.connectme.ma/creation-dun-site-internet/" },
-          { label: "Touch Target — Prix création site web Maroc", href: "https://touchtarget.net/prix-creation-site-web-maroc/" },
-          { label: "ITLabs Pro — Prix création site web Maroc", href: "https://www.itlabspro.com/blog/cout-prix-creation-site-web-maroc" },
+          "Les tarifs de départ correspondent au périmètre décrit pour chaque format. Le devis final détaille page par page ce que vous fournissez, ce que nous produisons et les étapes de réalisation.",
+          "Notre formulaire de devis utilise quatre tranches indicatives — moins de 10 000, 10 000 à 30 000, 30 000 à 60 000 et plus de 60 000 MAD — pour préparer une première estimation.",
         ],
       },
       types: {
@@ -143,9 +132,9 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Questions fréquentes sur les prix",
         items: [
-          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Les pages publiques de plusieurs agences marocaines situent un site vitrine simple entre 1 500 et 5 000 DH et un projet structuré entre 5 000 et 15 000 DH. Chez Nemsi Media, le montant exact est fixé après un cadrage gratuit et écrit dans un devis." },
+          { q: "Quel est le prix d'un site web au Maroc ?", a: "Il dépend du nombre de pages, du design, des contenus et des fonctionnalités. Nos tarifs de départ : site vitrine à partir de 3 000 DH, site e-commerce à partir de 5 000 DH, application web, CRM ou réservation à partir de 8 000 DH. Le montant exact est fixé après un cadrage gratuit et écrit dans un devis détaillé." },
           { q: "Pourquoi deux devis pour le même site sont-ils si différents ?", a: "Parce que le périmètre réel diffère : contenus fournis ou rédigés, design sur mesure ou thème adapté, performance et SEO technique, propriété du code, formation, maintenance incluse ou non. Un devis moins cher se compare toujours ligne par ligne avant de comparer le total." },
-          { q: "Combien coûte un site e-commerce au Maroc ?", a: "Les repères publics observés vont de 8 000 à 50 000 DH selon la taille du catalogue et les fonctions (paiement, livraison, gestion des stocks). Une boutique simple n'a pas le même coût qu'un catalogue multi-variantes connecté à un outil de gestion. Nous chiffrons après avoir listé produits, variantes et opérations." },
+          { q: "Combien coûte un site e-commerce au Maroc ?", a: "À partir de 5 000 DH. Le devis dépend ensuite du nombre de produits et de variantes, du design, des contenus à préparer et des intégrations de paiement, de livraison ou de gestion. Une boutique simple n'a pas le même coût qu'un catalogue multi-variantes connecté à un outil de gestion : nous chiffrons après avoir listé produits, variantes et opérations." },
           { q: "Le référencement (SEO) est-il inclus dans le prix ?", a: "Les fondations techniques sont incluses dans nos sites : structure sémantique, métadonnées, sitemap, vitesse et mobile. Une stratégie SEO continue (audit, contenus, suivi) est un accompagnement distinct, chiffré séparément." },
           { q: "Combien coûte la refonte d'un site existant ?", a: "Cela dépend de ce que l'on conserve et de ce que l'on prépare : URLs, redirections, contenus, architecture. Une refonte est chiffrée comme un projet avec un volet migration et contrôle SEO, jamais comme un simple changement de design." },
           { q: "Puis-je fournir les contenus pour réduire le budget ?", a: "Oui. Si vos textes, pages et images sont prêts et validés, une partie de la production disparaît du devis. Nous indiquons toujours ce que vous fournissez et ce que nous produisons." },
@@ -170,21 +159,19 @@ export const pricingContent = {
 
   en: {
     metaTitle: "Website pricing in Morocco | Clear quote in 24 hours",
-    metaDescription: "Website pricing in Morocco: what drives the budget, public market benchmarks by project type, recurring costs and a clear written quote within 24 hours.",
+    metaDescription: "Website pricing in Morocco: Nemsi Media starting prices by format (business website, e-commerce, web application), what is included, what drives the budget and a clear written quote within 24 hours.",
     breadcrumb: "Pricing",
     eyebrow: "PRICING & QUOTES · WEBSITES IN MOROCCO",
     h1: "Website pricing in Morocco",
-    highlight: "Clear benchmarks, a written scope and a quote within 24 hours.",
-    description: "A website budget depends on the number of pages, design, content and features. Here is what drives the price, public market benchmarks to position your budget and our method for getting a precise quote.",
+    highlight: "Clear starting prices, a written scope and a quote within 24 hours.",
+    description: "A website budget depends on the number of pages, design, content and features. Here are our starting prices by project type, what is included, what drives the price and our method for a precise quote.",
     ctaWhatsapp: "Request a quote on WhatsApp",
     ctaWhatsappMessage: "Hello, I would like a quote for a website.",
     ctaQuote: "Prepare my quote request",
     home: "Home",
     labels: {
-      sources: "Sources consulted on 22 December 2026",
       notes: "Good to know",
       check: "Included",
-      external: "opens in a new tab",
     },
     sections: {
       short: {
@@ -193,7 +180,7 @@ export const pricingContent = {
         title: "There is no single price for a website in Morocco",
         paragraphs: [
           "Two websites with the same number of pages can require very different work: content to write or already prepared, custom design or an adapted theme, a simple form or a connection to a business tool, one language or two, a new site or a redesign that keeps what already works.",
-          "At Nemsi Media, every project is priced after a free, no-commitment scoping step. We do not publish a single price list: the quote details the scope, deliverables and stages, and is sent within 24 hours after the scoping call.",
+          "At Nemsi Media, every format has a starting price: business website from 3,000 MAD, e-commerce website from 5,000 MAD, web application, CRM or booking from 8,000 MAD. The final amount depends on the real scope of the project, detailed in a written quote sent within 24 hours after the scoping call.",
         ],
         checklistTitle: "In our quote",
         checklist: [
@@ -216,29 +203,20 @@ export const pricingContent = {
           { title: "Redesign and migration", text: "Taking over an existing website means mapping pages, URLs and content, preparing redirects and checking indexing after launch." },
         ],
       },
-      market: {
+      offers: {
         index: "03",
-        kicker: "MARKET BENCHMARKS",
-        title: "What do agencies charge in Morocco?",
-        intro: "To position a budget, here are ranges published by other Moroccan agencies, collected on 22 December 2026 from their public pages. These are market benchmarks, not our prices: every agency applies its own scope.",
-        columns: ["Project type", "Published ranges", "Sources"],
+        kicker: "OUR PRICES",
+        title: "Our starting prices, by project format",
+        intro: "A clear starting price for each format. The final quote follows the real scope of your project and details, page by page, what is included.",
+        columns: ["Offer", "Starting price", "What is included", "What makes the price vary"],
         rows: [
-          ["Business website (one page)", "“from 1,500 MAD”; packages at 1,800, 2,500 and 4,500 MAD excl. tax", "Dotma · ConnectMe"],
-          ["Business website (5 to 6 pages)", "“from 5,000 MAD”; structured professional site from 5,000 to 15,000 MAD", "Dotma · Touch Target"],
-          ["Business website (low end)", "4,000 to 6,000 MAD excl. tax", "ITLabs Pro"],
-          ["E-commerce website", "8,000 to 15,000 MAD (simple); 8,000 to 50,000 MAD or more; from 15,000 MAD excl. tax", "Dotma · Touch Target · ITLabs Pro"],
-          ["Custom application or software", "“from 30,000 MAD excl. tax” for a module or an integration", "ITLabs Pro"],
-          ["Custom Windows software", "No public figure found in this review", "—"],
+          ["Business website", "from 3,000 MAD", "Scoping and page structure, wireframes and visual direction, responsive design, Next.js development, launch technical SEO, forms and measurement.", "Number of pages, custom design, content to produce, languages and integrations."],
+          ["E-commerce website", "from 5,000 MAD", "Catalogue and categories, product pages, cart and checkout, suitable payment, order management, e-commerce analytics.", "Number of products and variants, design, content, payment, delivery, areas served and management integrations."],
+          ["Web application, CRM or booking", "from 8,000 MAD", "Functional scoping, application UX, authentication and roles, dashboard, documentation.", "Business modules, number of users, integrations and data migration."],
         ],
         notes: [
-          "Figures as published by their authors (excluding tax where stated). They are not Nemsi Media's prices and do not necessarily cover the same scope: content, SEO, maintenance and licences vary between offers.",
-          "At Nemsi Media, the quote is prepared after a free scoping step. Our quote form uses four indicative budget brackets — under 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
-        ],
-        sources: [
-          { label: "Dotma — Website creation prices in Morocco", href: "https://www.dotma.ma/prix-creation-site-web-maroc" },
-          { label: "ConnectMe — Website creation in Casablanca", href: "https://www.connectme.ma/creation-dun-site-internet/" },
-          { label: "Touch Target — Website creation prices in Morocco", href: "https://touchtarget.net/prix-creation-site-web-maroc/" },
-          { label: "ITLabs Pro — Website creation prices in Morocco", href: "https://www.itlabspro.com/blog/cout-prix-creation-site-web-maroc" },
+          "Starting prices match the scope described for each format. The final quote details, page by page, what you provide, what we produce and the delivery stages.",
+          "Our quote form uses four indicative budget brackets — under 10,000, 10,000 to 30,000, 30,000 to 60,000 and over 60,000 MAD — to prepare a first estimate.",
         ],
       },
       types: {
@@ -304,9 +282,9 @@ export const pricingContent = {
         kicker: "QUESTIONS",
         title: "Frequently asked questions about pricing",
         items: [
-          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Public pages from several Moroccan agencies place a simple business website between 1,500 and 5,000 MAD, and a structured project between 5,000 and 15,000 MAD. At Nemsi Media, the exact amount is set after free scoping and written into a quote." },
+          { q: "How much does a website cost in Morocco?", a: "It depends on the number of pages, design, content and features. Our starting prices: business website from 3,000 MAD, e-commerce website from 5,000 MAD, web application, CRM or booking from 8,000 MAD. The exact amount is set after free scoping and written into a detailed quote." },
           { q: "Why are two quotes for the same website so different?", a: "Because the real scope differs: content provided or written, custom design or adapted theme, performance and technical SEO, code ownership, training, maintenance included or not. Always compare the line-by-line detail before comparing totals." },
-          { q: "How much does an e-commerce website cost in Morocco?", a: "Public benchmarks range from 8,000 to 50,000 MAD depending on catalogue size and features (payment, delivery, stock management). A simple store does not cost the same as a multi-variant catalogue connected to a management tool. We price after listing products, variants and operations." },
+          { q: "How much does an e-commerce website cost in Morocco?", a: "From 5,000 MAD. The quote then depends on the number of products and variants, the design, the content to prepare and the payment, delivery or management integrations. A simple store does not cost the same as a multi-variant catalogue connected to a management tool: we price after listing products, variants and operations." },
           { q: "Is SEO included in the price?", a: "Technical foundations are included in our websites: semantic structure, metadata, sitemap, speed and mobile. An ongoing SEO strategy (audit, content, tracking) is a separate engagement, priced separately." },
           { q: "How much does redesigning an existing website cost?", a: "It depends on what is kept and what is prepared: URLs, redirects, content, architecture. A redesign is priced as a project with a migration and SEO-check workstream, never as a simple design change." },
           { q: "Can I provide the content to reduce the budget?", a: "Yes. If your copy, pages and images are ready and approved, part of the production leaves the quote. We always state what you provide and what we produce." },

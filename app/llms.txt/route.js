@@ -37,7 +37,7 @@ ${services}
 - [English home](${SITE_URL}/en)
 - [À propos](${SITE_URL}/fr/a-propos)
 - [Conseils et articles](${SITE_URL}/fr/insights)
-- [Prix d'un site web au Maroc : repères de marché et devis](${SITE_URL}/fr/prix-creation-site-web-maroc)
+- [Prix d'un site web au Maroc : tarifs de départ et devis](${SITE_URL}/fr/prix-creation-site-web-maroc)
 - [Website pricing in Morocco](${SITE_URL}/en/prix-creation-site-web-maroc)
 - [Sitemap XML](${SITE_URL}/sitemap.xml)
 
@@ -46,6 +46,7 @@ ${services}
 - Les projets sont conçus sur mesure selon les objectifs, le contenu et les fonctionnalités demandées.
 - Les sites sont pensés pour le mobile, la vitesse, le référencement naturel et la conversion.
 - Les prestations sont disponibles pour les entreprises de Casablanca et de toutes les villes du Maroc.
+- Tarifs de départ publiés sur la page prix : site vitrine à partir de 3 000 DH, site e-commerce à partir de 5 000 DH, application web / CRM / réservation à partir de 8 000 DH; le devis final dépend du périmètre du projet.
 - Un devis précis nécessite un échange sur le périmètre du projet; aucun tarif universel n'est affirmé.
 - Aucun classement Google, volume de trafic ou résultat commercial n'est garanti.
 
