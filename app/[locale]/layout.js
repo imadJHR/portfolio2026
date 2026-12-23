@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation"
-import { Space_Grotesk } from "next/font/google"
+import localFont from "next/font/local"
 import {
   SITE_NAME,
   SITE_URL,
@@ -9,18 +9,28 @@ import {
   organizationSchema,
   websiteSchema,
 } from "../lib/seo"
-import "../components/react-bits/react-bits.css"
 import "../globals.css"
 
 const publicLocales = ["fr", "en"]
 const metaPixelId = "1709842404078440"
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-space",
+// Sous-ensembles latins des polices officielles Plein jour (OFL conservée dans ce dossier).
+const inter = localFont({
+  src: [
+    { path: "../fonts/plein-jour/Inter-Regular.subset.woff2", weight: "400" },
+    { path: "../fonts/plein-jour/Inter-Medium.subset.woff2", weight: "500" },
+    { path: "../fonts/plein-jour/Inter-SemiBold.subset.woff2", weight: "600" },
+  ],
+  variable: "--font-inter",
   display: "swap",
-  preload: true,
+})
+
+const mono = localFont({
+  src: "../fonts/plein-jour/JetBrainsMono-Regular.subset.woff2",
+  variable: "--font-label",
+  display: "swap",
+  preload: false,
 })
 
 export const dynamicParams = false
@@ -34,7 +44,7 @@ export async function generateMetadata({ params }) {
   if (!isPublicLocale(locale)) return {}
 
   const isEnglish = locale === "en"
-  const title = isEnglish ? "Web Agency Casablanca | Nemsi Media" : "Agence web Casablanca | Nemsi Media"
+  const title = isEnglish ? "Nemsi Media | Web Agency Casablanca" : "Nemsi Media | Agence web Casablanca"
   const description = descriptions[locale]
   const url = `${SITE_URL}/${locale}`
 
@@ -67,7 +77,7 @@ export async function generateMetadata({ params }) {
   }
 }
 
-export const viewport = { width: "device-width", initialScale: 1, themeColor: "#ffffff" }
+export const viewport = { width: "device-width", initialScale: 1, themeColor: "#F6F4EE", colorScheme: "light" }
 
 export default async function LocaleLayout({ children, params }) {
   const { locale } = await params
@@ -93,10 +103,19 @@ export default async function LocaleLayout({ children, params }) {
           if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
           n.queue=[];t=b.createElement(e);t.async=!0;
           t.src=v;s=b.getElementsByTagName(e)[0];
-          s.parentNode.insertBefore(t,s)}(window, document,'script',
+          window.__nemsiLoadPixel=function(){if(!t.parentNode)s.parentNode.insertBefore(t,s);}}(window, document,'script',
           'https://connect.facebook.net/en_US/fbevents.js');
           fbq('init', '${metaPixelId}');
           fbq('track', 'PageView');
+          (function(){
+            var loaded = false;
+            function load(){ if (loaded) return; loaded = true; window.__nemsiLoadPixel(); }
+            function schedule(){
+              window.setTimeout(load, 4500);
+              ['pointerdown','keydown','touchstart'].forEach(function(evt){ window.addEventListener(evt, load, { once: true, passive: true }); });
+            }
+            if (document.readyState === 'complete') schedule(); else window.addEventListener('load', schedule, { once: true });
+          })();
         ` }} />
         <script id="deferred-analytics" dangerouslySetInnerHTML={{ __html: `
           window.dataLayer = window.dataLayer || [];
@@ -117,7 +136,7 @@ export default async function LocaleLayout({ children, params }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }} />
       </head>
-      <body className={`font-sans ${spaceGrotesk.variable} antialiased bg-[var(--bg)] text-[var(--text)]`}>
+      <body className={`${inter.variable} ${mono.variable} antialiased`}>
         <noscript>
           {/* eslint-disable-next-line @next/next/no-img-element -- Meta needs the browser to request the tracking URL directly. */}
           <img

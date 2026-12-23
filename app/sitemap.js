@@ -3,7 +3,7 @@ import { SITE_URL } from "./lib/seo"
 import { serviceCatalog } from "./lib/service-data"
 
 export default function sitemap() {
-  const updatedAt = new Date("2026-09-02")
+  const updatedAt = new Date("2026-12-23")
   const staticPages = [
     { path: "/fr", priority: 1, changeFrequency: "weekly" },
     { path: "/en", priority: 1, changeFrequency: "weekly" },
@@ -11,8 +11,6 @@ export default function sitemap() {
     { path: "/en/services", priority: 0.9, changeFrequency: "weekly" },
     { path: "/fr/a-propos", priority: 0.8, changeFrequency: "monthly" },
     { path: "/en/a-propos", priority: 0.8, changeFrequency: "monthly" },
-    { path: "/fr/projets", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/en/projets", priority: 0.9, changeFrequency: "monthly" },
     { path: "/fr/insights", priority: 0.85, changeFrequency: "weekly" },
     { path: "/en/insights", priority: 0.85, changeFrequency: "weekly" },
     { path: "/fr/contact", priority: 0.8, changeFrequency: "monthly" },

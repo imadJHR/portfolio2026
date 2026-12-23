@@ -1,0 +1,147 @@
+.hero {
+  background: var(--bg);
+  color: var(--text);
+  padding-block: clamp(3rem, 8vw, 7rem) 2rem;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(3rem, 7vw, 6.25rem);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.title span {
+  display: block;
+}
+
+.intro {
+  max-width: 34rem;
+  margin: 2rem 0 0;
+  color: var(--text-secondary);
+  font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+  line-height: 1.65;
+}
+
+.intro a {
+  color: var(--brand);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  transition: color 0.2s;
+}
+
+.intro a:hover {
+  color: var(--brand-hover);
+  text-decoration-thickness: 2px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-top: 2.5rem;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.5rem;
+  padding: 0 1.75rem;
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.primary:hover {
+  border-color: var(--brand-hover);
+  background: var(--brand-hover);
+}
+
+.primary svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.secondary {
+  padding-block: 0.75rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.secondary:hover {
+  border-color: var(--text);
+  color: var(--brand);
+}
+
+.hero a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+}
+
+/* La photo est découpée par les trois formes du signe Nemsi */
+.art {
+  --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 100' preserveAspectRatio='none'%3E%3Cpath d='M0 34C0 15 14 0 32 0V68L0 84ZM39 0C57 0 71 15 71 34V84L39 100ZM78 16 110 0V66C110 85 96 100 78 100Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--mark) center / 100% 100% no-repeat;
+  mask: var(--mark) center / 100% 100% no-repeat;
+}
+
+.art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.disciplines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.5rem;
+  margin: clamp(3rem, 6vw, 5rem) 0 0;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  list-style: none;
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    padding-top: calc(5rem + 2rem);
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding-top: calc(4.5rem + 2rem);
+  }
+}
+
+@media (max-width: 860px) {
+  .stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .art {
+    width: min(88%, 26rem);
+    justify-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero a {
+    transition: none;
+  }
+}

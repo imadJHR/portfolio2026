@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
-import { MessageCircle } from "lucide-react"
+import { AlertCircle, ArrowUpRight, MessageCircle } from "lucide-react"
 import { WHATSAPP_NUMBER, trackEvent } from "../lib/leads"
 import { validateQuote } from "../lib/quote-request"
 import { services, englishServices, budgets, englishBudgets, windowsGroups } from "../lib/quote-options"
@@ -116,187 +116,112 @@ export default function QuoteForm({ lang }) {
   }
 
   if (prepared) return (
-    <div className="space-y-5 border border-[var(--border)] p-6 sm:p-10">
-      <MessageCircle aria-hidden="true" className="h-8 w-8 text-[var(--brand)]" />
+    <div className="nm-quote-prepared">
+      <MessageCircle aria-hidden="true" />
       <p className="nm-kicker">{isEnglish ? "REQUEST PREPARED" : "DEMANDE PRÉPARÉE"}</p>
-      <h2 className="text-3xl font-semibold">{isEnglish ? "Send your request on WhatsApp." : "Envoyez votre demande sur WhatsApp."}</h2>
+      <h2>{isEnglish ? "Send your request on WhatsApp." : "Envoyez votre demande sur WhatsApp."}</h2>
       <p>{prepared.manualCopy
         ? (isEnglish ? "Your request is too long for a reliable prefilled link. Copy the full message, open WhatsApp, paste it and press Send." : "Votre demande est trop longue pour un lien prérempli fiable. Copiez le message complet, ouvrez WhatsApp, collez-le et appuyez sur Envoyer.")
         : (isEnglish ? "WhatsApp opens with your request prefilled. Check the message and press Send in WhatsApp to send it to our team." : "WhatsApp s’ouvre avec votre demande préremplie. Vérifiez le message puis appuyez sur Envoyer dans WhatsApp pour nous le transmettre.")}</p>
       <button type="button" className="nm-button nm-button--primary" onClick={() => { trackEvent("whatsapp_click", "quote_form", { language: lang, method: "whatsapp" }); openPreparedQuote(prepared) }}>
         <MessageCircle aria-hidden="true" className="h-4 w-4" />{isEnglish ? "Open WhatsApp" : "Ouvrir WhatsApp"}
       </button>
-      <div className="space-y-2">
-        <label htmlFor="quote-whatsapp-message" className="block text-sm font-semibold">{isEnglish ? "Your complete message" : "Votre message complet"}</label>
-        <textarea id="quote-whatsapp-message" readOnly rows={6} value={prepared.message} className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm" />
+      <div className="nm-quote-prepared__message">
+        <label htmlFor="quote-whatsapp-message" className="nm-field__label">{isEnglish ? "Your complete message" : "Votre message complet"}</label>
+        <textarea id="quote-whatsapp-message" readOnly rows={6} value={prepared.message} />
         <button type="button" className="nm-button nm-button--text" onClick={copyPreparedQuote}>{isEnglish ? "Copy message" : "Copier le message"}</button>
-        <p role="status" className="text-sm">{copyStatus}</p>
+        <p role="status" className="nm-quote-prepared__status">{copyStatus}</p>
       </div>
       <button type="button" className="nm-button nm-button--text" onClick={() => { setPrepared(null); setCopyStatus("") }}>{isEnglish ? "Edit my request" : "Modifier ma demande"}</button>
     </div>
   )
 
   return (
-    <form onSubmit={handleSubmit}>
-      <fieldset className="m-0 min-w-0 space-y-5 border-0 p-0">
-      <div className="sr-only" aria-hidden="true"><label htmlFor="quote-website">Website</label><input id="quote-website" name="website" tabIndex={-1} autoComplete="off" value={form.website} onChange={(event) => setForm((current) => ({ ...current, website: event.target.value }))} /></div>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <div className="space-y-1.5">
-          <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-            {isEnglish ? "Full name" : "Nom complet"} *
-          </label>
-          <input
-            required
-            id="quote-name"
-            name="name"
-            autoComplete="name"
-            minLength={2}
-            maxLength={120}
-            value={form.name}
-            onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))}
-            className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm outline-none transition focus:border-[var(--brand-hover)]"
-            placeholder={isEnglish ? "Your full name" : "Votre nom complet"}
-          />
-        </div>
-        <div className="space-y-1.5">
-          <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-            {isEnglish ? "Phone" : "Téléphone"} *
-          </label>
-          <input
-            required
-            id="quote-phone"
-            name="phone"
-            autoComplete="tel"
-            maxLength={40}
-            type="tel"
-            value={form.phone}
-            onChange={(e) => setForm((f) => ({ ...f, phone: e.target.value }))}
-            className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm outline-none transition focus:border-[var(--brand-hover)]"
-            placeholder="+212 6XX-XXXXXX"
-          />
-        </div>
+    <form className="nm-quote" onSubmit={handleSubmit} noValidate={false}>
+      <div className="sr-only" aria-hidden="true">
+        <label htmlFor="quote-website">Website</label>
+        <input id="quote-website" name="website" tabIndex={-1} autoComplete="off" value={form.website} onChange={(event) => setForm((current) => ({ ...current, website: event.target.value }))} />
       </div>
 
-      <div className="space-y-1.5">
-        <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-          Email *
-        </label>
-        <input
-          required
-          id="quote-email"
-          name="email"
-          autoComplete="email"
-          maxLength={254}
-          type="email"
-          value={form.email}
-          onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))}
-          className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm outline-none transition focus:border-[var(--brand-hover)]"
-          placeholder={isEnglish ? "contact@example.com" : "contact@exemple.ma"}
-        />
-      </div>
-
-      <div className="space-y-1.5">
-        <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-          {isEnglish ? "Required services" : "Services souhaités"} *
-        </label>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {localizedServices.map((s) => {
-            const checked = form.services.includes(s.value)
-            return (
-              <label
-                key={s.value}
-                className={`flex cursor-pointer items-center gap-2 rounded-2xl border px-4 py-3 text-sm transition ${
-                  checked
-                    ? "border-[var(--brand-hover)] bg-[var(--bg-card-hover)]"
-                    : "border-[var(--border)] bg-[var(--bg)]"
-                }`}
-              >
-                <input
-                  type="checkbox"
-                  className="h-4 w-4 rounded border-[var(--border)]"
-                  checked={checked}
-                  onChange={() => toggleService(s.value)}
-                />
-                <span className="font-semibold">{s.label}</span>
-              </label>
-            )
-          })}
-        </div>
-        <p className="text-xs text-[var(--text-muted)]">
-          {isEnglish ? "You can select several services." : "Vous pouvez sélectionner plusieurs services."}
-        </p>
-      </div>
-
-      {hasWindowsSoftware && (
-        <div className="space-y-5 rounded-2xl border border-[var(--border)] p-4 sm:p-6">
-          <div className="space-y-2">
-            <h2 className="text-lg font-bold">{isEnglish ? "Your custom Windows software" : "Votre logiciel Windows sur mesure"}</h2>
-            <p className="text-sm text-[var(--text-muted)]">{isEnglish ? "Select the types of software and features you need. Use the project description for workstation counts, Windows versions, equipment and deadlines." : "Choisissez les types de logiciels et les fonctionnalités utiles. Précisez dans votre description le nombre de postes, les versions de Windows, vos équipements et vos délais."}</p>
-            <Link className="text-sm underline underline-offset-4" href={`/${isEnglish ? "en" : "fr"}/services/creation-logiciel-windows-maroc`}>{isEnglish ? "Explore our Windows software development service" : "Découvrir notre service de création de logiciels Windows"}</Link>
+      <fieldset className="nm-quote__section">
+        <legend className="nm-quote__legend"><span aria-hidden="true">01</span>{isEnglish ? "Your details" : "Vos coordonnées"}</legend>
+        <div className="nm-quote__grid">
+          <div className="nm-field">
+            <label className="nm-field__label" htmlFor="quote-name">{isEnglish ? "Full name" : "Nom complet"} <em aria-hidden="true">*</em></label>
+            <input required id="quote-name" name="name" autoComplete="name" minLength={2} maxLength={120} value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} placeholder={isEnglish ? "Your full name" : "Votre nom complet"} />
           </div>
-          {windowsGroups.map((group) => (
-            <fieldset className="space-y-2" key={group.key}>
-              <legend className="mb-2 text-sm font-bold">{group[isEnglish ? "en" : "fr"]}{group.key === "softwareTypes" ? " *" : ""}</legend>
-              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                {group.options.map((option) => (
-                  <label className="flex cursor-pointer items-start gap-2 rounded-xl border border-[var(--border)] px-3 py-3 text-sm" key={option.value}>
-                    <input type="checkbox" className="mt-1 h-4 w-4 shrink-0" checked={form[group.key].includes(option.value)} onChange={() => toggleOption(group.key, option.value)} />
-                    <span>{option[isEnglish ? "en" : "fr"]}</span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
+          <div className="nm-field">
+            <label className="nm-field__label" htmlFor="quote-phone">{isEnglish ? "Phone" : "Téléphone"} <em aria-hidden="true">*</em></label>
+            <input required id="quote-phone" name="phone" autoComplete="tel" maxLength={40} type="tel" value={form.phone} onChange={(e) => setForm((f) => ({ ...f, phone: e.target.value }))} placeholder="+212 6XX-XXXXXX" />
+          </div>
+          <div className="nm-field nm-field--full">
+            <label className="nm-field__label" htmlFor="quote-email">Email <em aria-hidden="true">*</em></label>
+            <input required id="quote-email" name="email" autoComplete="email" maxLength={254} type="email" value={form.email} onChange={(e) => setForm((f) => ({ ...f, email: e.target.value }))} placeholder={isEnglish ? "contact@example.com" : "contact@exemple.ma"} />
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset className="nm-quote__section">
+        <legend className="nm-quote__legend"><span aria-hidden="true">02</span>{isEnglish ? "Required services" : "Services souhaités"} <em aria-hidden="true">*</em></legend>
+        <div className="nm-choices">
+          {localizedServices.map((s) => (
+            <label key={s.value} className="nm-choice">
+              <input type="checkbox" checked={form.services.includes(s.value)} onChange={() => toggleService(s.value)} />
+              <span>{s.label}</span>
+            </label>
           ))}
         </div>
-      )}
+        <p className="nm-field__hint mt-3">{isEnglish ? "You can select several services." : "Vous pouvez sélectionner plusieurs services."}</p>
 
-      <div className="space-y-1.5">
-        <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-          {isEnglish ? "Estimated budget" : "Budget estimé"}
-        </label>
-        <select
-          id="quote-budget"
-          name="budget"
-          value={form.budget}
-          onChange={(e) => setForm((f) => ({ ...f, budget: e.target.value }))}
-          className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm outline-none transition focus:border-[var(--brand-hover)]"
-        >
-          {localizedBudgets.map((b) => (
-            <option key={b.value} value={b.value}>
-              {b.label}
-            </option>
-          ))}
-        </select>
-      </div>
-
-      <div className="space-y-1.5">
-        <label className="text-xs font-bold uppercase tracking-widest text-[var(--text-muted)]">
-          {isEnglish ? "Describe your needs" : "Décrivez votre besoin"} *
-        </label>
-        <textarea
-          required
-          id="quote-need"
-          name="need"
-          minLength={10}
-          maxLength={6000}
-          rows="5"
-          value={form.need}
-          onChange={(e) => setForm((f) => ({ ...f, need: e.target.value }))}
-          className="w-full rounded-2xl border border-[var(--border)] bg-[var(--bg)] px-4 py-3 text-sm outline-none transition focus:border-[var(--brand-hover)]"
-          placeholder={isEnglish ? "Tell us about your project, goals and timeline..." : "Parlez-nous de votre projet, objectifs, délais..."}
-        />
-      </div>
-
-      <p className="text-xs text-[var(--text-muted)]">{isEnglish ? "Your details will be included in a WhatsApp message to our business number. You must confirm the message in WhatsApp to send your request." : "Vos informations seront intégrées à un message WhatsApp vers notre numéro professionnel. Vous devrez confirmer l’envoi dans WhatsApp pour transmettre votre demande."}</p>
-      {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
-      <button
-        type="submit"
-        className="flex w-full items-center justify-center gap-2 rounded-full bg-[var(--brand)] px-6 py-3.5 text-sm font-bold text-white transition hover:opacity-90 disabled:opacity-50"
-      >
-        <MessageCircle className="h-4 w-4" aria-hidden="true" />
-        {isEnglish ? "Send via WhatsApp" : "Envoyer via WhatsApp"}
-      </button>
+        {hasWindowsSoftware && (
+          <div className="nm-quote__software">
+            <div className="nm-quote__software-head">
+              <h3>{isEnglish ? "Your custom Windows software" : "Votre logiciel Windows sur mesure"}</h3>
+              <p>{isEnglish ? "Select the types of software and features you need. Use the project description for workstation counts, Windows versions, equipment and deadlines." : "Choisissez les types de logiciels et les fonctionnalités utiles. Précisez dans votre description le nombre de postes, les versions de Windows, vos équipements et vos délais."}</p>
+              <Link href={`/${isEnglish ? "en" : "fr"}/services/creation-logiciel-windows-maroc`}>{isEnglish ? "Explore our Windows software development service" : "Découvrir notre service de création de logiciels Windows"}<ArrowUpRight aria-hidden="true" /></Link>
+            </div>
+            {windowsGroups.map((group) => (
+              <fieldset className="nm-quote__group" key={group.key}>
+                <legend>{group[isEnglish ? "en" : "fr"]}{group.key === "softwareTypes" ? <em aria-hidden="true"> *</em> : null}</legend>
+                <div className="nm-choices">
+                  {group.options.map((option) => (
+                    <label className="nm-choice" key={option.value}>
+                      <input type="checkbox" checked={form[group.key].includes(option.value)} onChange={() => toggleOption(group.key, option.value)} />
+                      <span>{option[isEnglish ? "en" : "fr"]}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+          </div>
+        )}
       </fieldset>
+
+      <fieldset className="nm-quote__section">
+        <legend className="nm-quote__legend"><span aria-hidden="true">03</span>{isEnglish ? "Budget & context" : "Budget & contexte"}</legend>
+        <div className="nm-quote__stack">
+          <div className="nm-field">
+            <label className="nm-field__label" htmlFor="quote-budget">{isEnglish ? "Estimated budget" : "Budget estimé"}</label>
+            <select id="quote-budget" name="budget" value={form.budget} onChange={(e) => setForm((f) => ({ ...f, budget: e.target.value }))}>
+              {localizedBudgets.map((b) => <option key={b.value} value={b.value}>{b.label}</option>)}
+            </select>
+          </div>
+          <div className="nm-field">
+            <label className="nm-field__label" htmlFor="quote-need">{isEnglish ? "Describe your needs" : "Décrivez votre besoin"} <em aria-hidden="true">*</em></label>
+            <textarea required id="quote-need" name="need" minLength={10} maxLength={6000} rows="6" value={form.need} onChange={(e) => setForm((f) => ({ ...f, need: e.target.value }))} placeholder={isEnglish ? "Tell us about your project, goals and timeline..." : "Parlez-nous de votre projet, objectifs, délais..."} />
+          </div>
+        </div>
+      </fieldset>
+
+      <div className="nm-quote__stack">
+        <p id="quote-privacy" className="nm-quote__legal">{isEnglish ? "Your details are included in a WhatsApp message to our business number. You must confirm the message in WhatsApp to send your request." : "Vos informations sont intégrées à un message WhatsApp vers notre numéro professionnel. Vous devez confirmer l’envoi dans WhatsApp pour transmettre votre demande."}</p>
+        {error && <p role="alert" className="nm-quote__error"><AlertCircle aria-hidden="true" />{error}</p>}
+        <button type="submit" className="nm-button nm-button--primary nm-quote__submit">
+          <MessageCircle aria-hidden="true" className="h-4 w-4" />
+          <span>{isEnglish ? "Send via WhatsApp" : "Envoyer via WhatsApp"}</span>
+          <ArrowUpRight aria-hidden="true" />
+        </button>
+      </div>
     </form>
   )
 }

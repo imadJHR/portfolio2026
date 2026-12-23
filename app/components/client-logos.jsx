@@ -14,8 +14,8 @@ const clients = [
 ]
 
 const copy = {
-  fr: { title: "Des marques nous ont confié leur présence digitale.", description: "Des collaborations dans la restauration, le commerce, les services et les marques locales.", clients: "Nos clients" },
-  en: { title: "Brands that trust us with their digital presence.", description: "Partnerships across hospitality, retail, services, and local brands.", clients: "Our clients" },
+  fr: { kicker: "CLIENTS & PARTENAIRES", title: "Des marques nous ont confié leur présence digitale.", description: "Des collaborations dans la restauration, le commerce, les services et les marques locales.", clients: "Nos clients" },
+  en: { kicker: "CLIENTS & PARTNERS", title: "Brands that trust us with their digital presence.", description: "Partnerships across hospitality, retail, services, and local brands.", clients: "Our clients" },
 }
 
 export function ClientLogos({ lang }) {
@@ -24,7 +24,9 @@ export function ClientLogos({ lang }) {
   return (
     <section className="nm-clients section" aria-labelledby="client-logos-title">
       <div className="container">
-        <header className="nm-clients__heading">
+        <header className="nm-section-heading">
+          <span className="nm-index" aria-hidden="true">01</span>
+          <p className="nm-kicker">{text.kicker}</p>
           <h2 id="client-logos-title">{text.title}</h2>
           <p>{text.description}</p>
         </header>

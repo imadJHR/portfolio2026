@@ -10,7 +10,7 @@ export function ProjectsIndex({ lang }) {
   return (
     <div>
       <Navbar lang={lang} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <PageHero
           lang={lang}
           index="01"
@@ -21,7 +21,7 @@ export function ProjectsIndex({ lang }) {
         <section className="nm-projects-index section" aria-labelledby={`projects-list-title-${lang}`}>
           <div className="container">
             <div className="nm-projects-index__intro">
-              <span>{String(portfolioData.length).padStart(2, "0")}</span>
+              <span>{portfolioData.length} {lang === "en" ? "projects" : "projets"}</span>
               <h2 id={`projects-list-title-${lang}`}>{lang === "en" ? "All projects" : "Tous les projets"}</h2>
               <p>{lang === "en" ? "Every project is a tailored response to a distinct need, audience and context." : "Chaque projet répond à un besoin, un public et un contexte qui lui sont propres."}</p>
             </div>

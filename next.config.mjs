@@ -46,7 +46,7 @@ const nextConfig = {
               "style-src 'self' 'unsafe-inline'",
               "img-src 'self' data: https: blob:",
               "font-src 'self' data:",
-              "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://wa.me https://www.facebook.com",
+              "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://wa.me https://*.facebook.com https://*.facebook.net https://mpc2-prod-23-is5qnl632q-ue.a.run.app https://e5-cce25cf3b4a5476fbb3aaa2312efbe1a.ecs.us-east-2.on.aws",
               "frame-ancestors 'none'",
               "base-uri 'self'",
               "form-action 'self'",
@@ -61,14 +61,31 @@ const nextConfig = {
     return [
       {
         source: "/projet",
-        destination: "/fr/projets",
-        permanent: true,
+        destination: "/fr",
+        permanent: false,
       },
       {
         source: "/projets",
-        destination: "/fr/projets",
-        permanent: true,
+        destination: "/fr",
+        permanent: false,
       },
+      {
+        source: "/projets/:path*",
+        destination: "/fr",
+        permanent: false,
+      },
+      ...["fr", "en"].flatMap((lang) => [
+        {
+          source: `/${lang}/projets`,
+          destination: `/${lang}`,
+          permanent: false,
+        },
+        {
+          source: `/${lang}/projets/:path*`,
+          destination: `/${lang}`,
+          permanent: false,
+        },
+      ]),
       {
         source: "/ar/insights/seo-maroc-2025",
         destination: "/en/insights/seo-maroc-2026",

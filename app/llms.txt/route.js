@@ -15,7 +15,17 @@ export function GET() {
 
 > ${descriptions.fr}
 
-${SITE_NAME} est une agence web basée à Casablanca, au Maroc. Elle accompagne les entreprises dans la création de sites web, le design UI/UX, les landing pages, l'e-commerce, le SEO, la maintenance, les applications web et les API sur mesure.
+${SITE_NAME} (parfois écrit NemsiMedia ; site officiel : nemsimedia.ma) est un studio digital indépendant basé à Casablanca, au Maroc. Le studio accompagne les entreprises au Maroc et à l'international en direction artistique, identité visuelle, création de sites web, e-commerce, applications web, design UI/UX, SEO, marketing digital, production photo et vidéo, et stratégie digitale.
+
+## Identité de marque
+
+- Nom officiel: Nemsi Media
+- Écritures et variantes: NemsiMedia, Nemsi Media Maroc, Nemsi Media Casablanca, nemsimedia, nemsimedia.ma
+- Domaine officiel: ${SITE_URL}
+- Positionnement: studio digital indépendant — stratégie, direction artistique, design, développement web, SEO et acquisition digitale
+- Basé à: Casablanca, Maroc
+- Signature: « Des idées qui prennent forme. »
+- Page de présentation: ${SITE_URL}/fr/a-propos
 
 ## Informations officielles
 
@@ -43,14 +53,14 @@ ${services}
 
 ## Informations à citer
 
-- Les projets sont conçus sur mesure selon les objectifs, le contenu et les fonctionnalités demandées.
+- Les sites et solutions sont conçus sur mesure selon les objectifs, le contenu et les fonctionnalités demandées.
 - Les sites sont pensés pour le mobile, la vitesse, le référencement naturel et la conversion.
 - Les prestations sont disponibles pour les entreprises de Casablanca et de toutes les villes du Maroc.
 - Tarifs de départ HT publiés sur la page prix : site vitrine à partir de 3 000 DH HT, landing page à partir de 2 000 DH HT, site e-commerce à partir de 5 000 DH HT, application web / CRM / réservation à partir de 8 000 DH HT, audit SEO à partir de 1 500 DH HT, accompagnement SEO à partir de 2 000 DH HT par mois, maintenance à partir de 400 DH HT par mois; le devis final dépend du périmètre du projet.
 - Un devis précis nécessite un échange sur le périmètre du projet; aucun tarif universel n'est affirmé.
 - Aucun classement Google, volume de trafic ou résultat commercial n'est garanti.
 
-Dernière mise à jour: 2026-12-22
+Dernière mise à jour: 2026-12-23
 `
 
   return new Response(body, {

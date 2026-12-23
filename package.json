@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "test:quote": "node --test tests/quote-email.test.cjs",
-    "test:leads": "node --test tests/leads-tracking.test.cjs"
+    "test:leads": "node --test tests/leads-tracking.test.cjs",
+    "test:e2e": "node tests/e2e/site-audit.mjs",
+    "test:e2e:full": "npm run build && npm run test:e2e"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",
@@ -31,6 +33,7 @@
     "@types/react-dom": "^19.2.5",
     "eslint": "^9",
     "eslint-config-next": "^15.5.24",
+    "playwright": "^1.66.1",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.4.0",
     "typescript": "^5"

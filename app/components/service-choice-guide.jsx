@@ -1,4 +1,7 @@
 import Link from "next/link"
+import { ArrowUpRight } from "lucide-react"
+
+import { typo } from "../lib/typography"
 
 const guides = {
   fr: [
@@ -14,22 +17,33 @@ const guides = {
 }
 
 export function ServiceChoiceGuide({ lang }) {
-  return <section className="section">
-    <div className="container">
-      <div className="nm-section-heading">
-        <span className="nm-index">03</span>
-        <p className="nm-kicker">{lang === "en" ? "CHOOSE YOUR SERVICE" : "CHOISIR VOTRE SERVICE"}</p>
-        <h2>{lang === "en" ? "Which service is right for your project?" : "Quel service choisir pour votre projet ?"}</h2>
-        <p>{lang === "en" ? "Start with what you want visitors to do: discover your business, order a product or find an answer before contacting you." : "Partez de l’action attendue de vos visiteurs : découvrir votre entreprise, commander un produit ou trouver une réponse avant de vous contacter."}</p>
+  const isEnglish = lang === "en"
+  return (
+    <section className="nm-guide section" aria-labelledby={`service-guide-title-${lang}`}>
+      <div className="container">
+        <div className="nm-section-heading">
+          <span className="nm-index" aria-hidden="true">03</span>
+          <p className="nm-kicker">{isEnglish ? "CHOOSE YOUR SERVICE" : "CHOISIR VOTRE SERVICE"}</p>
+          <h2 id={`service-guide-title-${lang}`}>{isEnglish ? "Which service is right for your project?" : "Quel service choisir pour votre projet ?"}</h2>
+          <p>{typo(isEnglish ? "Start with what you want visitors to do: discover your business, order a product or find an answer before contacting you." : "Partez de l’action attendue de vos visiteurs : découvrir votre entreprise, commander un produit ou trouver une réponse avant de vous contacter.")}</p>
+        </div>
+        <div className="nm-guide__grid">
+          {guides[lang].map(([slug, title, description, label], index) => (
+            <article key={slug} className="nm-guide__card">
+              <span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+              <h3>{title}</h3>
+              <p>{typo(description)}</p>
+              <Link href={`/${lang}/services/${slug}`}>
+                {label}<ArrowUpRight aria-hidden="true" />
+              </Link>
+            </article>
+          ))}
+        </div>
+        <p className="nm-guide__note">
+          {isEnglish ? "To prepare a clear request, tell us about your business, target audience, required languages and the URL of your existing website, if you have one. Add the essential features, your approximate budget and preferred timeline so we can discuss priorities." : "Pour préparer votre demande, indiquez votre activité, votre public, les langues souhaitées et l’adresse de votre site existant. Ajoutez les fonctionnalités indispensables, votre budget indicatif et le calendrier envisagé pour discuter des priorités."}{" "}
+          <Link href={`/${lang}/devis`}>{isEnglish ? "Request a quote" : "Demander un devis"}</Link>
+        </p>
       </div>
-      <div className="grid gap-8 md:grid-cols-3">
-        {guides[lang].map(([slug, title, description, label]) => <article key={slug} className="space-y-4">
-          <h3 className="text-xl font-semibold">{title}</h3>
-          <p className="leading-relaxed text-[var(--text-muted)]">{description}</p>
-          <Link href={`/${lang}/services/${slug}`} className="underline underline-offset-4">{label}</Link>
-        </article>)}
-      </div>
-      <p className="mt-8 max-w-3xl leading-relaxed">{lang === "en" ? "To prepare a clear request, tell us about your business, target audience, required languages and the URL of your existing website, if you have one. Add the essential features, your approximate budget and preferred timeline so we can discuss priorities." : "Pour préparer votre demande, indiquez votre activité, votre public, les langues souhaitées et l’adresse de votre site existant. Ajoutez les fonctionnalités indispensables, votre budget indicatif et le calendrier envisagé pour discuter des priorités."} {" "}<Link href={`/${lang}/devis`} className="underline underline-offset-4">{lang === "en" ? "Request a quote" : "Demander un devis"}</Link></p>
-    </div>
-  </section>
+    </section>
+  )
 }

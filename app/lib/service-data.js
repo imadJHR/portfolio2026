@@ -40,11 +40,6 @@ export const serviceCatalog = [
           "Pour une refonte, nous examinons les pages, les contenus, les URLs et les liens existants avant de définir la nouvelle architecture. Les redirections, canonicals, métadonnées et contrôles d’indexation sont préparés avant la mise en ligne afin de réduire les pertes évitables, sans promettre le maintien d’un classement.",
         ],
       },
-      portfolioProof: {
-        title: "Des sites conçus autour d’un usage concret",
-        text: "FadlloCar présente une flotte de véhicules et facilite les demandes de réservation par téléphone ou WhatsApp. Café Bianca organise la présentation de l’établissement, de sa carte et de la réservation. Ces projets montrent comment le contenu, l’interface et les points de contact s’adaptent au parcours attendu.",
-        linkLabel: "Voir les projets web",
-      },
       benefits: [
         { title: "Offre plus lisible", text: "Une architecture et des contenus organisés pour expliquer vos services, traiter les questions utiles et guider vers la prochaine action." },
         { title: "Expérience responsive", text: "Des interfaces conçues et contrôlées pour rester lisibles, rapides et utilisables sur mobile comme sur ordinateur." },
@@ -295,11 +290,6 @@ export const serviceCatalog = [
         "Pour une petite entreprise, le périmètre de départ peut se concentrer sur un catalogue limité, des fiches produit complètes et une gestion claire des commandes. La recherche avancée, les promotions ou les connexions à vos outils internes se décident selon vos besoins. L’objectif est de choisir les fonctionnalités que vous pourrez réellement exploiter au quotidien.",
         "La création de votre boutique commence par des décisions concrètes : qui met à jour le stock, quelles zones sont livrées, comment les frais sont calculés et comment les commandes sont confirmées. Nous définissons avec vous le catalogue, le paiement, la livraison et l’administration avant de choisir la solution technique.",
       ],
-      portfolioProof: {
-        title: "Des parcours e-commerce construits autour du catalogue et de la commande",
-        text: "Pour Nature’s Dates, nous avons conçu une plateforme avec catalogue, pages produits, recettes et parcours distincts pour les particuliers et les professionnels. Pour Atelier Lamiaa, le catalogue détaillé et le panier facilitent la préparation des commandes.",
-        linkLabel: "Voir les projets e-commerce",
-      },
       benefits: [
         { title: "Achat sans friction", text: "Recherche, catégories, fiches produit, panier et commande hiérarchisés pour le mobile." },
         { title: "Gestion adaptée", text: "Catalogue, stock, commandes et contenus organisés selon le fonctionnement de votre équipe." },
@@ -343,11 +333,6 @@ export const serviceCatalog = [
         "For a small business, the initial scope can focus on a limited catalogue, complete product pages and clear order management. Advanced search, promotions or connections to your internal tools are decided according to your needs. The goal is to choose functionality you can genuinely use every day.",
         "Creating your shop starts with concrete decisions: who updates stock, which areas you deliver to, how delivery charges are calculated and how orders are confirmed. Together, we define the catalogue, payment, delivery and administration before choosing the technical solution.",
       ],
-      portfolioProof: {
-        title: "E-commerce journeys built around catalogues and ordering",
-        text: "For Nature’s Dates, we designed a platform with a catalogue, product pages, recipes and distinct journeys for individual and business customers. For Atelier Lamiaa, a detailed catalogue and basket make it easier to prepare orders.",
-        linkLabel: "View e-commerce projects",
-      },
       benefits: [
         { title: "Frictionless purchasing", text: "Search, categories, product pages, basket and checkout prioritised for mobile." },
         { title: "Operations that fit", text: "Catalogue, stock, orders and content organised around how your team works." },

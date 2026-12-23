@@ -2,18 +2,21 @@ export const SITE_URL = "https://www.nemsimedia.ma"
 export const SITE_NAME = "Nemsi Media"
 export const OG_IMAGE = `${SITE_URL}/api/og`
 export const PHONE = "+212 6 45 28 82 16"
+export const PHONE_ALT = "+212 709-120-432"
+export const PHONE_ALT_TEL = "+212709120432"
 export const EMAIL = "contact@nemsimedia.ma"
 export const WHATSAPP = "+212645288216"
 
 export const descriptions = {
-  fr: "Agence web à Casablanca : sites rapides, SEO et e-commerce au Maroc. Devis clair et projets conçus pour convertir vos visiteurs en clients.",
-  en: "Web agency in Casablanca: fast websites, SEO and e-commerce in Morocco. Clear quotes and projects designed to turn visitors into customers.",
+  fr: "Nemsi Media, agence web à Casablanca : sites rapides, SEO et e-commerce au Maroc. Devis clair et projets conçus pour convertir vos visiteurs en clients.",
+  en: "Nemsi Media is a web agency in Casablanca: fast websites, SEO and e-commerce in Morocco. Clear quotes and projects designed to turn visitors into customers.",
 }
 export const brandAliases = [
   "Nemsi Media",
   "Nemsi Media Maroc",
-  "Nemsi media Casablanca",
+  "Nemsi Media Casablanca",
   "NemsiMedia",
+  "NemsiMedia.ma",
   "nemsimedia",
   "nemsimedia.ma",
 ]
@@ -38,9 +41,11 @@ export const organizationSchema = {
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   alternateName: brandAliases,
+  slogan: "Des idées qui prennent forme.",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo/nemsi-media-mark-2026.svg`,
+  logo: `${SITE_URL}/logo/plein-jour/Vertical-Couleur.svg`,
   description: descriptions.fr,
+  disambiguatingDescription: "Studio digital indépendant basé à Casablanca, Maroc. Site officiel : nemsimedia.ma.",
   email: EMAIL,
   telephone: PHONE,
   address: {
@@ -70,7 +75,10 @@ export const organizationSchema = {
     "Création de sites web",
     "Référencement naturel",
     "E-commerce",
+    "Direction artistique",
+    "Identité visuelle",
     "UI/UX design",
+    "Applications web",
     "Marketing digital",
   ],
 }
@@ -92,6 +100,9 @@ export function localizedOrganizationSchema(lang) {
     ...organizationSchema,
     "@id": `${SITE_URL}/#organization`,
     description: descriptions[lang],
+    disambiguatingDescription: lang === "en"
+      ? "Independent digital studio based in Casablanca, Morocco. Official website: nemsimedia.ma."
+      : organizationSchema.disambiguatingDescription,
     inLanguage: lang === "en" ? "en" : "fr-MA",
   }
 }

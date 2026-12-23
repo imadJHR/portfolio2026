@@ -16,7 +16,7 @@ export function PricingPage({ lang }) {
   return (
     <div>
       <Navbar lang={lang} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <section id="home" className="nm-service-hero">
           <div className="container">
             <nav>
@@ -87,11 +87,12 @@ export function PricingPage({ lang }) {
               <h2>{sections.offers.title}</h2>
               <p>{sections.offers.intro}</p>
             </div>
-            <div className="overflow-x-auto rounded-xl border border-[var(--border)]">
+            <div className="overflow-x-auto border-x border-b border-[var(--border)]" tabIndex={0} role="region" aria-label={sections.offers.title}>
               <table className="w-full min-w-[860px] text-left text-sm">
+                <caption className="sr-only">{sections.offers.title}</caption>
                 <thead className="bg-[var(--bg-surface)]">
                   <tr>
-                    {sections.offers.columns.map((column) => <th key={column} className="px-4 py-3 font-semibold">{column}</th>)}
+                    {sections.offers.columns.map((column) => <th key={column} scope="col" className="px-4 py-3 font-semibold">{column}</th>)}
                   </tr>
                 </thead>
                 <tbody>
@@ -100,7 +101,7 @@ export function PricingPage({ lang }) {
                       {row.map((cell, cellIndex) => (
                         <td key={`${row[0]}-${cellIndex}`} className="px-4 py-3 align-top text-[var(--text-secondary)]">
                           {cellIndex === 0 ? <strong className="font-semibold text-[var(--text)]">{cell}</strong> : null}
-                          {cellIndex === 1 ? <strong className="font-semibold text-[var(--brand)]">{cell}</strong> : null}
+                          {cellIndex === 1 ? <strong className="whitespace-nowrap font-semibold text-[var(--brand)]">{cell}</strong> : null}
                           {cellIndex > 1 ? cell : null}
                         </td>
                       ))}

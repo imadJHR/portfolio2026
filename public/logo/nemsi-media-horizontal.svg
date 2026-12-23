@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="138" viewBox="0 0 408 138" fill="#3F0164">
+  <title>Nemsi Media</title>
+  <g id="embleme" transform="scale(.54)">
+    <g id="fleches" fill="#5F22C9">
+      <path d="M43 55 51 13 60 22Q72 10 90 10H164Q187 10 199 31L243 107Q255 128 243 149L232 168 221 150 228 138Q234 128 228 118L184 41Q177 29 163 29H90Q80 29 74 36L83 45Z"/>
+      <path transform="rotate(180 128 128)" d="M43 55 51 13 60 22Q72 10 90 10H164Q187 10 199 31L243 107Q255 128 243 149L232 168 221 150 228 138Q234 128 228 118L184 41Q177 29 163 29H90Q80 29 74 36L83 45Z"/>
+    </g>
+    <g id="accents" fill="#9267E8">
+      <path d="M215 159 226 177 217 193 206 175Z"/>
+      <path transform="rotate(180 128 128)" d="M215 159 226 177 217 193 206 175Z"/>
+    </g>
+    <g id="montants">
+      <path d="M72 184V92C72 80 80 72 92 72H99L115 100C105 102 100 109 100 120V184Z"/>
+      <path transform="rotate(180 128 128)" d="M72 184V92C72 80 80 72 92 72H99L115 100C105 102 100 109 100 120V184Z"/>
+    </g>
+    <g id="plis" fill="#7645DB">
+      <path d="M108 72 155 128C155 139 148 146 137 147Z"/>
+      <path transform="rotate(180 128 128)" d="M108 72 155 128C155 139 148 146 137 147Z"/>
+    </g>
+  </g>
+  <g id="nom" transform="translate(164 18)">
+    <g id="nemsi">
+      <path id="n" d="M0 54V0H11L36 31V0H49V54H38L13 23V54Z"/>
+      <path id="e" d="M60 0H101V11H60ZM60 21.5H95V32.5H60ZM60 43H101V54H60Z"/>
+      <path id="m" d="M111 54V0H123L140 27 157 0H169V54H156V23L141 46H139L124 23V54Z"/>
+      <path id="s" d="M220 5 214 15C210 12 205 10 199 10 194 10 191 12 191 15 191 23 221 18 221 37 221 48 213 55 199 55 190 55 181 52 175 47L182 37C187 41 193 44 200 44 205 44 208 42 208 39 208 30 178 36 178 16 178 6 186 -1 199 -1 207 -1 215 1 220 5Z"/>
+      <path id="i" d="M230 0H243V54H230Z"/>
+    </g>
+    <g id="media" transform="scale(1.05 1)">
+      <path id="m-media" d="M0 102V72H5L17 91 29 72H34V102H29V81L17.5 99H16.5L5 81V102Z"/>
+      <path id="e-media" d="M60 72H83V76.5H65V85H81V89.5H65V97.5H83V102H60Z"/>
+      <path id="d" fill-rule="evenodd" d="M110 72H122C132 72 138 78 138 87S132 102 122 102H110ZM115 76.5V97.5H122C129 97.5 133 93.5 133 87S129 76.5 122 76.5Z"/>
+      <path id="i-media" d="M166 72H171V102H166Z"/>
+      <path id="a" fill-rule="evenodd" d="M199 102 213 72H218L232 102H226.5L223.5 95H207.5L204.5 102ZM209.5 90.5H221.5L215.5 77Z"/>
+    </g>
+  </g>
+</svg>

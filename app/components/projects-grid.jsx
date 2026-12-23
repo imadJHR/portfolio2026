@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { ArrowUpRight } from "lucide-react"
+import { typo } from "../lib/typography"
 
 export function ProjectsGrid({ lang, projects, headingLevel = "h3" }) {
   const Heading = headingLevel
@@ -24,8 +25,8 @@ export function ProjectsGrid({ lang, projects, headingLevel = "h3" }) {
               <span>{String(index + 1).padStart(2, "0")} / {project.category}</span>
               <ArrowUpRight aria-hidden="true" />
             </div>
-            <Heading>{title}</Heading>
-            {challenge && <p>{challenge}</p>}
+            <Heading>{typo(title)}</Heading>
+            {challenge && <p>{typo(challenge)}</p>}
           </>
         )
 

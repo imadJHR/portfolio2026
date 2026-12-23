@@ -6,7 +6,7 @@ export const publicitePayante = {
     name: "Publicité payante",
     metaTitle: "Agence de publicité en ligne à Casablanca | Google & Meta Ads",
     metaTitleAbsolute: true,
-    metaDescription: "Agence de publicité en ligne à Casablanca : gestion de campagnes Google Ads, Meta Ads et TikTok Ads, suivi des données et reporting pour les entreprises au Maroc.",
+    metaDescription: "Agence de publicité en ligne à Casablanca : campagnes Google Ads, Meta Ads et TikTok Ads, suivi des données et reporting pour les entreprises au Maroc.",
     eyebrow: "Publicité en ligne · Casablanca & Maroc",
     title: "Agence de publicité en ligne à Casablanca",
     highlight: "Des campagnes cadrées, suivies et ajustées autour d’un objectif défini.",
