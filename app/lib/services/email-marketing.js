@@ -4,9 +4,8 @@ export const emailMarketing = {
   related: ["ecommerce-maroc", "landing-page-maroc", "backend-api"],
   fr: {
     name: "Email marketing",
-    metaTitle: "Agence email marketing à Casablanca | Campagnes & newsletters",
-    metaTitleAbsolute: true,
-    metaDescription: "Agence email marketing à Casablanca : stratégie, contenus et coordination de campagnes email et newsletters pour les entreprises au Maroc.",
+    metaTitle: "Agence d’email marketing à Casablanca",
+    metaDescription: "Créez une newsletter pour vos clients au Maroc. Notre équipe à Casablanca prépare les sujets, rédige les e-mails et organise le calendrier des envois.",
     eyebrow: "Email marketing · Casablanca & Maroc",
     title: "Agence email marketing à Casablanca",
     highlight: "Des campagnes email et newsletters préparées avec méthode.",
@@ -41,9 +40,8 @@ export const emailMarketing = {
   },
   en: {
     name: "Email marketing",
-    metaTitle: "Email marketing agency in Casablanca, Morocco",
-    metaTitleAbsolute: true,
-    metaDescription: "Email marketing agency in Casablanca: strategy, content and campaign coordination for email campaigns and newsletters across Morocco.",
+    metaTitle: "Email marketing agency in Casablanca",
+    metaDescription: "Plan a newsletter for your existing customers. Our team in Casablanca helps you choose topics, write emails and set a publishing schedule.",
     eyebrow: "Email marketing · Casablanca & Morocco",
     title: "Email Marketing Agency in Casablanca",
     highlight: "Email campaigns and newsletters prepared with a clear method.",

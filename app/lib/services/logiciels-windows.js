@@ -5,8 +5,8 @@ export const logicielsWindows = {
   related: ["application-web-sur-mesure", "backend-api", "ui-ux-identite-visuelle"],
   fr: {
     name: "Logiciels Windows sur mesure",
-    metaTitle: "Création de logiciels Windows sur mesure au Maroc",
-    metaDescription: "Développement de logiciels Windows à Casablanca et au Maroc : gestion de stock, facturation, CRM et outils métier adaptés à votre entreprise.",
+    metaTitle: "Logiciels Windows sur mesure au Maroc",
+    metaDescription: "Gérez vos stocks, vos factures ou vos clients avec un logiciel Windows adapté à votre activité. Présentez vos besoins à notre équipe à Casablanca.",
     title: "Création de logiciels Windows sur mesure au Maroc",
     highlight: "Un outil de bureau pensé pour votre métier, vos équipes et vos données.",
     description: "Nemsi Media conçoit des logiciels Windows pour les entreprises à Casablanca et au Maroc : gestion commerciale, stock, facturation, CRM, caisse et automatisation. Le périmètre est défini avec vous selon les postes, les utilisateurs et les équipements concernés.",
@@ -38,8 +38,8 @@ export const logicielsWindows = {
   },
   en: {
     name: "Custom Windows software",
-    metaTitle: "Custom Windows software development in Morocco",
-    metaDescription: "Custom Windows software development in Casablanca and Morocco: inventory, invoicing, CRM and business tools tailored to your operations.",
+    metaTitle: "Custom Windows software in Morocco",
+    metaDescription: "Manage stock, invoicing and customer records with a Windows application designed for your business. Discuss your workflow with our Casablanca team.",
     title: "Custom Windows software development in Morocco",
     highlight: "Desktop software designed around your operations, teams and data.",
     description: "Nemsi Media builds Windows software for businesses in Casablanca and across Morocco: inventory, invoicing, CRM, point of sale and workflow automation. Scope is agreed around your workstations, users and equipment.",

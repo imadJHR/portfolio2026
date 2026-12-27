@@ -4,9 +4,8 @@ export const photoVideo = {
   related: ["social-media-maroc", "publicite-payante-maroc", "marketing-influence-maroc"],
   fr: {
     name: "Production photo & vidéo",
-    metaTitle: "Production vidéo à Casablanca | Photo & contenu visuel",
-    metaTitleAbsolute: true,
-    metaDescription: "Production vidéo à Casablanca : cadrage et coordination de contenus photo et vidéo pour les entreprises au Maroc.",
+    metaTitle: "Production photo et vidéo à Casablanca",
+    metaDescription: "Préparez les photos et vidéos de votre site ou de vos réseaux sociaux. Notre studio à Casablanca coordonne le brief, les formats et la livraison.",
     eyebrow: "Production vidéo · Casablanca & Maroc",
     title: "Production vidéo à Casablanca",
     highlight: "Des contenus photo et vidéo organisés autour d’un périmètre approuvé.",
@@ -38,9 +37,8 @@ export const photoVideo = {
   },
   en: {
     name: "Photo & video production",
-    metaTitle: "Video Production Company in Casablanca | Photo & Visual Content",
-    metaTitleAbsolute: true,
-    metaDescription: "Video production company in Casablanca: scoping and coordination of photo and video content for businesses across Morocco.",
+    metaTitle: "Photo and video production in Casablanca",
+    metaDescription: "Plan photo and video content for your website and social channels. Our Casablanca studio coordinates the brief, formats, review and delivery.",
     eyebrow: "Video production · Casablanca & Morocco",
     title: "Video Production Company in Casablanca",
     highlight: "Photo and video content organised around an approved scope.",

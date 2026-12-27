@@ -7,9 +7,14 @@ export const PHONE_ALT_TEL = "+212709120432"
 export const EMAIL = "contact@nemsimedia.ma"
 export const WHATSAPP = "+212645288216"
 
+export const homeTitles = {
+  fr: "Nemsi Media | Agence web et SEO à Casablanca",
+  en: "Nemsi Media | Web design and SEO agency in Casablanca",
+}
+
 export const descriptions = {
-  fr: "Nemsi Media, agence web à Casablanca : sites rapides, SEO et e-commerce au Maroc. Devis clair et projets conçus pour convertir vos visiteurs en clients.",
-  en: "Nemsi Media is a web agency in Casablanca: fast websites, SEO and e-commerce in Morocco. Clear quotes and projects designed to turn visitors into customers.",
+  fr: "Notre agence crée des sites vitrines et des boutiques en ligne pour les entreprises au Maroc. Décrivez votre projet et recevez une réponse sous 24 h.",
+  en: "We build business websites and online stores for companies across Morocco. Tell our Casablanca team about your project and get a reply within 24 hours.",
 }
 export const brandAliases = [
   "Nemsi Media",

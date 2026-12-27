@@ -4,9 +4,8 @@ export const socialMedia = {
   related: ["design-graphique-maroc", "publicite-payante-maroc", "production-photo-video-maroc"],
   fr: {
     name: "Réseaux sociaux",
-    metaTitle: "Gestion des réseaux sociaux à Casablanca | Community management",
-    metaTitleAbsolute: true,
-    metaDescription: "Gestion des réseaux sociaux à Casablanca : stratégie éditoriale, calendrier, publication, community management et reporting pour les entreprises au Maroc.",
+    metaTitle: "Gestion des réseaux sociaux à Casablanca",
+    metaDescription: "De la préparation du calendrier à la publication, notre équipe anime vos réseaux sociaux et suit les réactions de votre communauté au Maroc.",
     eyebrow: "Gestion des réseaux sociaux · Casablanca & Maroc",
     title: "Gestion des réseaux sociaux à Casablanca",
     highlight: "Une gestion structurée de vos canaux sociaux au fil des publications.",
@@ -41,9 +40,8 @@ export const socialMedia = {
   },
   en: {
     name: "Social media",
-    metaTitle: "Social Media Management in Casablanca | Community Management",
-    metaTitleAbsolute: true,
-    metaDescription: "Social media management in Casablanca: editorial strategy, planning, publishing, community management and reporting for businesses across Morocco.",
+    metaTitle: "Social media management in Casablanca",
+    metaDescription: "Give your social channels a consistent voice. Our team in Casablanca plans posts, manages your community and reports on audience engagement.",
     eyebrow: "Social media management · Casablanca & Morocco",
     title: "Social Media Management in Casablanca",
     highlight: "Structured management of your social channels across each publication.",

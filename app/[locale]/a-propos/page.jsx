@@ -5,8 +5,8 @@ import { OG_IMAGE, SITE_NAME, SITE_URL } from "../../lib/seo"
 const publicLocales = ["fr", "en"]
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 const copy = {
-  fr: { title: "Nemsi Media — Studio digital à Casablanca", description: "Découvrez Nemsi Media, studio digital indépendant à Casablanca spécialisé en stratégie, design et développement web." },
-  en: { title: "Nemsi Media — Digital studio in Casablanca", description: "Discover Nemsi Media, an independent digital studio in Casablanca specialising in strategy, design and web development." },
+  fr: { title: "Nemsi Media | Studio digital indépendant à Casablanca", description: "Découvrez le studio Nemsi Media à Casablanca et notre façon de travailler, du premier échange sur votre marque au design et au développement du site." },
+  en: { title: "Nemsi Media | Independent studio in Casablanca", description: "Meet the Casablanca studio behind Nemsi Media. See how we bring brand strategy, interface design and web development together on each project." },
 }
 export const dynamicParams = false
 export function generateStaticParams() { return publicLocales.map((locale) => ({ locale })) }

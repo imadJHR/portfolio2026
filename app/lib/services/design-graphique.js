@@ -4,9 +4,8 @@ export const designGraphique = {
   related: ["branding-identite-marque", "social-media-maroc", "production-photo-video-maroc"],
   fr: {
     name: "Design graphique",
-    metaTitle: "Design graphique à Casablanca | Visuels & supports",
-    metaTitleAbsolute: true,
-    metaDescription: "Design graphique à Casablanca : visuels réseaux sociaux, flyers, affiches, bannières web et supports de présentation pour les entreprises au Maroc.",
+    metaTitle: "Studio de design graphique à Casablanca",
+    metaDescription: "Déclinez votre identité sur vos réseaux sociaux, affiches, bannières web et présentations. Notre studio à Casablanca adapte chaque visuel à son support.",
     eyebrow: "Design graphique · Casablanca & Maroc",
     title: "Design graphique à Casablanca",
     highlight: "Des supports visuels cohérents pour vos canaux de communication.",
@@ -38,9 +37,8 @@ export const designGraphique = {
   },
   en: {
     name: "Graphic design",
-    metaTitle: "Graphic Design in Casablanca | Visuals & Collateral",
-    metaTitleAbsolute: true,
-    metaDescription: "Graphic design in Casablanca: social media visuals, flyers, posters, web banners and presentation materials for businesses across Morocco.",
+    metaTitle: "Graphic design studio in Casablanca",
+    metaDescription: "Get a consistent look for social posts, web banners, presentations and print. Tell our Casablanca design team which formats your campaign needs.",
     eyebrow: "Graphic design · Casablanca & Morocco",
     title: "Graphic Design in Casablanca",
     highlight: "Consistent visual assets for your communication channels.",

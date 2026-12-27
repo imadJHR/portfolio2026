@@ -1,3 +1,5 @@
+import Image from "next/image"
+import { serviceImage } from "../lib/service-images"
 import Link from "next/link"
 import { ArrowUpRight, Check, ChevronDown } from "lucide-react"
 import Navbar from "./navbar"
@@ -17,7 +19,24 @@ export function ServiceDetailPage({ slug, content, relatedServices, lang }) {
   const message = lang === "en" ? `Hello, I would like to discuss the ${content.name} service.` : `Bonjour, je souhaite discuter du service ${content.name}.`
 
   return <div><Navbar lang={lang} /><main id="main-content" tabIndex={-1}>
-    <section id="home" className="nm-service-hero"><div className="container"><nav><Link href={`/${lang}/services`}>{copy.back}</Link><span>/</span><span>{content.name}</span></nav><div className="nm-service-hero__grid"><div><p className="nm-kicker">{content.name}</p><h1>{typo(content.title)}</h1></div><div><strong>{typo(content.highlight)}</strong><p>{typo(content.description)}</p><WhatsAppCta className="nm-button nm-button--primary" message={message} source="service_hero" language={lang}>{copy.project}<ArrowUpRight /></WhatsAppCta></div></div></div></section>
+    <section id="home" className="nm-service-hero">
+      <div className="container">
+        <nav aria-label={lang === "en" ? "Breadcrumb" : "Fil d’Ariane"}>
+          <Link href={`/${lang}/services`}>{copy.back}</Link><span aria-hidden="true">/</span><span>{content.name}</span>
+        </nav>
+        <div className="nm-service-hero__grid">
+          <div>
+            <h1>{typo(content.title)}</h1>
+            <strong>{typo(content.highlight)}</strong>
+            <p>{typo(content.description)}</p>
+            <WhatsAppCta className="nm-button nm-button--primary" message={message} source="service_hero" language={lang}>
+              {copy.project}<ArrowUpRight aria-hidden="true" />
+            </WhatsAppCta>
+          </div>
+          <Image {...serviceImage(slug)} alt="" priority sizes="(max-width: 900px) 92vw, (max-width: 1500px) 36vw, 540px" />
+        </div>
+      </div>
+    </section>
     <section className="nm-service-intro section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">01</span><p className="nm-kicker">{copy.intro}</p><h2>{typo(content.introTitle)}</h2></div><div className="nm-service-intro__grid"><div>{content.intro.map((paragraph) => <p key={paragraph}>{typo(paragraph)}</p>)}</div><aside><p className="nm-kicker">{copy.audience}</p>{content.audiences.map((audience) => <span key={audience}><Check aria-hidden="true" />{audience}</span>)}</aside></div></div></section>
     <section className="nm-service-block section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">02</span><p className="nm-kicker">{copy.impact}</p><h2>{copy.impactTitle}</h2></div><div className="nm-service-benefits">{content.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{typo(benefit.title)}</h3><p>{typo(benefit.text)}</p></article>)}</div></div></section>
     {content.showcase ? <section className="nm-service-showcase section"><div className="container"><div className="nm-section-heading"><span className="nm-index">{String(indexes.showcase).padStart(2, "0")}</span><p className="nm-kicker">{copy.showcase}</p><h2>{content.showcase.title}</h2></div><div className="nm-service-showcase__grid">{content.showcase.text.map((paragraph) => <p key={paragraph.slice(0, 24)}>{paragraph}</p>)}</div></div></section> : null}

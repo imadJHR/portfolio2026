@@ -8,8 +8,8 @@ import { LogoMark } from "./logo/logo-mark"
 import { navServices } from "../lib/service-nav"
 
 const navigation = {
-  fr: [{ label: "Accueil", href: "/fr" }, { label: "Expertises", href: "/fr#services" }, { label: "Studio", href: "/fr/a-propos" }, { label: "Insights", href: "/fr/insights" }],
-  en: [{ label: "Home", href: "/en" }, { label: "Expertise", href: "/en#services" }, { label: "Studio", href: "/en/a-propos" }, { label: "Insights", href: "/en/insights" }],
+  fr: [{ label: "Accueil", href: "/fr" }, { label: "Solutions", href: "/fr#solutions" }, { label: "Studio", href: "/fr/a-propos" }, { label: "Insights", href: "/fr/insights" }],
+  en: [{ label: "Home", href: "/en" }, { label: "Solutions", href: "/en#solutions" }, { label: "Studio", href: "/en/a-propos" }, { label: "Insights", href: "/en/insights" }],
 }
 
 function localePath(pathname, locale) {
@@ -58,20 +58,29 @@ export default function Navbar({ lang, availableLocales = ["fr", "en"] }) {
     if (!servicesOpen && !isOpen) return
     const onKeyDown = (event) => {
       if (event.key !== "Escape") return
-      if (servicesOpen) setServicesOpen(false)
-      else setIsOpen(false)
-    }
-    const onPointerDown = (event) => {
-      if (!headerRef.current?.contains(event.target)) {
+      if (servicesOpen) {
         setServicesOpen(false)
+        headerRef.current?.querySelector(isOpen ? ".nm-mobile-group__btn" : ".nm-nav__trigger")?.focus()
+      } else {
         setIsOpen(false)
+        headerRef.current?.querySelector(".nm-menu-button")?.focus()
+      }
+    }
+    const closeOutside = (event) => {
+      if (!isOpen && !event.target.closest?.(".nm-mega, .nm-nav__trigger")) {
+        setServicesOpen(false)
+      } else if (!headerRef.current?.contains(event.target)) {
+        setIsOpen(false)
+        setServicesOpen(false)
       }
     }
     window.addEventListener("keydown", onKeyDown)
-    document.addEventListener("pointerdown", onPointerDown)
+    document.addEventListener("focusin", closeOutside)
+    document.addEventListener("pointerdown", closeOutside)
     return () => {
       window.removeEventListener("keydown", onKeyDown)
-      document.removeEventListener("pointerdown", onPointerDown)
+      document.removeEventListener("focusin", closeOutside)
+      document.removeEventListener("pointerdown", closeOutside)
     }
   }, [servicesOpen, isOpen])
 
@@ -91,7 +100,7 @@ export default function Navbar({ lang, availableLocales = ["fr", "en"] }) {
   return (
     <header className="nm-header" id="top" ref={headerRef}>
       <a href="#main-content" className="nm-skip">{copy.skip}</a>
-      <div className="container nm-nav">
+      <div className="container nm-nav" data-nosnippet="">
         <Link href={`/${locale}`} className="nm-brand" aria-label="Nemsi Media" onClick={closeMobile}>
           <LogoMark />
         </Link>
@@ -107,6 +116,33 @@ export default function Navbar({ lang, availableLocales = ["fr", "en"] }) {
             <span>{copy.services}</span>
             <ChevronDown aria-hidden="true" className="nm-nav__chevron" data-open={servicesOpen ? "" : undefined} />
           </button>
+          <div id="services-menu" className="nm-mega" data-open={servicesOpen ? "" : undefined} hidden={!servicesOpen}>
+            <div className="container nm-mega__inner">
+              <div className="nm-mega__head">
+                <Link className="nm-mega__hub" href={`/${locale}/services`} onClick={() => setServicesOpen(false)}>{copy.allServices}<ArrowUpRight aria-hidden="true" /></Link>
+              </div>
+              <div className="nm-mega__grid">
+                {clusters.map((cluster) => (
+                  <div key={cluster.id} className="nm-mega__group">
+                    <p className="nm-mega__label">{cluster.label}</p>
+                    <ul className="nm-mega__list">
+                      {cluster.items.map((item) => (
+                        <li key={item.slug}>
+                          <Link
+                            href={`/${locale}/services/${item.slug}`}
+                            aria-current={pathname === `/${locale}/services/${item.slug}` ? "page" : undefined}
+                            onClick={() => setServicesOpen(false)}
+                          >
+                            {item.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
           {items.slice(1).map((item) => (
             <Link key={item.href} href={item.href} aria-current={isCurrentPath(pathname, item.href) ? "page" : undefined}>{item.label}</Link>
           ))}
@@ -127,35 +163,7 @@ export default function Navbar({ lang, availableLocales = ["fr", "en"] }) {
         </div>
       </div>
 
-      <div id="services-menu" className="nm-mega" data-open={servicesOpen ? "" : undefined} hidden={!servicesOpen}>
-        <div className="container nm-mega__inner">
-          <div className="nm-mega__head">
-            <Link className="nm-mega__hub" href={`/${locale}/services`} onClick={() => setServicesOpen(false)}>{copy.allServices}<ArrowUpRight aria-hidden="true" /></Link>
-          </div>
-          <div className="nm-mega__grid">
-            {clusters.map((cluster) => (
-              <div key={cluster.id} className="nm-mega__group">
-                <p className="nm-mega__label">{cluster.label}</p>
-                <ul className="nm-mega__list">
-                  {cluster.items.map((item) => (
-                    <li key={item.slug}>
-                      <Link
-                        href={`/${locale}/services/${item.slug}`}
-                        aria-current={pathname === `/${locale}/services/${item.slug}` ? "page" : undefined}
-                        onClick={() => setServicesOpen(false)}
-                      >
-                        {item.name}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      <div id="mobile-navigation" className="nm-mobile-nav" data-open={isOpen ? "" : undefined} hidden={!isOpen}>
+      <div id="mobile-navigation" data-nosnippet="" className="nm-mobile-nav" data-open={isOpen ? "" : undefined} hidden={!isOpen}>
         <nav className="container" aria-label={copy.mobile}>
           <Link href={`/${locale}`} aria-current={isCurrentPath(pathname, `/${locale}`) ? "page" : undefined} onClick={closeMobile}><small>00</small><span>{items[0].label}</span></Link>
           <div className="nm-mobile-group">

@@ -12,6 +12,16 @@ export default function QuoteForm({ lang }) {
   const [prepared, setPrepared] = useState(null)
   const [copyStatus, setCopyStatus] = useState("")
   const viewTracked = useRef(false)
+  const preparedHeading = useRef(null)
+  const nameInput = useRef(null)
+  const editRequested = useRef(false)
+  useEffect(() => {
+    if (prepared) preparedHeading.current?.focus()
+    else if (editRequested.current) {
+      nameInput.current?.focus()
+      editRequested.current = false
+    }
+  }, [prepared])
   useEffect(() => {
     if (!viewTracked.current) {
       viewTracked.current = true
@@ -60,7 +70,9 @@ export default function QuoteForm({ lang }) {
       return
     }
     if (!form.services.length || (hasWindowsSoftware && !form.softwareTypes.length)) {
-      setError(isEnglish ? "Select at least one service and, for Windows software, a software type." : "Sélectionnez au moins un service et, pour un logiciel Windows, un type de logiciel.")
+      const missingService = !form.services.length
+      setError(missingService ? "services" : "software")
+      event.currentTarget.querySelector(missingService ? ".nm-choices input" : "#softwareTypes input")?.focus()
       return
     }
     const data = validateQuote({ ...form, language: lang })
@@ -119,7 +131,7 @@ export default function QuoteForm({ lang }) {
     <div className="nm-quote-prepared">
       <MessageCircle aria-hidden="true" />
       <p className="nm-kicker">{isEnglish ? "REQUEST PREPARED" : "DEMANDE PRÉPARÉE"}</p>
-      <h2>{isEnglish ? "Send your request on WhatsApp." : "Envoyez votre demande sur WhatsApp."}</h2>
+      <h2 ref={preparedHeading} tabIndex={-1}>{isEnglish ? "Send your request on WhatsApp." : "Envoyez votre demande sur WhatsApp."}</h2>
       <p>{prepared.manualCopy
         ? (isEnglish ? "Your request is too long for a reliable prefilled link. Copy the full message, open WhatsApp, paste it and press Send." : "Votre demande est trop longue pour un lien prérempli fiable. Copiez le message complet, ouvrez WhatsApp, collez-le et appuyez sur Envoyer.")
         : (isEnglish ? "WhatsApp opens with your request prefilled. Check the message and press Send in WhatsApp to send it to our team." : "WhatsApp s’ouvre avec votre demande préremplie. Vérifiez le message puis appuyez sur Envoyer dans WhatsApp pour nous le transmettre.")}</p>
@@ -132,7 +144,7 @@ export default function QuoteForm({ lang }) {
         <button type="button" className="nm-button nm-button--text" onClick={copyPreparedQuote}>{isEnglish ? "Copy message" : "Copier le message"}</button>
         <p role="status" className="nm-quote-prepared__status">{copyStatus}</p>
       </div>
-      <button type="button" className="nm-button nm-button--text" onClick={() => { setPrepared(null); setCopyStatus("") }}>{isEnglish ? "Edit my request" : "Modifier ma demande"}</button>
+      <button type="button" className="nm-button nm-button--text" onClick={() => { editRequested.current = true; setPrepared(null); setCopyStatus("") }}>{isEnglish ? "Edit my request" : "Modifier ma demande"}</button>
     </div>
   )
 
@@ -148,7 +160,7 @@ export default function QuoteForm({ lang }) {
         <div className="nm-quote__grid">
           <div className="nm-field">
             <label className="nm-field__label" htmlFor="quote-name">{isEnglish ? "Full name" : "Nom complet"} <em aria-hidden="true">*</em></label>
-            <input required id="quote-name" name="name" autoComplete="name" minLength={2} maxLength={120} value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} placeholder={isEnglish ? "Your full name" : "Votre nom complet"} />
+            <input ref={nameInput} required id="quote-name" name="name" autoComplete="name" minLength={2} maxLength={120} value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} placeholder={isEnglish ? "Your full name" : "Votre nom complet"} />
           </div>
           <div className="nm-field">
             <label className="nm-field__label" htmlFor="quote-phone">{isEnglish ? "Phone" : "Téléphone"} <em aria-hidden="true">*</em></label>
@@ -163,6 +175,7 @@ export default function QuoteForm({ lang }) {
 
       <fieldset className="nm-quote__section">
         <legend className="nm-quote__legend"><span aria-hidden="true">02</span>{isEnglish ? "Required services" : "Services souhaités"} <em aria-hidden="true">*</em></legend>
+        {error === "services" && <p role="alert" className="nm-quote__error"><AlertCircle aria-hidden="true" />{isEnglish ? "Select at least one service." : "Sélectionnez au moins un service."}</p>}
         <div className="nm-choices">
           {localizedServices.map((s) => (
             <label key={s.value} className="nm-choice">
@@ -181,8 +194,9 @@ export default function QuoteForm({ lang }) {
               <Link href={`/${isEnglish ? "en" : "fr"}/services/creation-logiciel-windows-maroc`}>{isEnglish ? "Explore our Windows software development service" : "Découvrir notre service de création de logiciels Windows"}<ArrowUpRight aria-hidden="true" /></Link>
             </div>
             {windowsGroups.map((group) => (
-              <fieldset className="nm-quote__group" key={group.key}>
+              <fieldset className="nm-quote__group" id={group.key} key={group.key}>
                 <legend>{group[isEnglish ? "en" : "fr"]}{group.key === "softwareTypes" ? <em aria-hidden="true"> *</em> : null}</legend>
+                {group.key === "softwareTypes" && error === "software" && <p role="alert" className="nm-quote__error"><AlertCircle aria-hidden="true" />{isEnglish ? "Select a Windows software type." : "Choisissez un type de logiciel Windows."}</p>}
                 <div className="nm-choices">
                   {group.options.map((option) => (
                     <label className="nm-choice" key={option.value}>
@@ -215,7 +229,7 @@ export default function QuoteForm({ lang }) {
 
       <div className="nm-quote__stack">
         <p id="quote-privacy" className="nm-quote__legal">{isEnglish ? "Your details are included in a WhatsApp message to our business number. You must confirm the message in WhatsApp to send your request." : "Vos informations sont intégrées à un message WhatsApp vers notre numéro professionnel. Vous devez confirmer l’envoi dans WhatsApp pour transmettre votre demande."}</p>
-        {error && <p role="alert" className="nm-quote__error"><AlertCircle aria-hidden="true" />{error}</p>}
+        {error && error !== "services" && error !== "software" && <p role="alert" className="nm-quote__error"><AlertCircle aria-hidden="true" />{error}</p>}
         <button type="submit" className="nm-button nm-button--primary nm-quote__submit">
           <MessageCircle aria-hidden="true" className="h-4 w-4" />
           <span>{isEnglish ? "Send via WhatsApp" : "Envoyer via WhatsApp"}</span>

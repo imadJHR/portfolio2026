@@ -1,11 +1,11 @@
-import { OG_IMAGE, SITE_URL } from "./seo"
+import { OG_IMAGE, SITE_NAME, SITE_URL } from "./seo"
 
 export function buildServiceMetadata(service, lang) {
   const content = service[lang]
   const canonical = `${SITE_URL}/${lang}/services/${service.slug}`
 
   return {
-    title: content.metaTitleAbsolute ? { absolute: content.metaTitle } : content.metaTitle,
+    title: content.metaTitle,
     description: content.metaDescription,
     alternates: {
       canonical,
@@ -17,7 +17,7 @@ export function buildServiceMetadata(service, lang) {
     },
     openGraph: {
       type: "website",
-      title: `${content.metaTitle} | Nemsi Media`,
+      title: `${content.metaTitle} | ${SITE_NAME}`,
       description: content.metaDescription,
       url: canonical,
       locale: lang === "en" ? "en" : "fr_MA",
@@ -26,7 +26,7 @@ export function buildServiceMetadata(service, lang) {
     },
     twitter: {
       card: "summary_large_image",
-      title: `${content.metaTitle} | Nemsi Media`,
+      title: `${content.metaTitle} | ${SITE_NAME}`,
       description: content.metaDescription,
       images: [OG_IMAGE],
     },

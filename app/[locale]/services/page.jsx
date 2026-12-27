@@ -9,8 +9,8 @@ import { OG_IMAGE, SITE_NAME, SITE_URL } from "../../lib/seo"
 const publicLocales = ["fr", "en"]
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 const copy = {
-  fr: { metaTitle: "Agence digitale Casablanca — Expertises web", metaDescription: "Agence digitale à Casablanca : stratégie de marque, sites web, e-commerce, UI/UX, applications, marketing digital et SEO au Maroc.", eyebrow: "EXPERTISES", title: "Une agence digitale à Casablanca, une vision complète.", description: "De la stratégie de marque au site, au SEO et au marketing digital, nous gardons une même vision du début à la fin." },
-  en: { metaTitle: "Digital agency Casablanca — Web expertise", metaDescription: "Digital agency in Casablanca: brand strategy, websites, e-commerce, UI/UX, applications, digital marketing and SEO in Morocco.", eyebrow: "EXPERTISE", title: "A digital agency in Casablanca with a complete vision.", description: "From brand strategy to websites, SEO and digital marketing, we maintain one vision from start to finish." },
+  fr: { metaTitle: "Services de notre agence digitale au Maroc", metaDescription: "Comparez nos services de création web, de marketing et de design à Casablanca. Trouvez la prestation adaptée à votre site, votre campagne ou votre marque.", eyebrow: "EXPERTISES", title: "Une agence digitale à Casablanca, une vision complète.", description: "De la stratégie de marque au site, au SEO et au marketing digital, nous gardons une même vision du début à la fin." },
+  en: { metaTitle: "Digital agency services in Casablanca", metaDescription: "Explore our web development, marketing and branding services in Morocco. Find the right team to build a website, run a campaign or design your logo.", eyebrow: "EXPERTISE", title: "A digital agency in Casablanca with a complete vision.", description: "From brand strategy to websites, SEO and digital marketing, we maintain one vision from start to finish." },
 }
 export const dynamicParams = false
 export function generateStaticParams() { return publicLocales.map((locale) => ({ locale })) }

@@ -1,147 +1,198 @@
 .hero {
-  background: var(--bg);
-  color: var(--text);
-  padding-block: clamp(3rem, 8vw, 7rem) 2rem;
+  padding-top: 5rem;
 }
 
 .stage {
   display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(2rem, 5vw, 5rem);
+  gap: clamp(2rem, 4vw, 4rem);
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+}
+
+.location, .count {
+  font: 500 .76rem/1.45 var(--font-label), monospace;
+  text-transform: uppercase;
+  letter-spacing: .055em;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: clamp(1.8rem, 3vw, 3rem);
+  color: var(--text);
 }
 
 .title {
-  margin: 0;
-  font-size: clamp(3rem, 7vw, 6.25rem);
+  font-size: clamp(3rem, 7.4vw, 6.95rem);
   font-weight: 600;
-  line-height: 0.98;
-  letter-spacing: -0.04em;
+  line-height: .96;
+  letter-spacing: -.065em;
 }
 
-.title span {
-  display: block;
-}
+.title span { display: block; }
+.title span:last-child { color: var(--brand); }
 
 .intro {
-  max-width: 34rem;
-  margin: 2rem 0 0;
-  color: var(--text-secondary);
-  font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
-  line-height: 1.65;
+  max-width: 31rem;
+  margin-top: clamp(1.5rem, 2vw, 2rem);
+  font-size: clamp(1rem, 1.35vw, 1.25rem);
+  line-height: 1.55;
+  text-wrap: pretty;
 }
 
-.intro a {
-  color: var(--brand);
+.intro a, .secondary {
+  color: var(--text);
   text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-  transition: color 0.2s;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: .2em;
 }
 
-.intro a:hover {
-  color: var(--brand-hover);
-  text-decoration-thickness: 2px;
+.intro a:nth-of-type(2) { white-space: nowrap; }
+.actions, .secondary, .caption, .caption div, .caption a {
+  display: flex;
+  align-items: center;
 }
 
 .actions {
-  display: flex;
+  margin-top: clamp(1.6rem, 2.6vw, 2.5rem);
+  gap: .6rem clamp(1rem, 2vw, 2rem);
   flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem 2rem;
-  margin-top: 2.5rem;
-}
-
-.primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-height: 3.5rem;
-  padding: 0 1.75rem;
-  border: 1px solid var(--brand);
-  border-radius: 999px;
-  background: var(--brand);
-  color: #fff;
-  font-weight: 600;
-  transition: background-color 0.2s, border-color 0.2s;
-}
-
-.primary:hover {
-  border-color: var(--brand-hover);
-  background: var(--brand-hover);
-}
-
-.primary svg {
-  width: 1.25rem;
-  height: 1.25rem;
 }
 
 .secondary {
-  padding-block: 0.75rem;
-  color: var(--text);
-  border-bottom: 1px solid var(--border);
-  transition: border-color 0.2s, color 0.2s;
+  min-height: 44px;
+  font-weight: 500;
+  gap: .5rem;
+  font-size: .95rem;
+  text-decoration: none;
 }
 
-.secondary:hover {
-  border-color: var(--text);
-  color: var(--brand);
+.secondary span:nth-child(2) { display: none; }
+@media (max-width: 520px), (min-width: 801px) and (max-width: 1050px) {
+  .secondary span:first-child { display: none; }
+  .secondary span:nth-child(2) { display: inline; }
 }
 
-.hero a:focus-visible {
-  outline: 2px solid var(--brand);
-  outline-offset: 4px;
+.secondary svg { width: 1.1rem; }
+
+.showcase { min-width: 0; }
+.frame {
+  position: relative;
+  aspect-ratio: 1.12;
+  background: var(--bg-alt);
+  overflow: hidden;
+  isolation: isolate;
+  touch-action: pan-y pinch-zoom;
 }
 
-/* La photo est découpée par les trois formes du signe Nemsi */
-.art {
-  --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 100' preserveAspectRatio='none'%3E%3Cpath d='M0 34C0 15 14 0 32 0V68L0 84ZM39 0C57 0 71 15 71 34V84L39 100ZM78 16 110 0V66C110 85 96 100 78 100Z'/%3E%3C/svg%3E");
-  -webkit-mask: var(--mark) center / 100% 100% no-repeat;
-  mask: var(--mark) center / 100% 100% no-repeat;
-}
-
-.art img {
-  display: block;
+.frame img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% center;
+}
+.frame img[data-layer="pending"] { opacity: 0; }
+.frame img[data-layer="current"] { z-index: 1; }
+
+.caption {
+  gap: .5rem;
+  padding-top: .95rem;
 }
 
-.disciplines {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 2.5rem;
-  margin: clamp(3rem, 6vw, 5rem) 0 0;
-  padding: 1.5rem 0 0;
-  border-top: 1px solid var(--border);
-  color: var(--text-muted);
-  list-style: none;
+.caption div { gap: clamp(.65rem, 1.5vw, 1.5rem); margin-right: auto; }
+.count { color: var(--text-muted); font-size: .71rem; white-space: nowrap; }
+.caption a { gap: .35rem; font-size: .95rem; font-weight: 550; letter-spacing: -.025em; min-height: 44px; }
+.caption a svg { width: 1rem; flex: none; color: var(--brand); }
+
+.caption button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color .18s, background .18s, border-color .18s;
+}
+.caption button svg { width: 1.25rem; }
+
+@media (hover: hover) and (pointer: fine) {
+  .intro a:hover, .secondary:hover, .caption a:hover { color: var(--brand); text-decoration-color: currentColor; }
+  .caption button:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
 }
 
 @media (max-width: 1000px) {
-  .hero {
-    padding-top: calc(5rem + 2rem);
-  }
+  .actions :global(.nm-button) { padding-inline: .9rem; }
+  .caption a, .secondary { font-size: .875rem; }
+}
+
+@media (max-width: 800px) {
+  .stage { grid-template-columns: 1fr; gap: 2rem; padding-block: 2rem; }
+  .location { margin-bottom: 1.5rem; font-size: .68rem; }
+  .title { font-size: clamp(2.9rem, 15vw, 5.5rem); }
+  .frame { aspect-ratio: 1.34; }
+  .caption { padding-top: .6rem; }
+  .intro { margin-top: 1.3rem; }
+  .actions { margin-top: 1.35rem; }
 }
 
 @media (max-width: 700px) {
-  .hero {
-    padding-top: calc(4.5rem + 2rem);
+  .hero { padding-top: 4.5rem; }
+}
+
+@media (max-width: 480px) {
+  .actions { justify-content: space-between; gap: .5rem; }
+  .actions :global(.nm-button) { font-size: .85rem; gap: .5rem; min-height: 3.1rem; }
+  .secondary { gap: .25rem; }
+  .count { font-size: .625rem; }
+  .caption div { gap: .5rem; }
+}
+
+@media (max-width: 365px) {
+  .actions :global(.nm-button) { font-size: .8rem; padding-inline: .65rem; }
+  .secondary { font-size: .8rem; }
+  .caption a { font-size: .8rem; }
+  .caption { gap: .25rem; }
+}
+
+/* The headline is readable from the first paint, even on a slow connection. */
+@media (prefers-reduced-motion: no-preference) {
+  .title span { animation: settle 500ms var(--ease-out) backwards; }
+  .title span:nth-child(2) { animation-delay: 60ms; }
+  .title span:nth-child(3) { animation-delay: 120ms; }
+  .caption { animation: captionIn 420ms 120ms var(--ease-out) backwards; }
+  .caption div[aria-busy="true"] { animation: waitForPhoto 220ms 160ms ease forwards; }
+  .frame img[data-enter="1"] { animation: fromRight 260ms var(--ease-out); }
+  .frame img[data-enter="-1"] { animation: fromLeft 260ms var(--ease-out); }
+  .caption button { transition: transform 140ms var(--ease-out), color .18s, background .18s, border-color .18s; }
+  .caption button:active { transform: scale(.94); }
+
+  @keyframes settle {
+    from { transform: translateY(18%); }
+  }
+  @keyframes captionIn {
+    from { transform: translateY(.8rem); }
+  }
+  @keyframes waitForPhoto {
+    to { opacity: .7; }
+  }
+  @keyframes fromRight {
+    from { opacity: 0; transform: translateX(8%); }
+  }
+  @keyframes fromLeft {
+    from { opacity: 0; transform: translateX(-8%); }
   }
 }
 
-@media (max-width: 860px) {
-  .stage {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .art {
-    width: min(88%, 26rem);
-    justify-self: center;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero a {
-    transition: none;
-  }
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .secondary svg, .caption svg { transition: transform 180ms var(--ease-out); }
+  .secondary:hover svg { transform: translateY(15%); }
+  .caption a:hover svg { transform: translate(16%, -12%); }
+  .caption button:first-of-type:hover svg { transform: translateX(-14%); }
+  .caption button:last-of-type:hover svg { transform: translateX(14%); }
 }

@@ -1,61 +1,61 @@
 const metaTitles = {
   "site-web-premium-maroc": {
-    en: "Premium website in Morocco: is it worth investing?",
-    fr: "Site web premium au Maroc : quand investir ?",
+    en: "Is a premium website worth it in Morocco?",
+    fr: "Faut-il un site web premium au Maroc ?",
   },
   "seo-maroc-2026": {
-    en: "SEO in Morocco 2026: priorities for success",
-    fr: "SEO Maroc 2026 : les priorités pour réussir",
+    en: "SEO priorities in Morocco for 2026",
+    fr: "Les priorités SEO au Maroc en 2026",
   },
   "ecommerce-maroc": {
-    en: "E-commerce in Morocco: a guide to getting started",
-    fr: "E-commerce au Maroc : le guide pour se lancer",
+    en: "How to start an online store in Morocco",
+    fr: "Lancer sa boutique en ligne au Maroc",
   },
   "marketing-reseaux-sociaux-maroc": {
-    en: "Social media in Morocco: 2026 strategy",
-    fr: "Réseaux sociaux au Maroc : stratégie 2026",
+    en: "Social media strategy in Morocco for 2026",
+    fr: "Réseaux sociaux au Maroc en 2026",
   },
   "branding-identite-maroc": {
-    en: "Branding in Morocco: building a strong brand",
-    fr: "Identité visuelle au Maroc : logo et charte graphique",
+    en: "How to build a brand in Morocco",
+    fr: "Créer une identité visuelle au Maroc",
   },
   "performance-web-mobile-maroc": {
-    en: "Web performance: speed and conversion",
-    fr: "Performance web mobile : mesurer et corriger",
+    en: "How website speed affects conversions",
+    fr: "Mesurer et améliorer la vitesse sur mobile",
   },
   "seo-local-maroc": {
-    en: "Local SEO in Morocco: cities and visibility",
-    fr: "SEO local au Maroc : méthode et visibilité",
+    en: "How to improve local SEO in Morocco",
+    fr: "Développer son référencement local au Maroc",
   },
   "design-ux-maroc-2026": {
-    en: "UX design in Morocco: effective interfaces",
-    fr: "Design UX au Maroc : améliorer les parcours",
+    en: "UX design in Morocco for easier navigation",
+    fr: "Design UX et parcours utilisateur au Maroc",
   },
   "twilio-whatsapp-automation": {
-    en: "WhatsApp automation for your customers",
-    fr: "Automatisation WhatsApp au Maroc : méthode Twilio",
+    en: "Automate WhatsApp messages with Twilio",
+    fr: "Automatiser WhatsApp au Maroc avec Twilio",
   },
   "landing-page-ou-site-vitrine": {
-    en: "Landing Page vs Business Website: Which to Choose?",
-    fr: "Landing page ou site vitrine : lequel choisir ?",
+    en: "Landing page or business website?",
+    fr: "Faut-il une landing page ou un site vitrine ?",
   },
   "newsletter-entreprise-audience-existante": {
-    en: "Business Newsletter: Plan for an Existing Audience",
-    fr: "Newsletter d’entreprise : planifier pour son audience",
+    en: "How to plan a company newsletter",
+    fr: "Comment planifier une newsletter d’entreprise",
   },
   "preparer-catalogue-produit-ecommerce": {
-    en: "How to prepare a product catalogue for e-commerce",
-    fr: "Préparer un catalogue produit avant un site e-commerce",
+    en: "Prepare your e-commerce product catalogue",
+    fr: "Préparer son catalogue produit en ligne",
   },
   "seo-avant-refonte-site": {
-    en: "SEO Before a Website Redesign: What to Prepare",
-    fr: "SEO avant une refonte de site : les points à préparer",
+    en: "SEO checklist for a website redesign",
+    fr: "Préparer le SEO avant la refonte d’un site",
   },
   "prix-seo-maroc": {
-    fr: "Prix SEO au Maroc : combien coûte le référencement",
+    fr: "Combien coûte le SEO au Maroc ?",
   },
   "prix-creation-site-web-maroc": {
-    fr: "Comment estimer le budget d'un site web au Maroc",
+    fr: "Quel budget prévoir pour son site au Maroc ?",
   },
   "site-sur-mesure-ou-template": {
     fr: "Site sur mesure ou template au Maroc ?",
@@ -64,19 +64,19 @@ const metaTitles = {
     fr: "Comment choisir une agence SEO au Maroc",
   },
   "agence-web-premium-maroc": {
-    fr: "Agence web premium au Maroc : haut de gamme",
+    fr: "Choisir une agence web premium au Maroc",
   },
   "site-web-commerce-local-maroc": {
-    fr: "Site web pour commerce local au Maroc",
+    fr: "Quel site pour un commerce local au Maroc ?",
   },
   "email-marketing-maroc-guide": {
-    fr: "Email marketing et emailing au Maroc : guide 2026",
+    fr: "Guide de l’email marketing au Maroc en 2026",
   },
   "guide-ecommerce-pme-maroc": {
-    fr: "Créer un site e-commerce PME au Maroc : guide",
+    fr: "E-commerce pour les PME au Maroc",
   },
   "seo-casablanca": {
-    fr: "SEO local à Casablanca et au Maroc : méthode",
+    fr: "Comment améliorer son SEO local à Casablanca",
   },
 }
 

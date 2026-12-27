@@ -4,9 +4,8 @@ export const branding = {
   related: ["ui-ux-identite-visuelle", "design-graphique-maroc", "creation-site-web-maroc"],
   fr: {
     name: "Branding & identité",
-    metaTitle: "Création d’identité visuelle à Casablanca | Logo & charte",
-    metaTitleAbsolute: true,
-    metaDescription: "Création d’identité visuelle à Casablanca : logo, palette, typographies et charte graphique pour une image cohérente au Maroc.",
+    metaTitle: "Logo et identité visuelle à Casablanca",
+    metaDescription: "Du logo à la charte graphique, notre studio à Casablanca définit les couleurs et les typographies de votre marque pour le web et l’impression.",
     eyebrow: "Identité visuelle · Casablanca & Maroc",
     title: "Création d’identité visuelle à Casablanca",
     highlight: "Une identité visuelle structurée et cohérente.",
@@ -41,9 +40,8 @@ export const branding = {
   },
   en: {
     name: "Branding & identity",
-    metaTitle: "Brand Identity Design in Casablanca | Logo & Guidelines",
-    metaTitleAbsolute: true,
-    metaDescription: "Brand identity design in Casablanca: logo, colour palette, typography and brand guidelines for a consistent presence across Morocco.",
+    metaTitle: "Logo and brand identity design in Casablanca",
+    metaDescription: "Give your brand a consistent look online and in print. Our Casablanca studio designs your logo, colour palette, typography and brand guidelines.",
     eyebrow: "Brand identity · Casablanca & Morocco",
     title: "Brand Identity Design in Casablanca",
     highlight: "A structured and consistent visual identity.",

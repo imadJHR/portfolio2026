@@ -11,8 +11,8 @@ const publicLocales = ["fr", "en"]
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 const copy = {
   fr: {
-    metaTitle: "Demander un devis",
-    metaDescription: "Décrivez votre projet et recevez une première direction claire et un devis adapté.",
+    metaTitle: "Demander un devis web ou SEO au Maroc",
+    metaDescription: "Précisez vos besoins, votre budget et vos délais pour un site web ou une mission SEO. Relisez votre demande avant de l’envoyer à Nemsi Media sur WhatsApp.",
     eyebrow: "NOUVEAU PROJET",
     title: "Un périmètre clair avant de commencer.",
     description: "Quelques informations suffisent pour préparer une première estimation utile.",
@@ -26,8 +26,8 @@ const copy = {
     pricing: "Consulter nos tarifs de départ",
   },
   en: {
-    metaTitle: "Request a quote",
-    metaDescription: "Describe your project and receive a clear initial direction and a tailored quote.",
+    metaTitle: "Request a website or SEO quote in Morocco",
+    metaDescription: "Select the services you need, describe your website or SEO project and add your budget. Review your request before sending it to Nemsi Media on WhatsApp.",
     eyebrow: "NEW PROJECT",
     title: "A clear scope before we begin.",
     description: "A few details are enough to prepare a useful first estimate.",

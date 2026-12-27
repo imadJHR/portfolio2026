@@ -8,8 +8,8 @@
 
 export const pricingContent = {
   fr: {
-    metaTitle: "Prix d'un site web au Maroc : tarifs, budgets et devis",
-    metaDescription: "Prix d'un site web au Maroc : tarifs de départ Nemsi Media HT par offre (vitrine, landing, e-commerce, application, SEO), inclusions et devis écrit sous 24 h.",
+    metaTitle: "Prix d’un site web au Maroc | Nemsi Media",
+    metaDescription: "Site vitrine dès 3 000 DH HT, boutique en ligne dès 5 000 DH HT. Comparez les prestations incluses et les options qui font varier votre devis.",
     breadcrumb: "Tarifs",
     eyebrow: "PRIX & DEVIS · SITE WEB AU MAROC",
     h1: "Prix d'un site web au Maroc",
@@ -176,8 +176,8 @@ export const pricingContent = {
   },
 
   en: {
-    metaTitle: "Website pricing in Morocco | Clear quote in 24 hours",
-    metaDescription: "Website pricing in Morocco: Nemsi Media starting prices excl. VAT by offer (website, landing, e-commerce, app, SEO), inclusions and a written quote within 24 h.",
+    metaTitle: "Website prices in Morocco | Nemsi Media",
+    metaDescription: "Business websites start at 3,000 MAD and online stores at 5,000 MAD, excluding VAT. Compare what’s included and see how we estimate your project.",
     breadcrumb: "Pricing",
     eyebrow: "PRICING & QUOTES · WEBSITES IN MOROCCO",
     h1: "Website pricing in Morocco",

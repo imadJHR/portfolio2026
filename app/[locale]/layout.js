@@ -5,6 +5,7 @@ import {
   SITE_URL,
   OG_IMAGE,
   descriptions,
+  homeTitles,
   seoKeywords,
   organizationSchema,
   websiteSchema,
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }) {
   if (!isPublicLocale(locale)) return {}
 
   const isEnglish = locale === "en"
-  const title = isEnglish ? "Nemsi Media | Web Agency Casablanca" : "Nemsi Media | Agence web Casablanca"
+  const title = homeTitles[locale]
   const description = descriptions[locale]
   const url = `${SITE_URL}/${locale}`
 
@@ -67,13 +68,22 @@ export async function generateMetadata({ params }) {
       alternateLocale: [isEnglish ? "fr_MA" : "en_US"],
       url,
       siteName: SITE_NAME,
-      title: isEnglish ? "Web Agency Casablanca — Websites, SEO & E-commerce in Morocco" : "Agence web Casablanca — Sites, SEO & e-commerce au Maroc",
+      title,
       description,
       images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: isEnglish ? "Nemsi Media — Web agency in Casablanca" : "Nemsi Media — Agence web à Casablanca" }],
     },
     twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE] },
     other: { "geo.region": "MA-CAS", "geo.placename": "Casablanca" },
-    icons: { icon: [{ url: "/favicon.ico" }, { url: "/logo/icon-32.png", type: "image/png", sizes: "32x32" }, { url: "/logo/icon-192.png", type: "image/png", sizes: "192x192" }], apple: [{ url: "/apple-touch-icon.png" }] },
+    // Next.js also publishes the multi-size app/favicon.ico automatically.
+    icons: {
+      icon: [
+        { url: "/logo/icon-32.png?v=plein-jour", type: "image/png", sizes: "32x32" },
+        { url: "/logo/icon-96.png?v=plein-jour", type: "image/png", sizes: "96x96" },
+        { url: "/logo/icon-192.png?v=plein-jour", type: "image/png", sizes: "192x192" },
+        { url: "/favicon.svg?v=plein-jour", type: "image/svg+xml", sizes: "any" },
+      ],
+      apple: [{ url: "/apple-touch-icon.png?v=plein-jour", type: "image/png", sizes: "180x180" }],
+    },
   }
 }
 
@@ -94,7 +104,7 @@ export default async function LocaleLayout({ children, params }) {
   return (
     <html lang={locale} dir="ltr" suppressHydrationWarning>
       <head>
-        <link rel="manifest" href="/site.webmanifest" />
+        <link rel="manifest" href="/site.webmanifest?v=plein-jour" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="Nemsi Media — AI-readable information" />
         <script id="meta-pixel" dangerouslySetInnerHTML={{ __html: `
           !function(f,b,e,v,n,t,s)

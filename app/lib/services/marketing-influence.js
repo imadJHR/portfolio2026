@@ -4,9 +4,8 @@ export const marketingInfluence = {
   related: ["social-media-maroc", "production-photo-video-maroc", "publicite-payante-maroc"],
   fr: {
     name: "Marketing d'influence",
-    metaTitle: "Agence marketing d'influence à Casablanca | Campagnes créateurs",
-    metaTitleAbsolute: true,
-    metaDescription: "Agence marketing d'influence à Casablanca : cadrage et coordination de campagnes avec des créateurs pour les entreprises au Maroc.",
+    metaTitle: "Agence de marketing d’influence au Maroc",
+    metaDescription: "Travaillez avec des créateurs au Maroc. Notre équipe à Casablanca vous aide à définir le brief, les contenus attendus et les étapes de validation.",
     eyebrow: "Marketing d'influence · Casablanca & Maroc",
     title: "Agence marketing d'influence à Casablanca",
     highlight: "Des collaborations créateurs cadrées autour d’un objectif clair.",
@@ -38,9 +37,8 @@ export const marketingInfluence = {
   },
   en: {
     name: "Influencer marketing",
-    metaTitle: "Influencer Marketing Agency in Casablanca | Creator Campaigns",
-    metaTitleAbsolute: true,
-    metaDescription: "Influencer marketing agency in Casablanca: campaign scoping and creator-collaboration coordination for businesses across Morocco.",
+    metaTitle: "Influencer marketing in Morocco",
+    metaDescription: "Work with creators in Morocco. Our team in Casablanca helps define your campaign brief, agree on deliverables and coordinate content reviews.",
     eyebrow: "Influencer marketing · Casablanca & Morocco",
     title: "Influencer Marketing Agency in Casablanca",
     highlight: "Creator collaborations scoped around a clear campaign objective.",

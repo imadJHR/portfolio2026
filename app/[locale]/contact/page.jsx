@@ -8,8 +8,8 @@ import { OG_IMAGE, SITE_NAME, SITE_URL } from "../../lib/seo"
 const publicLocales = ["fr", "en"]
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 const copy = {
-  fr: { metaTitle: "Contact agence web Casablanca", metaDescription: "Parlez-nous de votre projet digital. Nemsi Media vous répond avec une première direction claire sous 24h.", eyebrow: "CONTACT", title: "Commençons par une conversation simple.", description: "Parlez-nous du contexte, de l’objectif et du moment où vous souhaitez avancer." },
-  en: { metaTitle: "Contact web agency Casablanca", metaDescription: "Tell us about your digital project. Nemsi Media will reply with a clear initial direction within 24 hours.", eyebrow: "CONTACT", title: "Let’s start with a simple conversation.", description: "Tell us about the context, your goal and when you want to move forward." },
+  fr: { metaTitle: "Contacter notre agence web à Casablanca", metaDescription: "Contactez Nemsi Media à Casablanca par téléphone, e-mail ou WhatsApp. Précisez votre objectif et vos délais pour recevoir une réponse sous 24 h.", eyebrow: "CONTACT", title: "Commençons par une conversation simple.", description: "Parlez-nous du contexte, de l’objectif et du moment où vous souhaitez avancer." },
+  en: { metaTitle: "Contact our web agency in Casablanca", metaDescription: "Reach Nemsi Media in Casablanca by phone, email or WhatsApp. Tell us your goals and timeline, and our team will reply within 24 hours.", eyebrow: "CONTACT", title: "Let’s start with a simple conversation.", description: "Tell us about the context, your goal and when you want to move forward." },
 }
 export const dynamicParams = false
 export function generateStaticParams() { return publicLocales.map((locale) => ({ locale })) }

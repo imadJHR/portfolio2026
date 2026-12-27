@@ -4,9 +4,8 @@ export const publicitePayante = {
   related: ["landing-page-maroc", "design-graphique-maroc", "seo-maroc"],
   fr: {
     name: "Publicité payante",
-    metaTitle: "Agence de publicité en ligne à Casablanca | Google & Meta Ads",
-    metaTitleAbsolute: true,
-    metaDescription: "Agence de publicité en ligne à Casablanca : campagnes Google Ads, Meta Ads et TikTok Ads, suivi des données et reporting pour les entreprises au Maroc.",
+    metaTitle: "Agence Google Ads et Meta Ads à Casablanca",
+    metaDescription: "Touchez vos clients au Maroc avec Google Ads, Meta Ads et TikTok Ads. Nous pilotons les campagnes et mesurons les demandes générées par vos annonces.",
     eyebrow: "Publicité en ligne · Casablanca & Maroc",
     title: "Agence de publicité en ligne à Casablanca",
     highlight: "Des campagnes cadrées, suivies et ajustées autour d’un objectif défini.",
@@ -38,9 +37,8 @@ export const publicitePayante = {
   },
   en: {
     name: "Paid advertising",
-    metaTitle: "Google Ads & Meta Ads agency in Morocco | Casablanca",
-    metaTitleAbsolute: true,
-    metaDescription: "Paid advertising agency in Casablanca: Google Ads, Meta Ads and TikTok Ads campaign management, measurement and reporting for businesses across Morocco.",
+    metaTitle: "Google Ads and Meta Ads agency in Morocco",
+    metaDescription: "Reach customers in Morocco through Google, Meta and TikTok Ads. Our Casablanca team sets up campaigns and tracks the enquiries they generate.",
     eyebrow: "Paid advertising · Casablanca & Morocco",
     title: "Paid Advertising Agency in Casablanca",
     highlight: "Campaigns scoped, monitored and adjusted around a defined objective.",

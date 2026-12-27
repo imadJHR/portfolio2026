@@ -20,8 +20,7 @@ export function Contact({ lang, index = "05" }) {
     <section id="contact" className="nm-contact section" aria-labelledby={`contact-title-${lang}`}>
       <div className="container nm-contact__grid">
         <div>
-          <span className="nm-index" aria-hidden="true">{index}</span>
-          <p className="nm-kicker">{isEnglish ? "NEW PROJECT" : "NOUVEAU PROJET"}</p>
+          <p className="nm-label"><span className="nm-index" aria-hidden="true">{index}</span>{isEnglish ? "NEW PROJECT" : "NOUVEAU PROJET"}</p>
           <h2 id={`contact-title-${lang}`}>{isEnglish ? "Let’s build something clear and useful." : "Construisons quelque chose de clair et d’utile."}</h2>
           <p>{isEnglish ? "Share your context and goals. We’ll respond with a clear initial direction within 24 hours." : "Partagez votre contexte et vos objectifs. Nous vous répondons avec une première direction claire sous 24h."}</p>
           <div className="nm-contact__details">

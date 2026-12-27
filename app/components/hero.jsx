@@ -1,32 +1,34 @@
-import Image from "next/image"
+import { StudioShowcase } from "./studio-showcase"
 import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
+import { ArrowDown, ArrowUpRight } from "lucide-react"
 import styles from "./hero.module.css"
 
 const content = {
   fr: {
     title: ["Des idées", "qui prennent", "forme."],
-    intro: "Nemsi Media est un studio digital à Casablanca. Nous accompagnons les entreprises au Maroc dans la",
-    web: "création de sites web",
-    shop: "boutiques e-commerce",
-    seo: "référencement naturel SEO",
-    afterWeb: ", les ",
-    afterShop: " et le ",
+    location: "Studio digital · Casablanca",
+    intro: "Nemsi Media, agence web à Casablanca, crée des",
+    web: "sites vitrines",
+    shop: "boutiques en ligne",
+    seo: "référencement naturel (SEO)",
+    afterWeb: " et des ",
+    afterShop: " optimisés pour le ",
     primary: "Démarrer un projet",
     secondary: "Découvrir nos services",
-    disciplines: ["Stratégie", "Design", "Développement"],
+    compact: "Nos services",
   },
   en: {
     title: ["Where ideas", "take shape."],
-    intro: "Nemsi Media is a digital studio in Casablanca. We help businesses across Morocco with",
-    web: "website design",
-    shop: "e-commerce stores",
+    location: "Digital studio · Casablanca",
+    intro: "At Nemsi Media in Casablanca, we build",
+    web: "business websites",
+    shop: "online stores",
     seo: "SEO",
-    afterWeb: ", ",
-    afterShop: " and ",
+    afterWeb: " and ",
+    afterShop: " with a focus on ",
     primary: "Start your project",
     secondary: "Discover our services",
-    disciplines: ["Strategy", "Design", "Development"],
+    compact: "Our services",
   },
 }
 
@@ -40,6 +42,7 @@ export function Hero({ lang }) {
       <div className="container">
         <div className={styles.stage}>
           <div>
+            <p className={styles.location}><span className="nm-sun" aria-hidden="true" />{t.location}</p>
             <h1 className={styles.title}>
               {t.title.map((line) => (
                 <span key={line}>{line} </span>
@@ -55,35 +58,18 @@ export function Hero({ lang }) {
             </p>
 
             <div className={styles.actions}>
-              <Link className={styles.primary} href={`/${locale}/devis`}>
+              <Link className="nm-button nm-button--primary" href={`/${locale}/devis`}>
                 {t.primary}
                 <ArrowUpRight aria-hidden="true" />
               </Link>
               <a className={styles.secondary} href="#services">
-                {t.secondary}
+                <span>{t.secondary}</span><span>{t.compact}</span><ArrowDown aria-hidden="true" />
               </a>
             </div>
           </div>
 
-          <div className={styles.art} aria-hidden="true">
-            <Image
-              src="/plein-jour-casablanca.webp"
-              alt=""
-              width={1122}
-              height={1402}
-              priority
-              fetchPriority="high"
-              quality={68}
-              sizes="(max-width: 860px) 88vw, (max-width: 1500px) 40vw, 600px"
-            />
-          </div>
+          <StudioShowcase lang={locale} />
         </div>
-
-        <ul className={styles.disciplines}>
-          {t.disciplines.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
       </div>
     </section>
   )

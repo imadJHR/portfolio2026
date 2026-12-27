@@ -49,7 +49,7 @@ export default function Footer({ lang }) {
           </Link>
           <p className="nm-footer__tagline">{copy.tagline}</p>
         </div>
-        <div className="nm-footer__grid">
+        <div className="nm-footer__grid" data-nosnippet="">
           <nav aria-label={copy.servicesLabel} className="nm-footer__services">
             {clusters.map((cluster) => (
               <div key={cluster.id} className="nm-footer__cluster">

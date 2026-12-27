@@ -1,19 +1,9 @@
 import Image from "next/image"
 import Link from "next/link"
-import { ArrowUpRight } from "lucide-react"
+import { ArrowDown, ArrowUpRight, Plus } from "lucide-react"
 import { serviceCatalog } from "../lib/service-data"
 import { serviceClusters } from "../lib/service-nav"
-
-const serviceImages = [
-  "/services/identity.webp",
-  "/services/corporate-sites.webp",
-  "/services/ecommerce.webp",
-  "/services/web-apps.webp",
-  "/services/ui-ux.webp",
-  "/services/seo.webp",
-  "/services/digital-content.webp",
-  "/services/support.webp",
-]
+import { serviceImage } from "../lib/service-images"
 
 // Libellés compacts et différenciés pour les grilles de services.
 // Chaque entrée reste alignée avec le name/title de la page de service correspondante.
@@ -36,23 +26,10 @@ const gridLabels = {
   "backend-api": { fr: ["Backend & API", "Architecture, bases de données et intégrations robustes"], en: ["Backend & API", "Architecture, databases and robust integrations"] },
 }
 
-// Regroupe les services par pôle. La structure des pôles est partagée avec la navigation
-// via `service-nav.js` : la home affiche les trois groupes en cartes compactes,
-// la page index conserve les grandes cartes illustrées.
 const clusters = serviceClusters
 const bySlug = Object.fromEntries(serviceCatalog.map((s) => [s.slug, s]))
 
-const homeGroups = clusters.map((cluster, clusterIndex) => ({
-  ...cluster,
-  offset: clusters.slice(0, clusterIndex).reduce((total, item) => total + item.slugs.length, 0),
-}))
-
 export function Services({ lang, variant = "home" }) {
-  const imageFor = (slug) => {
-    const catalogIndex = serviceCatalog.findIndex((s) => s.slug === slug)
-    return serviceImages[catalogIndex % serviceImages.length]
-  }
-
   const card = (slug, index) => {
     const service = bySlug[slug]
     if (!service) return null
@@ -60,7 +37,7 @@ export function Services({ lang, variant = "home" }) {
     return (
       <Link href={`/${lang}/services/${slug}`} className="nm-service-card" key={slug}>
         <span className="nm-service-card__media">
-          <Image src={imageFor(slug)} alt={lang === "en" ? `Illustration of the ${title} service` : `Illustration du service ${title}`} width={1122} height={1402} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 25vw" />
+          <Image {...serviceImage(slug)} alt={lang === "en" ? `Illustration of the ${title} service` : `Illustration du service ${title}`} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 25vw" />
         </span>
         <span className="nm-service-card__number">{String(index + 1).padStart(2, "0")}</span>
         <div className="nm-service-card__content">
@@ -72,18 +49,19 @@ export function Services({ lang, variant = "home" }) {
     )
   }
 
-  const compactCard = (slug, position, groupId) => {
+  const compactCard = (slug) => {
     const service = bySlug[slug]
     if (!service) return null
     const [title, description] = gridLabels[slug]?.[lang] || [service[lang]?.name || service.fr.name, service[lang]?.metaDescription || service.fr.metaDescription]
     return (
-      <Link href={`/${lang}/services/${slug}`} className="nm-service-compact" key={`${groupId}-${slug}`}>
-        <span className="nm-service-compact__number" aria-hidden="true">{String(position + 1).padStart(2, "0")}</span>
+      <Link href={`/${lang}/services/${slug}`} className="nm-service-compact" key={slug}>
         <div className="nm-service-compact__content">
           <h4>{title}</h4>
           <p>{description}</p>
         </div>
-        <span className="nm-service-compact__link">{lang === "en" ? "Discover" : "Découvrir"}<ArrowUpRight aria-hidden="true" /></span>
+        <span className="nm-service-compact__link">
+          {lang === "en" ? "Discover" : "Découvrir"} <ArrowUpRight aria-hidden="true" />
+        </span>
       </Link>
     )
   }
@@ -92,15 +70,14 @@ export function Services({ lang, variant = "home" }) {
     return (
       <section id="services" className="nm-services section">
         <div className="container">
-          <div className="nm-section-heading">
-            <span className="nm-index" aria-hidden="true">02</span>
-            <p className="nm-kicker">{lang === "en" ? "AREAS OF EXPERTISE" : "CHAMPS D’EXPERTISE"}</p>
-            <h2>{lang === "en" ? "Sixteen areas of expertise, one vision." : "Seize expertises, une seule vision."}</h2>
-            <p>{lang === "en" ? "Our services cover the full digital brand journey: identity, website, application, marketing and maintenance." : "De l’identité au site, à l’application, au marketing et à la maintenance : tout le parcours digital."}</p>
-          </div>
+          <nav className="nm-jump" aria-label={lang === "en" ? "Areas of expertise" : "Champs d’expertise"}>
+            {clusters.map((cluster) => (
+              <a key={cluster.id} href={`#${cluster.id}`}>{cluster[lang]}<ArrowDown aria-hidden="true" /></a>
+            ))}
+          </nav>
           {clusters.map((cluster) => (
-            <div key={cluster.id} className="nm-service-cluster">
-              <h3 className="nm-service-cluster__title">{lang === "en" ? cluster.en : cluster.fr}</h3>
+            <div key={cluster.id} id={cluster.id} className="nm-service-cluster">
+              <h2 className="nm-service-cluster__title">{cluster[lang]}</h2>
               <div className="nm-service-grid">
                 {cluster.slugs.map((slug, index) => card(slug, index))}
               </div>
@@ -113,21 +90,23 @@ export function Services({ lang, variant = "home" }) {
 
   return (
     <section id="services" className="nm-services section" aria-labelledby={`home-services-title-${lang}`}>
-      <div className="container">
-        <div className="nm-section-heading">
-          <span className="nm-index" aria-hidden="true">01</span>
-          <p className="nm-kicker">{lang === "en" ? "AREAS OF EXPERTISE" : "CHAMPS D’EXPERTISE"}</p>
+      <div className="container nm-directory">
+        <div className="nm-directory__intro">
+          <p className="nm-label"><span className="nm-index" aria-hidden="true">01</span>{lang === "en" ? "Expertise" : "Expertises"}</p>
           <h2 id={`home-services-title-${lang}`}>{lang === "en" ? "All our services" : "Tous nos services"}</h2>
-          <p>{lang === "en" ? "Web, acquisition and content: three areas of expertise, one clear starting point for your digital presence." : "Web, acquisition et contenu : trois pôles d’expertise, un point de départ clair pour votre présence digitale."}</p>
+          <p>{lang === "en" ? "Choose an area to explore what we can do for your business." : "Choisissez un domaine pour découvrir les services adaptés à votre projet."}</p>
+          <Link className="nm-inline" href={`/${lang}/services`}>{lang === "en" ? "Explore the catalogue" : "Explorer le catalogue"}<ArrowUpRight aria-hidden="true" /></Link>
         </div>
         <div className="nm-service-groups">
-          {homeGroups.map((group) => (
-            <div key={group.id} className="nm-service-group">
-              <h3 className="nm-service-cluster__title">{lang === "en" ? group.en : group.fr}</h3>
-              <div className="nm-service-compact-grid">
-                {group.slugs.map((slug, index) => compactCard(slug, group.offset + index, group.id))}
-              </div>
-            </div>
+          {clusters.map((group) => (
+            <details key={group.id} className="nm-service-group">
+              <summary>
+                <Image {...serviceImage(group.slugs[0])} alt="" sizes="(max-width: 600px) 54px, 112px" />
+                <h3><span className="nm-service-cluster__title">{group[lang]}</span> <sup>{String(group.slugs.length).padStart(2, "0")}</sup></h3>
+                <Plus aria-hidden="true" />
+              </summary>
+              <div className="nm-service-compact-grid">{group.slugs.map(compactCard)}</div>
+            </details>
           ))}
         </div>
       </div>

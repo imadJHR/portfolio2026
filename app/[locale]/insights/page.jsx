@@ -5,8 +5,8 @@ import { OG_IMAGE, SITE_NAME, SITE_URL } from "../../lib/seo"
 const publicLocales = ["fr", "en"]
 const isPublicLocale = (locale) => publicLocales.includes(locale)
 const copy = {
-  fr: { title: "Conseils web, SEO et design au Maroc", description: "Conseils pratiques sur la création de sites web, le SEO, l’e-commerce, la performance et le design digital au Maroc." },
-  en: { title: "Web, SEO and design advice in Morocco", description: "Practical advice on website creation, SEO, e-commerce, performance and digital design in Morocco." },
+  fr: { title: "Conseils web, SEO et e-commerce au Maroc", description: "Quel budget prévoir pour un site au Maroc ? Comment préparer une refonte ou lancer une boutique en ligne ? Retrouvez les guides pratiques du studio." },
+  en: { title: "Web design, SEO and e-commerce in Morocco", description: "Explore practical guides for businesses in Morocco. Compare website options, plan an online store and learn how to improve your visibility on Google." },
 }
 export const dynamicParams = false
 export function generateStaticParams() { return publicLocales.map((locale) => ({ locale })) }
