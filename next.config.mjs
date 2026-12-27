@@ -20,6 +20,10 @@ const nextConfig = {
         headers: [{ key: "Content-Language", value: "en" }],
       },
       {
+        source: "/boutique",
+        headers: [{ key: "Content-Language", value: "fr-MA" }],
+      },
+      {
         source: "/(.*)",
         headers: [
           {
@@ -57,8 +61,26 @@ const nextConfig = {
       },
     ]
   },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        // Démo interactive « La boutique » (fichier statique public/boutique/index.html)
+        { source: "/boutique", destination: "/boutique/index.html" },
+      ],
+    };
+  },
   async redirects() {
     return [
+      {
+        source: "/boutique/index.html",
+        destination: "/boutique",
+        permanent: true,
+      },
+      ...["fr", "en"].map((lang) => ({
+        source: `/${lang}/boutique`,
+        destination: "/boutique",
+        permanent: false,
+      })),
       {
         source: "/projet",
         destination: "/fr",
