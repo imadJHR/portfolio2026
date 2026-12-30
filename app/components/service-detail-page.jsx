@@ -141,7 +141,18 @@ export function ServiceDetailPage({ slug, content, relatedServices, lang }) {
         </div>
       </div>
     </section>
-    <section className="nm-service-intro section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">01</span><p className="nm-kicker">{copy.intro}</p><h2>{typo(content.introTitle)}</h2></div><div className="nm-service-intro__grid"><div>{content.intro.map((paragraph) => <p key={paragraph}>{typo(paragraph)}</p>)}</div><aside><p className="nm-kicker">{copy.audience}</p>{content.audiences.map((audience) => <span key={audience}><Check aria-hidden="true" />{audience}</span>)}</aside></div></div></section>
+    <section className="nm-service-intro section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">01</span><p className="nm-kicker">{copy.intro}</p><h2>{typo(content.introTitle)}</h2></div><div className="nm-service-intro__grid"><div>
+      {content.intro.map((paragraph) => <p key={paragraph}>{typo(paragraph)}</p>)}
+      {content.introLinks ? (
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {content.introLinks.map(({ path, label }) => (
+            <Link key={path} className="nm-inline mt-0" href={`/${lang}/${path}`}>
+              {label}<ArrowUpRight aria-hidden="true" />
+            </Link>
+          ))}
+        </div>
+      ) : null}
+    </div><aside><p className="nm-kicker">{copy.audience}</p>{content.audiences.map((audience) => <span key={audience}><Check aria-hidden="true" />{audience}</span>)}</aside></div></div></section>
     <section className="nm-service-block section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">02</span><p className="nm-kicker">{copy.impact}</p><h2>{copy.impactTitle}</h2></div><div className="nm-service-benefits">{content.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{typo(benefit.title)}</h3><p>{typo(benefit.text)}</p></article>)}</div></div></section>
     {content.showcase ? <ServiceShowcase showcase={content.showcase} label={copy.showcase} index={indexes.showcase} lang={lang} /> : null}
     {content.caseStudy ? <SeoCaseStudy study={content.caseStudy} index={indexes.caseStudy} /> : null}

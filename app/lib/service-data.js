@@ -501,15 +501,19 @@ export const serviceCatalog = [
       name: "Maintenance",
       updatedAt: "2026-12-30",
       metaTitle: "Maintenance de site web à Casablanca",
-      metaDescription: "Mises à jour, sauvegardes, surveillance et correction de bugs. Découvrez notre maintenance de site web à Casablanca et demandez un devis mensuel.",
+      metaDescription: "Maintenance de site web à Casablanca pour sites vitrines et boutiques en ligne. Mises à jour, sauvegardes, surveillance et devis selon votre site.",
       eyebrow: "Maintenance web · Casablanca et Maroc",
       title: "Maintenance de site web à Casablanca",
       highlight: "Un site surveillé, mis à jour et prêt à accompagner votre activité.",
       description: "À Casablanca, nous assurons le suivi technique de votre site pour réduire les interruptions, corriger les problèmes, maintenir les dépendances et faire évoluer les fonctionnalités utiles.",
-      introTitle: "Suivi mensuel pour sites vitrines et boutiques en ligne",
+      introTitle: "Maintenance mensuelle pour sites vitrines et boutiques",
       intro: [
         "Pour un site vitrine, les contrôles couvrent notamment les pages clés et les formulaires de contact. Pour une boutique, ils portent aussi sur le panier et les étapes de commande. Les vérifications sont définies selon votre hébergement, les outils en place et les parcours qui comptent pour votre activité.",
-        "À Casablanca, nous assurons le suivi technique des sites des entreprises marocaines : mises à jour, corrections, sauvegardes et contrôles, organisés selon la criticité du site et votre rythme d’évolution. Vous disposez d’un point de contact clair, d’un historique des interventions et d’une base plus prévisible pour les améliorations.",
+        "Le forfait mensuel couvre les mises à jour, les sauvegardes, la surveillance et les petites modifications prévues au devis. Avant de reprendre un site existant, nous faisons le point sur les accès, l’hébergement et les problèmes à corriger. Le devis précise les pages et fonctionnalités à surveiller.",
+      ],
+      introLinks: [
+        { path: "devis", label: "Demander un devis de maintenance" },
+        { path: "prix-creation-site-web-maroc", label: "Voir les tarifs de maintenance" },
       ],
       benefits: [
         { title: "Risque réduit", text: "Mises à jour suivies, contrôles essentiels et sauvegardes adaptées à l’architecture du projet." },
@@ -529,6 +533,7 @@ export const serviceCatalog = [
       ],
       faq: [
         { q: "Que comprend un contrat de maintenance ?", a: "Le périmètre peut inclure mises à jour, sauvegardes, monitoring, corrections et temps d’évolution. Il est défini selon la technologie et la criticité de votre site." },
+        { q: "Que vérifier après une mise à jour ?", a: "Sur un site vitrine, nous contrôlons notamment qu’une demande peut être envoyée depuis le formulaire. Sur une boutique, nous vérifions aussi que les produits peuvent être ajoutés au panier et que les étapes de commande fonctionnent." },
         { q: "Pouvez-vous maintenir un site que vous n’avez pas créé ?", a: "Oui, après un audit technique. Celui-ci permet de vérifier la qualité du code, les accès, la documentation et les risques avant de confirmer le périmètre." },
         { q: "La maintenance protège-t-elle contre toutes les attaques ?", a: "Aucun système ne garantit un risque nul. Une maintenance sérieuse réduit l’exposition grâce aux mises à jour, sauvegardes, contrôles et bonnes pratiques adaptées." },
         { q: "Mon site est lent. Pouvez-vous l’optimiser ?", a: "Oui. Nous commençons par mesurer pour identifier la cause, qu’il s’agisse de ressources trop lourdes, de scripts ou de requêtes. Les corrections techniques pertinentes sont ensuite priorisées, puis nous mesurons à nouveau." },
