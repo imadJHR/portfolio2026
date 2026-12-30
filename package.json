@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "build:boutique": "node scripts/build-boutique-html.mjs",
     "test:quote": "node --test tests/quote-email.test.cjs",
     "test:leads": "node --test tests/leads-tracking.test.cjs",
     "test:e2e": "node tests/e2e/site-audit.mjs",
