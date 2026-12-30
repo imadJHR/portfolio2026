@@ -40,22 +40,16 @@ export const serviceCatalog = [
           {
             id: "natures-dates",
             name: "Nature’s Dates",
-            image: "/realisations/natures-dates-accueil.webp",
-            imageAlt: "Page d’accueil de Nature’s Dates avec la collection Medjool",
             description: "Une vitrine de marque avec catalogue de produits, recettes et demandes de devis pour les professionnels.",
           },
           {
             id: "ironz-equipement",
             name: "IRONZ",
-            image: "/realisations/ironz-catalogue.webp",
-            imageAlt: "Catalogue IRONZ affichant les filtres et les fiches des équipements",
             description: "Une boutique d’équipements de fitness avec catalogue par catégories, fiches produit, panier et parcours de commande.",
           },
           {
             id: "patisserie-les-jumeaux",
             name: "Pâtisserie Les Jumeaux",
-            image: "/realisations/les-jumeaux-accueil.webp",
-            imageAlt: "Accueil de la Pâtisserie Les Jumeaux à Casablanca avec ses créations",
             description: "Un catalogue de pâtisseries avec commande confirmée sur WhatsApp et un formulaire pour les gâteaux personnalisés.",
           },
         ],

@@ -53,27 +53,17 @@ function ServiceShowcase({ showcase, label, index, lang }) {
         {showcase.examples ? (
           <div className="nm-website-projects">
             <h3>Sites réalisés</h3>
-            <div className="nm-website-projects__grid">
+            <ul className="nm-website-projects__grid">
               {showcase.examples.map((example) => {
                 const project = portfolioData.find(({ id }) => id === example.id)
                 return (
-                  <figure key={example.id}>
-                    <Image
-                      className="nm-website-projects__image"
-                      src={example.image}
-                      alt={example.imageAlt}
-                      width={1360}
-                      height={740}
-                      sizes="(max-width: 630px) 85vw, (max-width: 960px) 44vw, 29vw"
-                    />
-                    <figcaption>
-                      <a href={project.liveUrl}>Voir {example.name}<ArrowUpRight aria-hidden="true" /></a>
-                      <p>{example.description}</p>
-                    </figcaption>
-                  </figure>
+                  <li key={example.id}>
+                    <a href={project.liveUrl}>Voir {example.name}<ArrowUpRight aria-hidden="true" /></a>
+                    <p>{example.description}</p>
+                  </li>
                 )
               })}
-            </div>
+            </ul>
           </div>
         ) : null}
 
