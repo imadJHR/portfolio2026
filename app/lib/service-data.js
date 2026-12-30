@@ -376,6 +376,30 @@ export const serviceCatalog = [
         "Chaque page est reliée à une intention identifiable. L’architecture de l’information, les titres, le contenu, les médias et les liens internes sont examinés ensemble afin de clarifier son rôle, sans multiplier des variantes presque identiques ni répéter artificiellement des mots-clés.",
         "Selon le contexte, le périmètre peut aussi couvrir le SEO local, un catalogue e-commerce ou la lisibilité du contenu pour les interfaces de recherche assistées par l’IA. Ces travaux ne garantissent ni position, ni trafic, ni citation dans une réponse générée.",
       ],
+      caseStudy: {
+        title: "IRONZ et les recherches sur les tapis de course",
+        description: "IRONZ vend du matériel de fitness au Maroc. Nous avons travaillé sur son guide d’achat et sur la fiche du tapis pour relier les recherches de comparaison au produit disponible.",
+        actions: [
+          "Le 9 décembre 2026, nous avons enrichi le guide pour expliquer les usages d’un tapis de marche et d’un tapis de course. Le guide d’achat et le guide cardio ont reçu un lien vers la fiche produit.",
+          "Le 13 décembre 2026, nous avons revu le titre et la description de la fiche pour préciser qu’il s’agit d’un modèle pliable et indiquer ses caractéristiques.",
+        ],
+        periods: "Google Search Console, recherche Web au Maroc. Deux périodes de 14 jours en 2026, du 25 novembre au 8 décembre, puis du 14 au 27 décembre.",
+        pages: [
+          {
+            title: "Guide d’achat des tapis de course",
+            href: "https://www.ironz.ma/blog/tapis-de-course-maroc",
+            impressions: { before: 224, after: 728 },
+            clicks: { before: 7, after: 18 },
+          },
+          {
+            title: "Fiche du tapis roulant",
+            href: "https://www.ironz.ma/produit/tapis-roulant",
+            impressions: { before: 104, after: 173 },
+            clicks: { before: 4, after: 6 },
+          },
+        ],
+        note: "Les chiffres sont relevés par page. La demande et les autres changements du site ont aussi pu influer sur la visibilité pendant ces périodes.",
+      },
       resources: [
         { id: "seo-maroc-2026", title: "SEO au Maroc : les priorités 2026 pour gagner en visibilité", description: "Priorités éditoriales et techniques pour une visibilité durable." },
         { id: "seo-local-maroc", title: "SEO local au Maroc : Casablanca, Rabat, Marrakech", description: "Comprendre les enjeux de visibilité selon une zone de service." },

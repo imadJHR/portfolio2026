@@ -12,10 +12,62 @@ const labels = {
   en: { back: "Expertise", project: "Discuss this project", intro: "WHY", audience: "This expertise is right for", impact: "IMPACT", impactTitle: "What this solution changes in practical terms.", showcase: "WEBSITE", resources: "RESOURCES", deliverables: "DELIVERABLES", deliverablesTitle: "What we build with you.", method: "METHOD", methodTitle: "A clear process from scoping to launch.", faq: "QUESTIONS", related: "RELATED EXPERTISE", final: "Let’s turn your needs into a clear action plan.", finalText: "Tell us about your goal. We’ll come back with an initial direction suited to your context." },
 }
 
+function SeoCaseStudy({ study, index }) {
+  return (
+    <section className="nm-service-case section" aria-labelledby="cas-client-seo">
+      <div className="container">
+        <div className="nm-section-heading">
+          <span className="nm-index" aria-hidden="true">{String(index).padStart(2, "0")}</span>
+          <p className="nm-kicker">Cas client</p>
+          <h2 id="cas-client-seo">{study.title}</h2>
+        </div>
+
+        <div className="nm-service-case__changes">
+          <p>{study.description}</p>
+          <h3>Ce que nous avons changé</h3>
+          <ul>
+            {study.actions.map((action) => <li key={action}>{action}</li>)}
+          </ul>
+        </div>
+
+        <div className="nm-service-case__results">
+          <h3>Impressions et clics observés</h3>
+          <p>{study.periods}</p>
+          <div className="nm-service-case__pages">
+            {study.pages.map((page) => (
+              <article key={page.href}>
+                <h4><a href={page.href}>{page.title}<ArrowUpRight aria-hidden="true" /></a></h4>
+                <table>
+                  <caption className="sr-only">{page.title}</caption>
+                  <thead>
+                    <tr><td></td><th scope="col">Avant</th><th scope="col">Après</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">Impressions</th><td>{page.impressions.before}</td><td>{page.impressions.after}</td></tr>
+                    <tr><th scope="row">Clics</th><td>{page.clicks.before}</td><td>{page.clicks.after}</td></tr>
+                  </tbody>
+                </table>
+              </article>
+            ))}
+          </div>
+          <p className="nm-service-case__note">{study.note}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function ServiceDetailPage({ slug, content, relatedServices, lang }) {
   const copy = labels[lang]
-  const optionalSections = Number(Boolean(content.showcase))
-  const indexes = { showcase: 3, deliverables: 3 + optionalSections, process: 4 + optionalSections, faq: 5 + optionalSections }
+  const showcaseCount = Number(Boolean(content.showcase))
+  const optionalSections = showcaseCount + Number(Boolean(content.caseStudy))
+  const indexes = {
+    showcase: 3,
+    caseStudy: 3 + showcaseCount,
+    deliverables: 3 + optionalSections,
+    process: 4 + optionalSections,
+    faq: 5 + optionalSections,
+  }
   const message = lang === "en" ? `Hello, I would like to discuss the ${content.name} service.` : `Bonjour, je souhaite discuter du service ${content.name}.`
 
   return <div><Navbar lang={lang} /><main id="main-content" tabIndex={-1}>
@@ -40,6 +92,7 @@ export function ServiceDetailPage({ slug, content, relatedServices, lang }) {
     <section className="nm-service-intro section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">01</span><p className="nm-kicker">{copy.intro}</p><h2>{typo(content.introTitle)}</h2></div><div className="nm-service-intro__grid"><div>{content.intro.map((paragraph) => <p key={paragraph}>{typo(paragraph)}</p>)}</div><aside><p className="nm-kicker">{copy.audience}</p>{content.audiences.map((audience) => <span key={audience}><Check aria-hidden="true" />{audience}</span>)}</aside></div></div></section>
     <section className="nm-service-block section"><div className="container"><div className="nm-section-heading"><span className="nm-index" aria-hidden="true">02</span><p className="nm-kicker">{copy.impact}</p><h2>{copy.impactTitle}</h2></div><div className="nm-service-benefits">{content.benefits.map((benefit, index) => <article key={benefit.title}><span>0{index + 1}</span><h3>{typo(benefit.title)}</h3><p>{typo(benefit.text)}</p></article>)}</div></div></section>
     {content.showcase ? <section className="nm-service-showcase section"><div className="container"><div className="nm-section-heading"><span className="nm-index">{String(indexes.showcase).padStart(2, "0")}</span><p className="nm-kicker">{copy.showcase}</p><h2>{content.showcase.title}</h2></div><div className="nm-service-showcase__grid">{content.showcase.text.map((paragraph) => <p key={paragraph.slice(0, 24)}>{paragraph}</p>)}</div></div></section> : null}
+    {content.caseStudy ? <SeoCaseStudy study={content.caseStudy} index={indexes.caseStudy} /> : null}
     <section className="nm-service-deliverables section"><div className="container"><div className="nm-section-heading"><span className="nm-index">{String(indexes.deliverables).padStart(2, "0")}</span><p className="nm-kicker">{copy.deliverables}</p><h2>{copy.deliverablesTitle}</h2></div><div>{content.deliverables.map((item, index) => <p key={item}><span>{String(index + 1).padStart(2, "0")}</span><strong>{typo(item)}</strong><Check aria-hidden="true" /></p>)}</div></div></section>
     <section className="nm-process section"><div className="container"><div className="nm-section-heading"><span className="nm-index">{String(indexes.process).padStart(2, "0")}</span><p className="nm-kicker">{copy.method}</p><h2>{copy.methodTitle}</h2></div><div className="nm-service-process">{content.process.map((step, index) => <article key={step.title}><span>{String(index + 1).padStart(2, "0")}</span><h3>{typo(step.title)}</h3><p>{typo(step.text)}</p></article>)}</div></div></section>
     <section className="nm-service-faq section"><div className="container"><div className="nm-service-faq__heading"><span className="nm-index">{String(indexes.faq).padStart(2, "0")}</span><p className="nm-kicker">{copy.faq}</p></div><div>{content.faq.map((item, index) => <details key={item.q} open={index === 0}><summary><span>0{index + 1}</span>{typo(item.q)}<ChevronDown aria-hidden="true" /></summary><p>{typo(item.a)}</p></details>)}</div></div></section>

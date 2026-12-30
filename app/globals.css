@@ -507,6 +507,9 @@ p { color: var(--text-secondary); line-height: 1.58; }
 .nm-service-hero + .section { padding-top: clamp(2rem, 4vw, 4rem); }
 @media (max-width: 900px) { .nm-service-hero__grid img { aspect-ratio: 1.75; } }
 .nm-service-intro { background: var(--bg); }
+@media (max-width: 360px) {
+  .nm-service-intro .nm-section-heading h2 { font-size: clamp(2.1rem, 10.75vw, 2.4rem); }
+}
 .nm-service-intro__grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(3rem, 8vw, 8rem); margin-top: 4rem; }
 .nm-service-intro__grid > div { display: grid; gap: 1.2rem; font-size: 1.05rem; }
 .nm-service-intro aside { display: grid; align-content: start; border-top: 1px solid var(--text); }
@@ -515,6 +518,44 @@ p { color: var(--text-secondary); line-height: 1.58; }
 .nm-service-intro aside svg { width: .9rem; height: .9rem; color: var(--brand); }
 .nm-service-block { background: var(--bg-alt); }
 .nm-service-showcase { background: var(--bg); }
+.nm-service-case { background: var(--bg-surface); }
+.nm-service-case__changes, .nm-service-case__results { margin-top: clamp(1.5rem, 4vw, 3rem); }
+.nm-service-case__changes { max-width: 47rem; }
+.nm-service-case h3 { font-size: clamp(1.25rem, 2.25vw, 1.75rem); line-height: 1.25; }
+.nm-service-case__changes h3 { margin-top: 1.25rem; }
+.nm-service-case__changes ul {
+  display: grid;
+  gap: .65rem;
+  margin-top: .6rem;
+  padding-inline-start: 1.25rem;
+  list-style: disc;
+}
+.nm-service-case__changes ul li::marker { color: var(--brand); }
+.nm-service-case__results > p { margin-top: .6rem; }
+.nm-service-case__pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-block: 1.25rem;
+}
+.nm-service-case__pages article {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.nm-service-case__pages h4 { margin-bottom: .8rem; font-weight: 600; }
+.nm-service-case__pages h4 a {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.nm-service-case__pages h4 svg { display: inline; width: 1em; height: 1em; margin-inline-start: .35em; }
+.nm-service-case__pages table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.nm-service-case__pages th, .nm-service-case__pages td { padding: .45rem .3rem; text-align: end; }
+.nm-service-case__pages tbody th, .nm-service-case__pages tbody td { border-top: 1px solid var(--border); }
+.nm-service-case__pages tbody th { text-align: start; font-weight: 500; }
+.nm-service-case__pages tbody td:last-child { color: var(--brand); font-weight: 700; }
+.nm-service-case__note { color: var(--text-secondary); font-size: .92rem; }
 .nm-service-showcase__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 4.5rem); margin-top: 4rem; font-size: 1.05rem; line-height: 1.65; }
 .nm-service-showcase__grid p { margin: 0; }
 .nm-service-benefits { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 4rem; border-top: 1px solid var(--border); border-inline-start: 1px solid var(--border); }
