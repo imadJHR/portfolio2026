@@ -27,9 +27,8 @@ function ServiceShowcase({ showcase, label, index, lang }) {
         {showcase.formats ? (
           <div className="nm-website-formats">
             <div className="nm-website-formats__grid">
-              {showcase.formats.map(({ offer, example }) => {
+              {showcase.formats.map((offer) => {
                 const [name, , included] = frenchPricingOffers[offer]
-                const project = portfolioData.find(({ id }) => id === example.id)
 
                 return (
                   <article key={offer}>
@@ -40,20 +39,6 @@ function ServiceShowcase({ showcase, label, index, lang }) {
                       <dt>Ce qui est inclus</dt>
                       <dd>{included}</dd>
                     </dl>
-                    <figure>
-                      <Image
-                        className="nm-website-formats__image"
-                        src={example.image}
-                        alt={example.imageAlt}
-                        width={1360}
-                        height={740}
-                        sizes="(max-width: 760px) 85vw, (max-width: 1500px) 44vw, 680px"
-                      />
-                      <figcaption>
-                        <a href={project.liveUrl}>Voir {example.name}<ArrowUpRight aria-hidden="true" /></a>
-                        <p>{example.description}</p>
-                      </figcaption>
-                    </figure>
                   </article>
                 )
               })}
@@ -62,6 +47,33 @@ function ServiceShowcase({ showcase, label, index, lang }) {
             <Link className="nm-website-formats__pricing" href={`/${lang}/prix-creation-site-web-maroc`}>
               Voir les tarifs et conditions<ArrowUpRight aria-hidden="true" />
             </Link>
+          </div>
+        ) : null}
+
+        {showcase.examples ? (
+          <div className="nm-website-projects">
+            <h3>Sites réalisés</h3>
+            <div className="nm-website-projects__grid">
+              {showcase.examples.map((example) => {
+                const project = portfolioData.find(({ id }) => id === example.id)
+                return (
+                  <figure key={example.id}>
+                    <Image
+                      className="nm-website-projects__image"
+                      src={example.image}
+                      alt={example.imageAlt}
+                      width={1360}
+                      height={740}
+                      sizes="(max-width: 630px) 85vw, (max-width: 960px) 44vw, 29vw"
+                    />
+                    <figcaption>
+                      <a href={project.liveUrl}>Voir {example.name}<ArrowUpRight aria-hidden="true" /></a>
+                      <p>{example.description}</p>
+                    </figcaption>
+                  </figure>
+                )
+              })}
+            </div>
           </div>
         ) : null}
 
