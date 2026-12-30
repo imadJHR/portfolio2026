@@ -74,14 +74,8 @@ export async function generateMetadata({ params }) {
     },
     twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE] },
     other: { "geo.region": "MA-CAS", "geo.placename": "Casablanca" },
-    // Next.js also publishes the multi-size app/favicon.ico automatically.
     icons: {
-      icon: [
-        { url: "/logo/icon-32.png?v=plein-jour", type: "image/png", sizes: "32x32" },
-        { url: "/logo/icon-96.png?v=plein-jour", type: "image/png", sizes: "96x96" },
-        { url: "/logo/icon-192.png?v=plein-jour", type: "image/png", sizes: "192x192" },
-        { url: "/favicon.svg?v=plein-jour", type: "image/svg+xml", sizes: "any" },
-      ],
+      icon: [{ url: "/logo/icon-96.png", type: "image/png", sizes: "96x96" }],
       apple: [{ url: "/apple-touch-icon.png?v=plein-jour", type: "image/png", sizes: "180x180" }],
     },
   }

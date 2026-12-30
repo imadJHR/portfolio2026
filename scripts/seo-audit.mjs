@@ -22,6 +22,7 @@ const urlSet = new Set(urls)
 const issues = []
 const pages = []
 const internalTargets = new Set()
+const socialImages = new Set()
 
 for (const publicUrl of urls) {
   const pathname = new URL(publicUrl).pathname
@@ -64,7 +65,21 @@ for (const publicUrl of urls) {
   }
   if (h1Count !== 1) issues.push({ publicUrl, issue: `${h1Count} H1` })
   if (/noindex/i.test(robots)) issues.push({ publicUrl, issue: "noindex inattendu" })
-  if (!html.includes(`${publicOrigin}/api/og`)) issues.push({ publicUrl, issue: "Image sociale /api/og absente" })
+  const isHome = pathname === "/fr" || pathname === "/en"
+  const imagePath = isHome ? "/nemsi-enseigne.webp" : "/api/og"
+  const ogTag = [...html.matchAll(/<meta\b[^>]*>/gi)]
+    .find(([tag]) => attr(tag, "property") === "og:image")
+  if (attr(ogTag?.[0] || "", "content") !== `${publicOrigin}${imagePath}`) {
+    issues.push({ publicUrl, issue: `Image sociale attendue : ${imagePath}` })
+  }
+  socialImages.add(imagePath)
+  if (isHome) {
+    const icons = [...html.matchAll(/<link\b[^>]*>/gi)]
+      .filter(([tag]) => attr(tag, "rel") === "icon")
+    if (icons.length !== 1 || attr(icons[0][0], "href") !== "/logo/icon-96.png") {
+      issues.push({ publicUrl, issue: "Favicon unique /logo/icon-96.png attendu" })
+    }
+  }
 
   for (const tag of imageTags) {
     if (attr(tag, "alt") === null) issues.push({ publicUrl, issue: "Image sans attribut alt" })
@@ -113,9 +128,13 @@ for (const field of ["title", "description"]) {
   }
 }
 
-const ogResponse = await fetch(`${origin}/api/og`)
-if (!ogResponse.ok || !ogResponse.headers.get("content-type")?.startsWith("image/")) {
-  issues.push({ publicUrl: `${publicOrigin}/api/og`, issue: `Image OG invalide (${ogResponse.status})` })
+const socialImageStatuses = {}
+for (const imagePath of socialImages) {
+  const imageResponse = await fetch(`${origin}${imagePath}`)
+  socialImageStatuses[imagePath] = imageResponse.status
+  if (!imageResponse.ok || !imageResponse.headers.get("content-type")?.startsWith("image/")) {
+    issues.push({ publicUrl: `${publicOrigin}${imagePath}`, issue: `Image OG invalide (${imageResponse.status})` })
+  }
 }
 
 for (const pathname of internalTargets) {
@@ -124,5 +143,5 @@ for (const pathname of internalTargets) {
   if (targetResponse.status >= 400) issues.push({ publicUrl: `${publicOrigin}${pathname}`, issue: `Lien interne HTTP ${targetResponse.status}` })
 }
 
-console.log(JSON.stringify({ routes: urls.length, pages: pages.length, internalTargets: internalTargets.size, ogStatus: ogResponse.status, issues, issueCount: issues.length }, null, 2))
+console.log(JSON.stringify({ routes: urls.length, pages: pages.length, internalTargets: internalTargets.size, ogStatus: socialImageStatuses["/api/og"], socialImageStatuses, issues, issueCount: issues.length }, null, 2))
 if (issues.length) process.exitCode = 1

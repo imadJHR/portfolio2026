@@ -48,7 +48,7 @@ export const organizationSchema = {
   alternateName: brandAliases,
   slogan: "Des idées qui prennent forme.",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo/plein-jour/Vertical-Couleur.svg`,
+  logo: `${SITE_URL}/logo/icon-512.png`,
   description: descriptions.fr,
   disambiguatingDescription: "Studio digital indépendant basé à Casablanca, Maroc. Site officiel : nemsimedia.ma.",
   email: EMAIL,

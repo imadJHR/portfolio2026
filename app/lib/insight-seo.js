@@ -55,13 +55,13 @@ const metaTitles = {
     fr: "Combien coûte le SEO au Maroc ?",
   },
   "prix-creation-site-web-maroc": {
-    fr: "Quel budget prévoir pour son site au Maroc ?",
+    fr: "Prix de création d’un site web au Maroc",
   },
   "site-sur-mesure-ou-template": {
     fr: "Site sur mesure ou template au Maroc ?",
   },
   "agence-seo-maroc": {
-    fr: "Comment choisir une agence SEO au Maroc",
+    fr: "Choisir une agence SEO au Maroc : 7 critères",
   },
   "agence-web-premium-maroc": {
     fr: "Choisir une agence web premium au Maroc",

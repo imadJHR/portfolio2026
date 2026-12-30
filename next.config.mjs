@@ -63,6 +63,39 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/opengraph-nemsi.png",
+        destination: "/opengraph.png",
+        permanent: true,
+      },
+      ...["/logo.jpg", "/logo-source.jpg"].map((source) => ({
+        source,
+        destination: "/logo/plein-jour/Vertical-Couleur.svg",
+        permanent: true,
+      })),
+      ...[
+        "logo-full.png",
+        "logo-full-transparent.png",
+        "logo-source.jpg",
+        "nemsi-media-exact.png",
+        "nemsi-media-full.png",
+        "nemsi-media-transparent.png",
+        "nemsi-media-white.png",
+      ].map((filename) => ({
+        source: `/logo/${filename}`,
+        destination: "/logo/plein-jour/Vertical-Couleur.svg",
+        permanent: true,
+      })),
+      ...[
+        "logo-icon.png",
+        "logo-icon-transparent.png",
+        "nemsi-media-icon-exact.png",
+        "nemsi-media-icon-transparent.png",
+      ].map((filename) => ({
+        source: `/logo/${filename}`,
+        destination: "/logo/icon-512.png",
+        permanent: true,
+      })),
       ...["fr", "en"].map((lang) => ({
         source: `/${lang}/boutique`,
         destination: "/boutique",

@@ -1558,14 +1558,14 @@
     "id": "prix-creation-site-web-maroc",
     "locales": ["fr"],
     "title": {
-      "fr": "Budget d’un site web au Maroc : comment estimer le coût"
+      "fr": "Prix de création d’un site web au Maroc : comparer les devis"
     },
     "excerpt": {
-      "fr": "Site vitrine, sur mesure ou e-commerce : comprenez les postes d’un devis web, les coûts récurrents et les décisions qui font varier le budget."
+      "fr": "Comparez le prix d’un site vitrine ou e-commerce au Maroc. Vérifiez les prestations incluses, les coûts récurrents et les options avant de demander un devis."
     },
     "author": "Nemsi Media",
     "date": "2026-10-04",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-30",
     "category": {
       "fr": "Stratégie web"
     },
@@ -1581,10 +1581,10 @@
           "heading": "Pourquoi il n’existe pas un prix unique pour un site web",
           "paragraphs": [
             "Le prix de création d’un site web au Maroc dépend d’abord de ce que le site doit permettre de comprendre ou de faire. Une landing page pour une campagne, un site vitrine de plusieurs services, une boutique et une application métier n’ont ni le même périmètre ni les mêmes responsabilités.",
-            "Un montant sans détail ne permet donc pas de comparer deux offres. Ce guide n’utilise pas de moyenne tarifaire non vérifiée : il aide à identifier les postes du devis, les coûts futurs et les décisions à prendre avant de demander un chiffrage."
+            "Pour comparer deux devis, partez du même périmètre : nombre de pages, contenus à fournir, fonctionnalités et frais après le lancement. Les tarifs de départ de Nemsi Media détaillent les prestations incluses pour chaque format."
           ],
           "links": [
-            { "page": "prix-creation-site-web-maroc", "label": "Nos tarifs de départ pour un site web au Maroc" }
+            { "page": "prix-creation-site-web-maroc", "label": "Voir les tarifs de création de site web de Nemsi Media" }
           ]
         },
         {
@@ -1821,11 +1821,11 @@
       "fr": "Comment choisir une agence SEO au Maroc : 7 critères"
     },
     "excerpt": {
-      "fr": "Critères, méthodes, livrables et questions à poser avant de confier votre référencement naturel : le guide pour choisir une agence SEO au Maroc."
+      "fr": "Sept critères pour comparer les agences SEO au Maroc : audit, livrables, méthode, suivi Search Console et questions à poser avant de signer."
     },
     "author": "Nemsi Media",
     "date": "2026-10-11",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-30",
     "category": {
       "fr": "SEO"
     },
@@ -1837,6 +1837,21 @@
     },
     "sections": {
       "fr": [
+        {
+          "heading": "Les 7 critères à vérifier avant de choisir",
+          "list": [
+            "Un périmètre écrit avec les pages qui seront travaillées",
+            "Un audit appuyé sur le site et les données disponibles",
+            "Des corrections classées par priorité",
+            "Des responsabilités claires pour la rédaction et l’intégration",
+            "Des exemples de livrables ou de projets comparables",
+            "Un suivi régulier des pages, requêtes, impressions et clics",
+            "Un devis précisant les coûts et ce qui reste à la charge de votre équipe"
+          ],
+          "links": [
+            { "service": "seo-maroc", "label": "Découvrir l’audit et l’accompagnement SEO de Nemsi Media au Maroc" }
+          ]
+        },
         {
           "heading": "Que fait réellement une agence SEO ?",
           "paragraphs": [

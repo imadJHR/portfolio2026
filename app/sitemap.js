@@ -5,8 +5,8 @@ import { serviceCatalog } from "./lib/service-data"
 export default function sitemap() {
   const updatedAt = new Date("2026-12-23")
   const staticPages = [
-    { path: "/fr", priority: 1, changeFrequency: "weekly" },
-    { path: "/en", priority: 1, changeFrequency: "weekly" },
+    { path: "/fr", priority: 1, changeFrequency: "weekly", updatedAt: "2026-12-30" },
+    { path: "/en", priority: 1, changeFrequency: "weekly", updatedAt: "2026-12-30" },
     { path: "/fr/services", priority: 0.9, changeFrequency: "weekly" },
     { path: "/en/services", priority: 0.9, changeFrequency: "weekly" },
     { path: "/fr/a-propos", priority: 0.8, changeFrequency: "monthly" },
@@ -19,7 +19,7 @@ export default function sitemap() {
     { path: "/en/devis", priority: 0.9, changeFrequency: "weekly" },
   ].map((page) => ({
     url: `${SITE_URL}${page.path}`,
-    lastModified: updatedAt,
+    lastModified: page.updatedAt ? new Date(page.updatedAt) : updatedAt,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }))
@@ -48,7 +48,7 @@ export default function sitemap() {
   const servicePages = serviceCatalog.flatMap((service) =>
     ["fr", "en"].map((lang) => ({
       url: `${SITE_URL}/${lang}/services/${service.slug}`,
-      lastModified: service.updatedAt ? new Date(service.updatedAt) : updatedAt,
+      lastModified: new Date(service[lang].updatedAt || service.updatedAt || updatedAt),
       changeFrequency: "weekly",
       priority: 0.9,
     })),
