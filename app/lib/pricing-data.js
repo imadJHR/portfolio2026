@@ -13,6 +13,12 @@ export const frenchPricingOffers = {
   seoMensuel: ["Accompagnement SEO (mensuel)", "à partir de 2 000 DH HT / mois", "Corrections, optimisation des pages, 2 contenus, rapport mensuel.", "Périmètre détaillé dans le devis."],
 }
 
+export const frenchWebsiteDelivery = {
+  siteVitrine: "3 à 5 jours",
+  siteEcommerce: "1 à 2 semaines",
+  start: "Les délais démarrent à la réception de l’acompte et de tous les contenus.",
+}
+
 export const pricingContent = {
   fr: {
     metaTitle: "Prix d’un site web au Maroc | Nemsi Media",
@@ -84,8 +90,8 @@ export const pricingContent = {
         terms: {
           label: "Délais et paiement",
           items: [
-            "Délais indicatifs : site vitrine 3 à 5 jours ; landing page 5 à 7 jours ; site e-commerce 1 à 2 semaines ; application web sur devis.",
-            "Les délais démarrent à la réception de l'acompte et de tous les contenus.",
+            `Délais indicatifs : site vitrine ${frenchWebsiteDelivery.siteVitrine} ; landing page 5 à 7 jours ; site e-commerce ${frenchWebsiteDelivery.siteEcommerce} ; application web sur devis.`,
+            frenchWebsiteDelivery.start,
             "Paiement : 50 % à la commande, 50 % à la livraison.",
             "Corrections de bugs gratuites pendant 30 jours après la mise en ligne.",
           ],

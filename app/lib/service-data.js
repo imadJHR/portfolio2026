@@ -27,14 +27,36 @@ export const serviceCatalog = [
       eyebrow: "Création de sites web · Casablanca et Maroc",
       title: "Création de site web premium à Casablanca",
       highlight: "Un site professionnel, sur mesure et concentré sur les objectifs de votre entreprise.",
-      description: "Depuis Casablanca, nous concevons des sites vitrines et corporate pour les entreprises au Maroc : stratégie, architecture des pages, design responsive, développement Next.js, fondations SEO et parcours de conversion.",
+      description: "Depuis Casablanca, nous concevons des sites vitrines, des sites corporate et des boutiques en ligne pour les entreprises au Maroc. Nous prenons en charge le design responsive, le développement Next.js et le SEO technique de mise en ligne.",
       introTitle: "Construire un site utile avant de construire des pages",
       intro: [
         "Un site professionnel doit permettre à un visiteur de comprendre rapidement votre activité, vos services, vos différences et la prochaine action à effectuer. Le cadrage commence donc par vos objectifs, vos audiences, les contenus disponibles et les demandes que le site doit faciliter.",
         "Nous organisons ensuite l’arborescence, les messages, l’UX, la direction visuelle et le développement autour de ce parcours. Chaque projet est vérifié sur mobile et ordinateur, avec une structure sémantique, des métadonnées et des points de contact préparés dès la mise en ligne.",
       ],
       showcase: {
-        title: "Site vitrine, site corporate ou refonte sur mesure",
+        title: "Site vitrine ou boutique en ligne à Casablanca",
+        formats: [
+          {
+            offer: "siteVitrine",
+            example: {
+              id: "natures-dates",
+              name: "Nature’s Dates",
+              image: "/realisations/natures-dates-accueil.webp",
+              imageAlt: "Page d’accueil de Nature’s Dates avec la collection Medjool",
+              description: "Une vitrine de marque avec catalogue de produits, recettes et demandes de devis pour les professionnels.",
+            },
+          },
+          {
+            offer: "siteEcommerce",
+            example: {
+              id: "ironz-equipement",
+              name: "IRONZ",
+              image: "/realisations/ironz-catalogue.webp",
+              imageAlt: "Catalogue IRONZ affichant les filtres et les fiches des équipements",
+              description: "Une boutique d’équipements de fitness avec catalogue par catégories, fiches produit, panier et parcours de commande.",
+            },
+          },
+        ],
         text: [
           "Un site vitrine présente durablement l’entreprise, ses services, ses réalisations et ses contacts. Un site corporate peut ajouter plusieurs audiences, pôles d’expertise ou contenus institutionnels. Une landing page reste plus adaptée lorsqu’une campagne doit concentrer une seule offre et une seule action ; un site e-commerce ajoute, lui, un catalogue et un parcours de commande.",
           "Pour une refonte, nous examinons les pages, les contenus, les URLs et les liens existants avant de définir la nouvelle architecture. Les redirections, canonicals, métadonnées et contrôles d’indexation sont préparés avant la mise en ligne afin de réduire les pertes évitables, sans promettre le maintien d’un classement.",
@@ -56,7 +78,7 @@ export const serviceCatalog = [
       faq: [
         { q: "Quelle différence entre site vitrine, landing page et site e-commerce ?", a: "Un site vitrine présente durablement une entreprise et plusieurs services. Une landing page se concentre sur une offre et une action. Un site e-commerce ajoute un catalogue, un panier et un parcours de commande. Le format dépend de l’objectif et des opérations à gérer." },
         { q: "Combien coûte la création d’un site web au Maroc ?", a: "Le budget dépend du nombre de pages, du niveau de personnalisation, des contenus, des langues, du CMS et des intégrations. Le devis est établi après avoir défini le périmètre ; aucun prix unique ne convient à tous les projets." },
-        { q: "Quel délai faut-il prévoir ?", a: "Le délai dépend du périmètre, des validations, des contenus et des fonctionnalités. Une estimation est proposée après le cadrage, avec les étapes et responsabilités nécessaires au projet." },
+        { q: "Quel délai faut-il prévoir ?", a: "Les délais indicatifs ci-dessus démarrent à la réception de l’acompte et des contenus. Le calendrier est confirmé dans le devis selon le périmètre et les validations nécessaires." },
         { q: "Le site sera-t-il préparé pour le référencement naturel ?", a: "La prestation comprend une base adaptée à l’indexation : structure sémantique, métadonnées, liens internes, sitemap, performance et contrôle mobile. Le positionnement dépend ensuite du contenu, de la concurrence, de l’autorité du domaine et du travail SEO poursuivi après la mise en ligne." },
         { q: "Pourrons-nous modifier les pages ?", a: "Oui. Selon la fréquence des mises à jour et l’autonomie souhaitée, le contenu peut être intégré au projet ou géré avec un CMS ou une interface d’administration." },
         { q: "Comment préparez-vous la refonte d’un site existant ?", a: "Nous relevons les pages, URLs, contenus et liens importants avant de définir la nouvelle architecture. Les redirections et contrôles SEO sont préparés selon le périmètre, sans garantie de maintien des positions." },
@@ -388,17 +410,15 @@ export const serviceCatalog = [
           {
             title: "Guide d’achat des tapis de course",
             href: "https://www.ironz.ma/blog/tapis-de-course-maroc",
-            impressions: { before: 224, after: 728 },
-            clicks: { before: 7, after: 18 },
+            result: "Le guide a été affiché plus souvent dans Google au Maroc et a reçu davantage de clics.",
           },
           {
             title: "Fiche du tapis roulant",
             href: "https://www.ironz.ma/produit/tapis-roulant",
-            impressions: { before: 104, after: 173 },
-            clicks: { before: 4, after: 6 },
+            result: "La fiche produit a également gagné en visibilité et enregistré plus de clics.",
           },
         ],
-        note: "Les chiffres sont relevés par page. La demande et les autres changements du site ont aussi pu influer sur la visibilité pendant ces périodes.",
+        note: "Les tendances sont mesurées par page. La demande et les autres changements du site ont aussi pu influer sur la visibilité pendant ces périodes.",
       },
       resources: [
         { id: "seo-maroc-2026", title: "SEO au Maroc : les priorités 2026 pour gagner en visibilité", description: "Priorités éditoriales et techniques pour une visibilité durable." },
