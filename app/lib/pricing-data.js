@@ -6,6 +6,13 @@
 // Les tranches de budget citées sont celles du formulaire de devis existant
 // (app/lib/quote-options.js).
 
+export const frenchPricingOffers = {
+  siteVitrine: ["Site vitrine", "à partir de 3 000 DH HT", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure, 2 séries de retouches.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
+  siteEcommerce: ["Site e-commerce", "à partir de 5 000 DH HT", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce, 2 séries de retouches.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
+  auditSeo: ["Audit SEO (mission ponctuelle)", "à partir de 1 500 DH HT", "Audit technique, mots-clés, plan d'action.", "Périmètre détaillé dans le devis."],
+  seoMensuel: ["Accompagnement SEO (mensuel)", "à partir de 2 000 DH HT / mois", "Corrections, optimisation des pages, 2 contenus, rapport mensuel.", "Périmètre détaillé dans le devis."],
+}
+
 export const pricingContent = {
   fr: {
     metaTitle: "Prix d’un site web au Maroc | Nemsi Media",
@@ -60,12 +67,12 @@ export const pricingContent = {
         intro: "Un tarif de départ clair pour chaque format. Le devis final suit le périmètre réel de votre projet et détaille page par page ce qui est inclus.",
         columns: ["Offre", "Tarif de départ", "Ce qui est inclus", "Ce qui fait varier le prix"],
         rows: [
-          ["Site vitrine", "à partir de 3 000 DH HT", "Cadrage et arborescence, wireframes et direction visuelle, design responsive, développement Next.js, SEO technique de mise en ligne, formulaires et mesure, 2 séries de retouches.", "Nombre de pages, design sur mesure, contenus à produire, langues et intégrations."],
-          ["Site e-commerce", "à partir de 5 000 DH HT", "Catalogue et catégories, fiches produit, panier et commande, paiement adapté, gestion des commandes, analytics e-commerce, 2 séries de retouches.", "Nombre de produits et variantes, design, contenus, paiement, livraison, zones desservies et intégrations de gestion."],
+          frenchPricingOffers.siteVitrine,
+          frenchPricingOffers.siteEcommerce,
           ["Application web, CRM ou réservation", "à partir de 8 000 DH HT", "Cadrage fonctionnel, UX de l'application, authentification et rôles, dashboard, documentation, développement, tests et mise en ligne.", "Périmètre de base : jusqu'à 2 modules métier et 2 rôles utilisateurs. Modules ou rôles supplémentaires, intégrations et migration de données : sur devis."],
           ["Landing page", "à partir de 2 000 DH HT", "1 page, design responsive, formulaire et bouton WhatsApp, SEO de base, 1 série de retouches.", "Périmètre détaillé dans le devis."],
-          ["Audit SEO (mission ponctuelle)", "à partir de 1 500 DH HT", "Audit technique, mots-clés, plan d'action.", "Périmètre détaillé dans le devis."],
-          ["Accompagnement SEO (mensuel)", "à partir de 2 000 DH HT / mois", "Corrections, optimisation des pages, 2 contenus, rapport mensuel.", "Périmètre détaillé dans le devis."],
+          frenchPricingOffers.auditSeo,
+          frenchPricingOffers.seoMensuel,
           ["Maintenance web", "à partir de 400 DH HT / mois", "Mises à jour, sauvegardes, surveillance, jusqu'à 1 h de petites modifications.", "Nouvelles fonctionnalités : sur devis."],
         ],
         notes: [

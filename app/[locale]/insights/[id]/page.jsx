@@ -7,6 +7,7 @@ import Footer from "../../../components/footer"
 import { getTranslation } from "../../../lib/i18n"
 import { OG_IMAGE, SITE_URL } from "../../../lib/seo"
 import { getInsightMetaTitle } from "../../../lib/insight-seo"
+import { frenchPricingOffers } from "../../../lib/pricing-data"
 import { getInsightLinks } from "../../../lib/insight-links"
 import { getServiceBySlug } from "../../../lib/service-data"
 import { InsightWhatsAppCta } from "../../../components/insight-whatsapp-cta"
@@ -63,6 +64,19 @@ const copy = {
   },
 }
 
+const guidePricing = {
+  "prix-creation-site-web-maroc": {
+    title: "Nos tarifs de création de site web",
+    offers: [frenchPricingOffers.siteVitrine, frenchPricingOffers.siteEcommerce],
+    note: "Le devis final dépend du périmètre. Le nom de domaine et l’hébergement sont facturés séparément.",
+  },
+  "prix-seo-maroc": {
+    title: "Nos tarifs SEO au Maroc",
+    offers: [frenchPricingOffers.auditSeo, frenchPricingOffers.seoMensuel],
+    note: "Le devis précise les pages à travailler et les livrables adaptés à votre site.",
+  },
+}
+
 export const dynamicParams = true
 
 export function generateStaticParams() {
@@ -108,6 +122,29 @@ function articleLinkHref(locale, link) {
   if (link.page) return `/${locale}/${link.page}`
   if (link.insight) return `/${locale}/insights/${link.insight}`
   return `/${locale}/services/${link.service}`
+}
+
+function ArticlePricing({ pricing, locale, quoteLabel }) {
+  return (
+    <section className="nm-article-pricing" aria-labelledby="tarifs-du-guide">
+      <h2 id="tarifs-du-guide">{pricing.title}</h2>
+      <dl className="nm-article-pricing__offers">
+        {pricing.offers.map(([name, price, included]) => (
+          <div key={name}>
+            <dt>{name}</dt>
+            <dd>
+              <strong>{price}</strong>
+              <p>{included}</p>
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <p className="nm-article-pricing__note">{pricing.note}</p>
+      <Link className="nm-button nm-button--primary" href={`/${locale}/devis`}>
+        {quoteLabel}<ArrowUpRight aria-hidden="true" />
+      </Link>
+    </section>
+  )
 }
 
 function ArticleBody({ article, locale, labels }) {
@@ -166,6 +203,7 @@ export default async function ArticlePage({ params }) {
   if (!article || !supportsArticleLocale(article, locale)) notFound()
 
   const labels = copy[locale]
+  const pricing = locale === "fr" ? guidePricing[id] : undefined
   const t = getTranslation(locale)
   const links = getInsightLinks(id)
   const service = links ? getServiceBySlug(links.service) : null
@@ -230,6 +268,7 @@ export default async function ArticlePage({ params }) {
             </aside>
 
             <div className="nm-article__content nm-prose">
+              {pricing ? <ArticlePricing pricing={pricing} locale={locale} quoteLabel={labels.quote} /> : null}
               <ArticleBody article={article} locale={locale} labels={labels} />
               {service ? (
                 <aside className="nm-article__bridge">
